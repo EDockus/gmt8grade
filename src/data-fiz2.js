@@ -135,7 +135,7 @@ L({id:"fiz9", s:"fiz", code:"Fiz9", t:"Mokslinis metodas", d:"2026-10-07", icon:
 sum:[
 "Mokslinio metodo žingsniai: <b>stebėjimas → klausimas → hipotezė → eksperimentas → duomenų analizė → išvada → paskelbimas ir pakartojimas</b>.",
 "<b>Hipotezė</b> – patikrinamas spėjimas: „<b>Jeigu</b>…, <b>tai</b>…“. Ją turi būti įmanoma <b>paneigti</b>.",
-"<b>Nepriklausomas</b> kintamasis – ką keičiu. <b>Priklausomas</b> – ką matuoju. <b>Kontroliuojami</b> – ką laikau vienodą.",
+"<b>Nepriklausomas</b> kintamasis – tai, ką tyčia darau skirtingą (pvz., vandens temperatūra). <b>Priklausomas</b> – rezultatas, kuris dėl to pasikeičia (tirpimo laikas). <b>Kontroliuojami</b> – visa, ką visur laikau vienodą.",
 "Keičiame <b>tik vieną dalyką</b> – kitaip nežinosime, kas lėmė rezultatą.",
 "<b>Kontrolinis bandymas</b> – toks pat, tik be tiriamo poveikio: jis yra atskaitos taškas.",
 "Mokslas pasitiki ne autoritetu, o <b>pakartojamu bandymu</b>."
@@ -145,7 +145,7 @@ qa:[
 ["Kuo mokslinis klausimas skiriasi nuo klausimo, į kurį atsakyti neįmanoma?","Į mokslinį klausimą galima atsakyti stebint ar matuojant – jis konkretus ir patikrinamas („Ar karštame vandenyje cukrus tirpsta greičiau?“). Į klausimus apie skonį, grožį ar vertybes („Kuri spalva gražiausia?“) bandymu atsakyti neįmanoma."],
 ["Kas yra hipotezė? Suformuluok ją sakiniu „Jeigu… tai…“.","Hipotezė – pagrįstas, patikrinamas spėjimas, kaip atsakyti į klausimą. Pvz.: „Jeigu vandens temperatūra bus aukštesnė, tai cukrus ištirps greičiau.“ Nuo nuomonės ji skiriasi tuo, kad ją galima patikrinti bandymu."],
 ["Kodėl hipotezė turi būti tokia, kurią galima paneigti?","Jei jokio įmanomo bandymo rezultatas negalėtų parodyti, kad teiginys klaidingas, jo neįmanoma patikrinti – tai ne mokslas. Tik paneigiamas hipotezes galima tikrinti ir taip artėti prie tiesos."],
-["Kas yra nepriklausomas ir priklausomas kintamasis? Paaiškink per pavyzdžius.","Nepriklausomas kintamasis – tai, ką tyrėjas tyčia keičia. Priklausomas – tai, ką matuoja (kas nuo to keitimo priklauso). Pvz., tiriant cukraus tirpimą: nepriklausomas – vandens temperatūra, priklausomas – tirpimo laikas. Kontroliuojami kintamieji – vandens ir cukraus kiekis, maišymas, indas – laikomi vienodi."],
+["Kas yra nepriklausomas ir priklausomas kintamasis? Paaiškink per pavyzdžius.","Nepriklausomas kintamasis – tai, ką tyrėjas tyčia daro skirtingą. Priklausomas – rezultatas, kuris dėl to pasikeičia. Pvz., tiriant cukraus tirpimą: nepriklausomas – vandens temperatūra, priklausomas – tirpimo laikas. Kontroliuojami kintamieji – vandens ir cukraus kiekis, maišymas, indas – laikomi vienodi."],
 ["Kodėl eksperimente keičiame tik vieną dalyką vienu metu?","Jei pakeistume kelis dalykus iškart, nežinotume, kuris iš jų lėmė rezultato pokytį. Keičiant tik vieną, priežastis aiški."],
 ["Kas yra kontrolinis bandymas ir kodėl be jo rezultatas nieko neįrodo?","Tai bandymas, atliekamas tokiomis pat sąlygomis, tik be tiriamo poveikio (nepriklausomas kintamasis nekeičiamas). Jis – atskaitos taškas palyginimui. Be jo nežinome, ar pokytis nebūtų įvykęs ir savaime."],
 ["Kodėl bandymą reikia kartoti ir atlikti daugiau nei vieną matavimą (imti didesnę imtį)?","Vienas matavimas gali būti atsitiktinis ar klaidingas. Kartojant ir imant didesnę imtį atsitiktinės paklaidos išsilygina, galima apskaičiuoti vidurkį – rezultatas tampa patikimas."],
@@ -158,16 +158,16 @@ qa:[
 quiz:[
 ["Kuris mokslinio metodo žingsnis eina iškart po klausimo iškėlimo?",["Hipotezė","Išvada","Duomenų analizė","Rezultatų paskelbimas"],"Stebėjimas → klausimas → hipotezė → eksperimentas → analizė → išvada."],
 ["Kuri hipotezė suformuluota moksliškai?",["Jeigu augalą laistysime dažniau, tai jis augs greičiau","Augalai yra gražūs","Manau, kad augalams patinka muzika","Augalai auga, nes taip turi būti"],"Ją galima patikrinti ir paneigti bandymu."],
-["Tiriama, kaip trąšų kiekis veikia augalo aukštį. Kas yra nepriklausomas kintamasis?",["Trąšų kiekis","Augalo aukštis","Vazono dydis","Šviesos kiekis"],"Nepriklausomą kintamąjį tyrėjas keičia pats."],
-["Tiriama, kaip vandens temperatūra veikia cukraus tirpimo laiką. Kas yra priklausomas kintamasis?",["Cukraus tirpimo laikas","Vandens temperatūra","Cukraus kiekis","Vandens kiekis"],"Priklausomą kintamąjį matuojame: jis priklauso nuo to, ką pakeitėme (temperatūros)."],
+["Tiriama, kaip trąšų kiekis veikia augalo aukštį. Kas yra nepriklausomas kintamasis?",["Trąšų kiekis","Augalo aukštis","Vazono dydis","Šviesos kiekis"],"Nepriklausomas kintamasis – tai, ką tyrėjas tyčia daro skirtingą: čia vieniems augalams duoda daugiau trąšų, kitiems mažiau."],
+["Tiriama, kaip vandens temperatūra veikia cukraus tirpimo laiką. Kas yra priklausomas kintamasis?",["Cukraus tirpimo laikas","Vandens temperatūra","Cukraus kiekis","Vandens kiekis"],"Priklausomas kintamasis – bandymo rezultatas: tirpimo laikas priklauso nuo to, ką tyčia keitėme (temperatūros)."],
 ["Kam reikalingas kontrolinis bandymas (bandymas be tiriamo poveikio)?",["Kad būtų su kuo palyginti rezultatą","Kad bandymas truktų trumpiau","Kad nereikėtų kartoti matavimų","Kad hipotezė tikrai pasitvirtintų"],"Be atskaitos taško nežinome, ar pokytį sukėlė tiriamas poveikis."],
 ["Kodėl bandyme keičiame tik vieną kintamąjį?",["Kad žinotume, kas lėmė rezultatą","Kad bandymas būtų trumpesnis","Kad nereikėtų matuoti","Kad hipotezė visada pasitvirtintų"],"Kelis dalykus pakeitus iškart, priežasties atskirti neįmanoma."],
 ["Tiksliai atlikto bandymo duomenys hipotezę paneigė. Kaip tai vertinti?",["Tai vertingas rezultatas – reikia kelti naują hipotezę","Bandymas nepavyko – duomenis reikia ištrinti","Duomenis reikia pataisyti, kad atitiktų hipotezę","Mokslinis metodas šiam klausimui netinka"],"Paneigta hipotezė – normalus mokslo žingsnis."],
-["Kurioje grafiko ašyje pagal susitarimą atidedamas nepriklausomas kintamasis (tai, ką keičiame)?",["x (horizontalioje)","y (vertikalioje)","Abiejose ašyse","Nė vienoje – jis nežymimas"],"x – ką keičiame, y – ką matuojame."],
+["Kurioje grafiko ašyje pagal susitarimą atidedamas nepriklausomas kintamasis (tai, ką keičiame)?",["x (horizontalioje)","y (vertikalioje)","Abiejose ašyse","Nė vienoje – jis nežymimas"],"x ašyje – tai, ką tyčia keitėme, y ašyje – gautas rezultatas."],
 ["Liniuotės padalos vertė 1 mm. Kokia matavimo paklaida (mm), jei ji laikoma lygia pusei padalos vertės?",{num:0.5,tol:0.001,unit:"mm"},"Paklaida – pusė padalos vertės."],
 ["Kuris klausimas yra mokslinis?",["Ar pasūdytas vanduo užverda aukštesnėje temperatūroje nei nesūdytas?","Kuris ledų skonis geriausias?","Ar mėlyna spalva gražesnė už žalią?","Ar teisinga valgyti mėsą?"],"Į jį galima atsakyti matuojant."]
 ],
-terms:[["Hipotezė","Patikrinamas spėjimas „Jeigu… tai…“"],["Nepriklausomas kintamasis","Tai, ką tyrėjas keičia"],["Priklausomas kintamasis","Tai, ką tyrėjas matuoja"],["Kontroliuojamas kintamasis","Tai, ką tyrėjas laiko vienodą"],["Kontrolinis bandymas","Bandymas be tiriamo poveikio – palyginimui"],["Padalos vertė","Vertė tarp gretimų skalės brūkšnelių"],["Paklaida","Galimas išmatuotos ir tikrosios vertės skirtumas"]],
+terms:[["Hipotezė","Patikrinamas spėjimas „Jeigu… tai…“"],["Nepriklausomas kintamasis","Tai, ką tyrėjas tyčia daro skirtingą"],["Priklausomas kintamasis","Rezultatas, kuris dėl to pasikeičia"],["Kontroliuojamas kintamasis","Tai, kas visuose bandymuose laikoma vienoda"],["Kontrolinis bandymas","Bandymas be tiriamo poveikio – palyginimui"],["Padalos vertė","Vertė tarp gretimų skalės brūkšnelių"],["Paklaida","Galimas išmatuotos ir tikrosios vertės skirtumas"]],
 order:{title:"Sudėliok mokslinio metodo žingsnius nuo pirmo iki paskutinio", items:["Stebėjimas","Klausimas","Hipotezė","Eksperimentas","Duomenų analizė","Išvada","Paskelbimas ir pakartojimas"]}
 });
 

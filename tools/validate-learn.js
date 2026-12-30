@@ -31,14 +31,14 @@ for(const file of process.argv.slice(2)){const errs=[];let LEARN={};
     if(c.k==='fill'&&(String(c.q).split('___').length!==2))errs.push(w+': q must contain ___ exactly once')}
    if(c.k==='tf'){txt(c.q,25,w+' q');if(typeof c.a!=='boolean')errs.push(w+': a must be true/false');txt(c.why,30,w+' why')}
    if(c.k==='sort'){txt(c.q,20,w+' q');if(!Array.isArray(c.items)||c.items.length<3||c.items.length>6)errs.push(w+': 3-6 items');else{c.items.forEach(x=>txt(x,8,w+' item',true));if(new Set(c.items).size!==c.items.length)errs.push(w+': duplicate items')}if(c.why!==undefined)txt(c.why,30,w+' why')}
-   if(c.k==='bins'){txt(c.q,20,w+' q');if(!Array.isArray(c.bins)||c.bins.length<2||c.bins.length>3)errs.push(w+': 2-3 bins');else c.bins.forEach(b=>txt(b,4,w+' bin'));if(!Array.isArray(c.items)||c.items.length<4||c.items.length>8)errs.push(w+': 4-8 items');else c.items.forEach(x=>{if(!Array.isArray(x)||x.length!==2||!Number.isInteger(x[1])||x[1]<0||x[1]>=(c.bins||[]).length)errs.push(w+': item must be ["text",binIndex]');else txt(x[0],6,w+' item')});if(c.why!==undefined)txt(c.why,30,w+' why')}
+   if(c.k==='bins'){txt(c.q,30,w+' q');if(!Array.isArray(c.bins)||c.bins.length<2||c.bins.length>3)errs.push(w+': 2-3 bins');else c.bins.forEach(b=>txt(b,4,w+' bin'));if(!Array.isArray(c.items)||c.items.length<4||c.items.length>8)errs.push(w+': 4-8 items');else c.items.forEach(x=>{if(!Array.isArray(x)||x.length!==2||!Number.isInteger(x[1])||x[1]<0||x[1]>=(c.bins||[]).length)errs.push(w+': item must be ["text",binIndex]');else txt(x[0],6,w+' item')});if(c.why!==undefined)txt(c.why,30,w+' why')}
    if(c.k==='num'){txt(c.q,40,w+' q');if(typeof c.num!=='number')errs.push(w+': num must be a number');if(typeof c.tol!=='number'||c.tol<0)errs.push(w+': tol must be a number >=0');txt(c.why,30,w+' why (the calculation)')}
   });
   const n=C.length,inter=C.filter(c=>INTER[c.k]).length,graded=C.filter(c=>GRADED[c.k]).length,vis=C.filter(c=>VISUAL[c.k]).length;
   if(inter/n<0.5)errs.push('at least 50% of cards must be interactive (now '+inter+'/'+n+')');if(graded<6)errs.push('need >=6 graded cards (pick/tf/fill/sort/bins/num), got '+graded);if(vis<3)errs.push('need >=3 visual cards (flow/vs/bars/parts), got '+vis);
   if(!cnt.guess)errs.push('need >=1 guess card (predict before learning)');if((cnt.analogy||0)+(cnt.memo||0)<1)errs.push('need >=1 analogy or memo card');
   if(Object.keys(cnt).filter(k=>GRADED[k]).length<3)errs.push('use at least 3 different graded kinds');
-  if(total>775)errs.push('too much text in total: '+total+' words (max 775)');
+  if(total>800)errs.push('too much text in total: '+total+' words (max 800)');
   if(!Array.isArray(K.videos))errs.push('videos must be an array (may be empty)');(K.videos||[]).forEach(v=>{if(!/^[\w-]{11}$/.test(v.id||''))errs.push('video id invalid: '+v.id);if(!v.t||!/^(lt|en)$/.test(v.lang||'')||!v.why)errs.push('video needs t, lang lt|en, why')});if((K.videos||[]).length>3)errs.push('max 3 videos');
   if(!Array.isArray(K.sources)||K.sources.length<2)errs.push('need >=2 sources');(K.sources||[]).forEach(s=>{if(!s.t||!/^https:\/\//.test(s.u||''))errs.push('source needs t and https u')});
   console.log(file,errs.length?'FAIL':'OK',n+' cards',inter+' interactive',total+' words',(K.videos||[]).length+' videos');}

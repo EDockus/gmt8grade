@@ -12,8 +12,8 @@ cards:[
 {k:"idea",e:"🥞",t:"Lygini du blynų receptus?",x:"Skirtis gali <b>tik receptas</b>. Šaukšto dydis, keptuvė, kaitra – vienodi: tai kontroliuojami kintamieji. Kitaip nežinosi, kas lėmė skirtumą."},
 {k:"steps",t:"Suplanuok bandymą: ar smulkiau supjaustytos bulvės išverda greičiau?",steps:[
  "<b>Hipotezė:</b> jeigu bulves supjaustysiu mažesniais gabalėliais, tai jos išvirs greičiau.",
- "<b>Keičiu</b> (nepriklausomas kintamasis): gabalėlių dydį.",
- "<b>Matuoju</b> (priklausomas): virimo laiką.",
+ "<b>Tyčia darau skirtingą</b> (nepriklausomas kintamasis): gabalėlių dydį.",
+ "<b>Rezultatas</b> (priklausomas kintamasis): virimo laikas.",
  "<b>Laikau vienodą:</b> vandens kiekį, viryklės kaitrą, bulvių veislę, puodą."],a:"Vienas pokytis, vienas matavimas, visa kita – vienoda."},
 {k:"pick",q:"Tiri, ar daugiau kepimo miltelių – aukštesni keksiukai. Ką laikysi vienodą?",opts:["Orkaitės temperatūrą, kepimo laiką, miltų kiekį","Kepimo miltelių kiekį","Keksiukų aukštį","Nieko – viską keisiu kartu"],why:"Miltelių kiekį keiti, aukštį matuoji, visa kita – vienoda."},
 {k:"vs",t:"Kurį receptą pakartos kitas žmogus?",cols:[{e:"👵",h:"„Iš akies“",items:["Žiupsnelis druskos","Sauja miltų","Kepti iki auksinės spalvos"]},{e:"📋",h:"Protokolas",items:["2 g druskos","200 g miltų","12 min, 180 °C"]}]},
@@ -32,7 +32,7 @@ cards:[
 {k:"num",q:"Viena bulvė 3 kartus storesnė už kitą. Kiek kartų ilgiau ji virs, jei virimo laikas proporcingas storio kvadratui (t ~ L²)?",num:9,tol:0.01,unit:"kart.",why:"Laikas auga kaip storio kvadratas: 3² = 9 kartus."},
 {k:"flow",t:"Skersmuo, kai turi tik siūlą ir liniuotę",steps:[{e:"🧵",x:"Siūlu apjuosk plačiausią kiaušinio vietą"},{e:"📏",x:"Išmatuok siūlo ilgį – apimtį C"},{e:"➗",x:"Skersmuo L = C : π"}],x:"π ≈ 3,14."},
 {k:"num",q:"Siūlo aplink kiaušinį ilgis – 12,56 cm. Koks kiaušinio skersmuo? (π ≈ 3,14)",num:4,tol:0.05,unit:"cm",why:"L = C : π = 12,56 : 3,14 = 4 cm."},
-{k:"bins",q:"Verdi skirtingo dydžio kiaušinius ir stebi trynį. Ką darai su šiuo dydžiu?",bins:["Keičiu","Stebiu","Laikau vienodą"],items:[["Kiaušinio skersmuo",0],["Trynio būklė",1],["Vandens temperatūra",2],["Pradinė kiaušinių temperatūra",2],["Atšaldymas šaltame vandenyje",2]],why:"Dydį renkamės patys, stebime trynį: skystas, kreminis ar kietas. Vanduo visada verdantis – 100 °C."},
+{k:"bins",q:"Verdi mažus ir didelius kiaušinius ir žiūri, koks išėjo trynys. Kas šiame bandyme yra šis dydis?",bins:["Tyčia darau skirtingą","Rezultatas, kurį sužinau","Visur darau vienodą"],items:[["Kiaušinio skersmuo",0],["Trynio būklė",1],["Vandens temperatūra",2],["Pradinė kiaušinių temperatūra",2],["Atšaldymas šaltame vandenyje",2]],why:"Dydį renkamės patys, stebime trynį: skystas, kreminis ar kietas. Vanduo visada verdantis – 100 °C."},
 {k:"idea",e:"🍞",t:"Papildomai: Majaro reakcija",x:"Kai karščiau nei maždaug 140 °C, maisto aminorūgštys reaguoja su cukrumis. Todėl kepsnys ir duonos pluta paruduoja ir skaniai kvepia."},
 {k:"vs",t:"Tavo virtuvė ir Rezerfordo laboratorija",cols:[{e:"🤝",h:"Abu bandymai",items:["Klausimas ir hipotezė","Keičiamas vienas dalykas","Išvada gali hipotezę paneigti"]},{e:"🍳",h:"Virtuvėje",items:["Paprasti prietaisai","Skonis vertinamas subjektyviai"]},{e:"⚛️",h:"Rezerfordo bandyme",items:["Labai tikslūs prietaisai","Tirtas nematomas atomas"]}]},
 {k:"pick",q:"Verdi skirtingo dydžio bulves. Ką daryti, kad visos išvirtų vienu metu?",opts:["Supjaustyti vienodo dydžio gabalėliais","Dideles dėti vėliau už mažas","Įberti daugiau druskos","Smarkiau maišyti"],why:"Dvigubai storesnė bulvė verda apie 4 kartus ilgiau (t ~ L²). Arba dideles dėk anksčiau."}

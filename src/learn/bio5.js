@@ -19,7 +19,7 @@ cards:[
  {e:"🏋️",h:"Griaučių",items:["Ruožuotas, daug branduolių","Valingas","Prie kaulų"]},
  {e:"🫀",h:"Širdies",items:["Ruožuotas, ląstelės šakotos","Nevalingas, nepavargsta","Tik širdyje"]},
  {e:"🌀",h:"Lygusis",items:["Neruožuotas, ląstelės verpstiškos","Nevalingas, lėtas","Vidaus organų, kraujagyslių sienelėse"]}]},
-{k:"bins",q:"Ar šios kūno dalies raumenis gali sutraukti savo valia?",bins:["Valingas","Nevalingas"],items:[["Bicepsas",0],["Širdis",1],["Žarnyno sienelė",1],["Kojos raumenys",0],["Kraujagyslės sienelė",1],["Skrandžio sienelė",1]],why:"Valia valdome tik griaučių raumenis. Širdies ir lygieji dirba patys."},
+{k:"bins",q:"Ar šios kūno dalies raumenis gali sutraukti savo valia?",bins:["Taip – valingas","Ne – nevalingas"],items:[["Bicepsas",0],["Širdis",1],["Žarnyno sienelė",1],["Kojos raumenys",0],["Kraujagyslės sienelė",1],["Skrandžio sienelė",1]],why:"Valia valdome tik griaučių raumenis. Širdies ir lygieji dirba patys."},
 {k:"parts",t:"Nervinis audinys",items:[
  {e:"🧠",h:"Neuronas",x:"Nervinė ląstelė – kūnas su ataugomis. Perduoda informaciją elektriniais impulsais."},
  {e:"🌿",h:"Dendritai",x:"Trumpos šakotos ataugos – priima signalą."},
