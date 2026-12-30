@@ -8,4 +8,5 @@ out = html.replace("/*DATA*/", data)
 cyr = sorted(set(re.findall(r"[\u0400-\u04FF]", out)))
 assert not cyr, f"Cyrillic characters found: {cyr}"
 (pathlib.Path(__file__).parent / "GMT-gidas.html").write_text(out, encoding="utf-8")
+(pathlib.Path(__file__).parent / "index.html").write_text(out, encoding="utf-8")  # GitHub Pages entry
 print("built", len(out)//1024, "KB")

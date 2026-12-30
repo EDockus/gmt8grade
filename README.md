@@ -6,3 +6,5 @@ Interaktyvus 8 klasės gamtos mokslų (biologija, chemija, fizika) mokymosi gida
 - `src/app.html` – programos karkasas; `src/data-*.js`, `src/m2-*.js`, `src/m3-*.js` – temos; `src/learn/*.js` – greiti kursai.
 - `python3 build.py` – sugeneruoja `GMT-gidas.html`.
 - `node tools/validate-learn.js src/learn/<id>.js` – patikrina greito kurso failą.
+
+Svetainė: https://edockus.github.io/gmt8grade/ (`index.html` – ta pati `GMT-gidas.html` kopija, sugeneruojama `build.py`).
