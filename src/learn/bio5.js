@@ -19,7 +19,7 @@ cards:[
  {e:"🏋️",h:"Griaučių",items:["Ruožuotas, daug branduolių","Valingas","Prie kaulų"]},
  {e:"🫀",h:"Širdies",items:["Ruožuotas, ląstelės šakotos","Nevalingas, nepavargsta","Tik širdyje"]},
  {e:"🌀",h:"Lygusis",items:["Neruožuotas, ląstelės verpstiškos","Nevalingas, lėtas","Vidaus organų, kraujagyslių sienelėse"]}]},
-{k:"bins",q:"Ar gali jį sutraukti savo valia?",bins:["Valingas","Nevalingas"],items:[["Bicepsas",0],["Širdis",1],["Žarnyno sienelė",1],["Kojos raumenys",0],["Kraujagyslės sienelė",1],["Skrandžio sienelė",1]],why:"Valia valdome tik griaučių raumenis. Širdies ir lygieji dirba patys."},
+{k:"bins",q:"Ar šios kūno dalies raumenis gali sutraukti savo valia?",bins:["Valingas","Nevalingas"],items:[["Bicepsas",0],["Širdis",1],["Žarnyno sienelė",1],["Kojos raumenys",0],["Kraujagyslės sienelė",1],["Skrandžio sienelė",1]],why:"Valia valdome tik griaučių raumenis. Širdies ir lygieji dirba patys."},
 {k:"parts",t:"Nervinis audinys",items:[
  {e:"🧠",h:"Neuronas",x:"Nervinė ląstelė – kūnas su ataugomis. Perduoda informaciją elektriniais impulsais."},
  {e:"🌿",h:"Dendritai",x:"Trumpos šakotos ataugos – priima signalą."},
@@ -42,16 +42,16 @@ cards:[
  {e:"🛡️",h:"Leukocitai",x:"Gina nuo infekcijų."},
  {e:"🩹",h:"Trombocitai",x:"Krešina kraują – stabdo kraujavimą."},
  {e:"🌊",h:"Plazma",x:"Skystoji dalis: neša maisto medžiagas, hormonus, atliekas, šilumą."}]},
-{k:"bins",q:"Kieno tai darbas?",bins:["Eritrocitų","Leukocitų","Trombocitų"],items:[["Neša deguonį",0],["Naikina mikrobus",1],["Užkemša žaizdą",2],["Neša CO₂",0]]},
+{k:"bins",q:"Kurie kraujo kūneliai atlieka šį darbą?",bins:["Eritrocitų","Leukocitų","Trombocitų"],items:[["Neša deguonį",0],["Naikina mikrobus",1],["Užkemša žaizdą",2],["Suteikia kraujui raudoną spalvą",0]]},
 {k:"idea",e:"💧",t:"Limfa – organizmo drenažas",x:"Surenka audinių skysčio perteklių ir grąžina į kraują – nesusidaro tinimų. Limfmazgiuose mikrobai sulaikomi ir naikinami. Taip palaikoma pastovi vidinė terpė – <b>homeostazė</b>."},
-{k:"tf",q:"Jei limfa nebegrąžintų skysčio į kraują, audiniai imtų tinti.",a:true,why:"Skysčio perteklius kauptųsi audiniuose. Limfa palaiko pastovų jo kiekį."},
+{k:"tf",q:"Jei limfa nebegrąžintų audinių skysčio pertekliaus į kraują, audiniai imtų tinti.",a:true,why:"Skysčio perteklius kauptųsi audiniuose. Limfa palaiko pastovų jo kiekį."},
 {k:"steps",t:"Skrandis: kiek audinių dirba viename organe?",steps:[
  "<b>Epitelinis</b> iškloja vidų ir išskiria sultis.",
  "<b>Lygieji raumenys</b> maišo maistą.",
  "<b>Nervinis</b> viską valdo.",
  "<b>Jungiamasis</b> (su krauju) jungia ir maitina.",
  "Sutrinka vienas – organas nebeatlieka savo funkcijos."],a:"Visi 4 tipai. Organas – keli audiniai, dirbantys kartu."},
-{k:"pick",q:"Tai kodėl širdis plaka visą gyvenimą be tavo komandos?",opts:["Širdies raumuo nevalingas ir nepavargsta","Ją sudaro lygieji raumenys","Ją sutraukia griaučių raumenys"],why:"Širdies raumuo ruožuotas kaip griaučių, bet dirba pats ir be poilsio."}
+{k:"pick",q:"Kodėl širdis plaka visą gyvenimą, nors sąmoningai jos nevaldai?",opts:["Širdies raumuo nevalingas ir nepavargsta","Ją sudaro lygieji raumenys","Ją valia sutraukia griaučių raumenys"],why:"Širdies raumuo ruožuotas kaip griaučių, bet dirba pats ir be poilsio."}
 ],
 videos:[
 {id:"MB6mE6weCS4",t:"GCSE Biology - Levels of Organisation  - Cells, Tissues, Organs and Organ Systems (2026/27 exams)",lang:"en",min:4,why:"kaip ląstelės sudaro audinius, audiniai – organus"},

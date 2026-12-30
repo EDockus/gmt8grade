@@ -8,7 +8,7 @@ cards:[
  {e:"🔤",h:"Vienetas",x:"Niutonas (N)."},
  {e:"🪝",h:"Dinamometras",x:"Matuoja jėgą: spyruoklė, skalė su nuline padėtimi, kabliukas."},
  {e:"🧲",h:"Dvi grupės",x:"<b>Kontaktinės</b> veikia tik liečiantis. <b>Nekontaktinės</b> veikia per atstumą."}]},
-{k:"bins",q:"Ar jėgai reikia prisilietimo?",bins:["Kontaktinė","Nekontaktinė"],items:[["Trintis",0],["Gravitacija",1],["Tamprumo jėga",0],["Magnetinė jėga",1],["Oro pasipriešinimas",0],["Elektrinė jėga",1],["Atramos reakcija",0]]},
+{k:"bins",q:"Ši jėga kontaktinė (veikia tik liečiantis) ar nekontaktinė (veikia per atstumą)?",bins:["Kontaktinė","Nekontaktinė"],items:[["Trintis",0],["Gravitacijos jėga",1],["Tamprumo jėga",0],["Magnetinė jėga",1],["Oro pasipriešinimas",0],["Elektrinė jėga",1],["Atramos reakcijos jėga",0]]},
 {k:"parts",t:"4 fundamentaliosios sąveikos ir nešėjai",items:[
  {e:"💪",h:"Stiprioji",x:"<b>Gliuonas</b>"},
  {e:"⚡",h:"Elektromagnetinė",x:"<b>Fotonas</b>"},
@@ -20,13 +20,13 @@ cards:[
  "<b>a = F / m</b>",
  "a = 10 / 0,5 = <b>20 m/s²</b>",
  "2 kg kamuoliui: 10 / 2 = 5 m/s². Masė didesnė, pagreitis mažesnis."],a:"20 m/s²"},
-{k:"num",q:"60 kg riedlentininką stumia 120 N jėga. Koks pagreitis?",num:2,tol:0.01,unit:"m/s²",why:"a = 120 / 60 = 2 m/s²."},
-{k:"tf",q:"12 000 kg sunkvežimį sustabdyti sunkiau nei 1200 kg automobilį (greitis tas pats).",a:true,why:"Masė ir inertiškumas 10 kartų didesni: taip pat stabdyti reikia 10 kartų didesnės jėgos."},
+{k:"num",q:"60 kg masės riedlentininką stumia 120 N jėga (trinties nepaisome). Koks jo pagreitis?",num:2,tol:0.01,unit:"m/s²",why:"a = 120 / 60 = 2 m/s²."},
+{k:"tf",q:"Tuo pačiu greičiu važiuojantį 12 000 kg sunkvežimį sustabdyti sunkiau nei 1200 kg automobilį.",a:true,why:"Masė ir inertiškumas 10 kartų didesni – reikia 10 kartų didesnės stabdymo jėgos."},
 {k:"idea",e:"🌍",t:"Visuotinės traukos dėsnis (Niutonas)",big:"F = G·m₁·m₂ / r²",x:"Vienas kitą traukia <b>visi</b> kūnai. Didesnės masės – stipriau. Didesnis atstumas – silpniau, net <b>kvadratu</b>. G = 6,67·10⁻¹¹ N·m²/kg²."},
 {k:"steps",t:"Kaip pakis trauka, jei: a) atstumas padidės 3 kartus; b) masės padidės 2 ir 4 kartus?",steps:[
  "a) r apačioje ir kvadratu: 3² = 9 → <b>sumažės 9 kartus</b>.",
  "b) masės viršuje, dauginamos: 2 · 4 = 8 → <b>padidės 8 kartus</b>."],a:"Sumažės 9 kartus; padidės 8 kartus."},
-{k:"pick",q:"Atstumas tarp kūnų padidėjo 2 kartus. Traukos jėga…",opts:["sumažėjo 4 kartus","sumažėjo 2 kartus","padidėjo 4 kartus","nepakito"],why:"F ~ 1 / r², o 2² = 4."},
+{k:"pick",q:"Atstumas tarp kūnų padidėjo 2 kartus. Kaip pakito jų gravitacinės traukos jėga?",opts:["Sumažėjo 4 kartus","Sumažėjo 2 kartus","Padidėjo 4 kartus","Nepakito"],why:"F ~ 1 / r², o 2² = 4."},
 {k:"idea",e:"⚖️",t:"Kavendišas: trauka laboratorijoje",x:"Sukamosiomis svarstyklėmis išmatavo silpnutę trauką tarp <b>švino rutulių</b>. Vadinasi, traukia visi kūnai, ne tik planetos. Taip sužinota G ir Žemės masė."},
 {k:"bars",t:"Laisvojo kritimo pagreitis g",u:"m/s²",rows:[{l:"Mėnulis",v:1.6,s:"1,6"},{l:"Žemė",v:9.8,s:"9,8"},{l:"Jupiteris",v:24.8,s:"24,8"}],x:"<b>g = G·M / R²</b>: lemia dangaus kūno masė ir spindulys. Jupiterio masė: apie 318 Žemės masių."},
 {k:"steps",t:"70 kg kosmonauto sunkio jėga Žemėje, Mėnulyje, Jupiteryje?",steps:[
@@ -35,12 +35,12 @@ cards:[
  "Mėnulyje: 70 · 1,6 = <b>112 N</b>",
  "Jupiteryje: 70 · 24,8 = <b>1736 N</b>",
  "Masė visur ta pati – <b>70 kg</b>."],a:"686 N; 112 N; 1736 N."},
-{k:"num",q:"Kuprinė – 5 kg. Kokia jos sunkio jėga Mėnulyje (g = 1,6 m/s²)?",num:8,tol:0.05,unit:"N",why:"F = m·g = 5 · 1,6 = 8 N."},
+{k:"num",q:"Kuprinės masė 5 kg. Kokia sunkio jėga ją veikia Mėnulyje (g = 1,6 m/s²)?",num:8,tol:0.05,unit:"N",why:"F = m·g = 5 · 1,6 = 8 N."},
 {k:"vs",t:"Kas yra gravitacija?",cols:[
  {e:"🍎",h:"Niutonas",items:["Traukos jėga","Tarp visų masių"]},
  {e:"🌌",h:"Einšteinas, 1915",items:["Masė išlenkia erdvėlaikį","Kūnai ir šviesa juda išlinkimu","Jėgos kaip tokios nėra"]}]},
 {k:"flow",t:"1919 m.: egzaminas Einšteinui",steps:[{e:"🌑",x:"Visiškas Saulės užtemimas"},{e:"📸",x:"Fotografuojamos žvaigždės šalia Saulės"},{e:"↪️",x:"Jų padėtys pasislinkusios"},{e:"✅",x:"Tiek, kiek numatė Einšteinas"}]},
-{k:"pick",q:"Kodėl 1919 m. žvaigždės šalia Saulės atrodė pasislinkusios?",opts:["Saulės masė išlenkė jų šviesą","Žvaigždės pajudėjo","Šviesą nupūtė Saulės vėjas"],why:"Masė išlenkia erdvėlaikį, todėl šviesa pro Saulę eina lenktu keliu."},
+{k:"pick",q:"Kodėl per 1919 m. Saulės užtemimą žvaigždės šalia Saulės atrodė pasislinkusios?",opts:["Saulės masė išlenkė jų šviesą","Žvaigždės pajudėjo","Šviesą nupūtė Saulės vėjas"],why:"Masė išlenkia erdvėlaikį, todėl šviesa pro Saulę eina lenktu keliu."},
 {k:"parts",t:"Įcentrinė jėga: kas suka ratu?",items:[
  {e:"🎯",h:"Kas ji?",x:"Jėga į apskritimo centrą: F = m·a. Ją atlieka kuri nors kita jėga."},
  {e:"🌙",h:"Mėnulis orbitoje",x:"Gravitacija."},
@@ -50,8 +50,8 @@ cards:[
 {k:"flow",t:"Potvyniai ir atoslūgiai",steps:[{e:"🌙",x:"Mėnulis artimesnį vandenį traukia stipriau"},{e:"🌊",x:"Susidaro du vandens kauburiai"},{e:"🌍",x:"Žemė sukasi"},{e:"🔁",x:"Per parą: 2 potvyniai, 2 atoslūgiai"}],x:"Saulė irgi prisideda, tik silpniau."},
 {k:"guess",q:"Kur Žemėje svertum mažiausiai?",opts:["Prie pusiaujo","Ašigalyje","Visur vienodai"],a:0,x:"Prie pusiaujo ir aukštai kalnuose esi toliau nuo Žemės centro, o Žemės sukimasis svorį dar sumažina. Įtakos turi ir uolienų tankis (GRACE žemėlapiai)."},
 {k:"idea",e:"🛰️",t:"Nesvarumas",big:"svoris = 0",x:"Laisvai krintantis kūnas <b>nespaudžia atramos ir netempia pakabos</b>. Stotis visą laiką krinta aplink Žemę. Masė ir sunkio jėga nedingsta!"},
-{k:"pick",q:"Kas automobiliui posūkyje atlieka įcentrinės jėgos vaidmenį?",opts:["Padangų trintis","Išcentrinė jėga","Variklio trauka"],why:"Trintis traukia į posūkio centrą. Išcentrinė jėga tik tariama."},
-{k:"pick",q:"Tai kodėl kosmonautai stotyje sklando?",opts:["Jie kartu su stotimi laisvai krinta","Ten nėra gravitacijos","Jų masė lygi nuliui"],why:"Krisdami nespaudžia grindų: svoris nulinis. Gravitacija veikia ir laiko stotį orbitoje."}
+{k:"pick",q:"Kuri jėga automobiliui posūkyje atlieka įcentrinės jėgos vaidmenį?",opts:["Padangų trintis su keliu","Išcentrinė jėga","Automobilio sunkio jėga"],why:"Trintis traukia į posūkio centrą. Išcentrinė jėga tik tariama."},
+{k:"pick",q:"Kodėl kosmonautai kosminėje stotyje sklando?",opts:["Jie kartu su stotimi laisvai krinta","Ten nėra gravitacijos","Jų masė lygi nuliui"],why:"Krisdami nespaudžia grindų: svoris nulinis. Gravitacija veikia ir laiko stotį orbitoje."}
 ],
 videos:[
 {id:"47GnGNQ_-CI",t:"Fizika prie kavos: Kaip veikia silpniausia iš gamtos jėgų - gravitacija? I dalis",lang:"lt",min:5,why:"lietuviškai apie gravitaciją – silpniausią iš keturių sąveikų"},

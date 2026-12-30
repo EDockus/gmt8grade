@@ -28,7 +28,7 @@ cards:[
  {e:"☂️",h:"Medūza",x:"Sutraukia skėtį ir išstumia vandenį – juda reaktyviai."},
  {e:"🐙",h:"Aštuonkojis",x:"Skubėdamas išstumia vandenį pro piltuvą (reaktyviai), šiaip ropoja čiuptuvais."},
  {e:"⭐",h:"Jūrų žvaigždė",x:"Ambulakrinės kojelės – daugybė vamzdelių, į kuriuos pumpuojamas vanduo."}]},
-{k:"pick",q:"Kuo juda jūrų žvaigždė?",opts:["Ambulakrinėmis kojelėmis","Raumeninga koja","Nariuotomis kojomis","Šereliais"],why:"Kojeles ištiesia vandens slėgis – tai dygiaodžių vandens indų sistema."},
+{k:"pick",q:"Kuo ropoja jūrų žvaigždė?",opts:["Ambulakrinėmis kojelėmis","Raumeninga koja","Nariuotomis kojomis","Šereliais"],why:"Kojeles ištiesia vandens slėgis – tai dygiaodžių vandens indų sistema."},
 {k:"tf",q:"Reaktyviai judantis gyvūnas išstumia vandenį į vieną pusę, o pats juda į priešingą.",a:true,why:"Kaip raketa ar atrištas balionas. Taip juda medūza ir skubantis aštuonkojis."},
 {k:"vs",t:"Moliuskų grupės",cols:[
  {e:"🐌",h:"Pilvakojai",items:["Sraigės, šliužai","Viena kriauklė arba jos nėra"]},
@@ -43,15 +43,15 @@ cards:[
  {e:"🕷️",h:"Voragyviai",items:["2 dalys: galvakrūtinė ir pilvelis","8 kojos","Antenų nėra","Vorai, erkės, skorpionai"]},
  {e:"🦞",h:"Vėžiagyviai",items:["Dažniausiai galvakrūtinė ir pilvelis","10 ar daugiau kojų","2 poros antenų","Žiaunos; vėžiai, krabai, krevetės"]}]},
 {k:"memo",t:"Kodai: 6–8–10 ir 1–0–2",x:"Kojos: vabzdys <b>6</b>, voras <b>8</b>, vėžys <b>10</b> ar daugiau. Antenų poros: <b>1</b>, <b>0</b>, <b>2</b>."},
-{k:"bins",q:"Kuriai grupei priklauso?",bins:["Vabzdžiai","Voragyviai","Vėžiagyviai"],items:[["Skruzdėlė",0],["Erkė",1],["Krabas",2],["Žiogas",0],["Skorpionas",1],["Krevetė",2]],why:"Erkė turi 8 kojas ir neturi antenų – ji ne vabzdys, o voragyvis."},
-{k:"num",q:"Radai gyvį su 8 kojomis ir be antenų. Iš kiek dalių sudarytas jo kūnas?",num:2,tol:0,unit:"dalys",why:"8 kojos ir jokių antenų – voragyvis. Jo kūnas: galvakrūtinė ir pilvelis."},
+{k:"bins",q:"Kuriai nariuotakojų grupei priklauso šis gyvūnas?",bins:["Vabzdžiai","Voragyviai","Vėžiagyviai"],items:[["Skruzdėlė",0],["Erkė",1],["Krabas",2],["Žiogas",0],["Skorpionas",1],["Krevetė",2]],why:"Erkė turi 8 kojas ir neturi antenų – ji ne vabzdys, o voragyvis."},
+{k:"num",q:"Nariuotakojis turi 8 kojas ir neturi antenų. Iš kiek pagrindinių dalių (skyrių) sudarytas jo kūnas?",num:2,tol:0,unit:"dalys",why:"8 kojos ir jokių antenų – voragyvis. Jo kūnas: galvakrūtinė ir pilvelis."},
 {k:"parts",t:"Kaip juda nariuotakojai?",items:[
  {e:"🐜",h:"Vaikšto ir bėga",x:"Nariuotomis kojomis."},
  {e:"🦗",h:"Šokinėja",x:"Žiogai, blusos – ilgos užpakalinės kojos."},
  {e:"🦋",h:"Skraido",x:"Sparnais – tik vabzdžiai, vieninteliai skraidantys bestuburiai."},
  {e:"🦐",h:"Plaukia",x:"Vėžiai, vandens blakės."}]},
-{k:"sort",q:"Sudėk nėrimosi eigą",items:["Šarvas tampa per ankštas","Senas šarvas numetamas","Naujas minkštas šarvas išsitempia","Šarvas sukietėja"]},
-{k:"tf",q:"Ką tik išsinėręs krabas apsaugotas geriau nei prieš nėrimąsi.",a:false,why:"Naujas šarvas dar minkštas, todėl krabas labai pažeidžiamas. Bet tik taip jis gali užaugti – štai kam tas triukas."}
+{k:"sort",q:"Sudėk nariuotakojo nėrimosi etapus nuo pirmo iki paskutinio",items:["Šarvas tampa per ankštas","Senas šarvas numetamas","Naujas minkštas šarvas išsitempia","Šarvas sukietėja"]},
+{k:"tf",q:"Ką tik išsinėręs krabas apsaugotas geriau nei prieš nėrimąsi.",a:false,why:"Naujas šarvas dar minkštas, todėl krabas labai pažeidžiamas. Bet tik nerdamasis jis gali užaugti."}
 ],
 videos:[
 {id:"C7NEj5te4L4",t:"Molting Is Horrifying",lang:"en",min:3,why:"kodėl ir kaip nariuotakojai neriasi"},

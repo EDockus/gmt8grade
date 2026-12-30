@@ -28,9 +28,9 @@ cards:[
  {e:"🟡",h:"Kuokeliai",x:"Kotelis ir dulkinė. Gamina žiedadulkes."},
  {e:"🏺",h:"Piestelė",x:"Purka sugauna žiedadulkes, žemiau – liemenėlis ir mezginė su sėklapradžiais."}]},
 {k:"flow",t:"Nuo žiedo iki obuolio",steps:[{e:"🐝",x:"Žiedadulkė patenka ant purkos"},{e:"🏺",x:"Mezginėje apvaisinamas sėklapradis"},{e:"🌰",x:"Sėklapradis virsta sėkla"},{e:"🍎",x:"Mezginė virsta vaisiumi"}],x:"Sėklapradžiai apgaubti mezginės – todėl „gaubtasėkliai“. Vaisius sėklas saugo ir padeda išplatinti."},
-{k:"bins",q:"Kieno tai požymis?",bins:["Plikasėkliai","Gaubtasėkliai"],items:[["Kankorėžiai",0],["Žiedai",1],["Vaisiai",1],["Spygliai",0],["Sakai",0],["Mezginė",1]],why:"„Plikos“ sėklos guli atviros ant žvynų, „apgaubtos“ – vaisiuje."},
+{k:"bins",q:"Kuriai augalų grupei būdingas šis požymis?",bins:["Plikasėkliams","Gaubtasėkliams"],items:[["Kankorėžiai",0],["Žiedai",1],["Vaisiai",1],["Spygliai",0],["Atviros sėklos ant žvynų",0],["Mezginė",1]],why:"„Plikos“ sėklos guli atviros ant žvynų, „apgaubtos“ – vaisiuje."},
 {k:"pick",q:"Kuri žiedo dalis gamina žiedadulkes?",opts:["Kuokeliai","Piestelė","Taurėlapiai","Vainiklapiai"],why:"Žiedadulkės susidaro kuokelių dulkinėse. Piestelė jas tik sugauna purka."},
-{k:"sort",q:"Sudėliok kelią nuo žiedo iki vaisiaus",items:["Žiedadulkė ant purkos","Apvaisinamas sėklapradis","Sėkla mezginėje","Subrendęs vaisius"]},
+{k:"sort",q:"Sudėk įvykius iš eilės: nuo apdulkinimo iki subrendusio vaisiaus",items:["Žiedadulkė patenka ant purkos","Apvaisinamas sėklapradis","Sėklapradis virsta sėkla","Subręsta vaisius su sėklomis"]},
 {k:"parts",t:"Pasakyk, koks žiedas – pasakysiu, kas svečias",items:[
  {e:"🐝",h:"Bitės",x:"Mėlyni, geltoni, kvapnūs, su „nusileidimo aikštele“."},
  {e:"🐦",h:"Paukščiai (kolibriai)",x:"Raudoni, vamzdiški, bekvapiai, daug nektaro."},
@@ -41,9 +41,9 @@ cards:[
  {e:"🌾",h:"Vienaskilčiai",items:["1 sėklaskiltė","Gyslos lygiagrečios arba lankiškos","Žiedo dalių po 3","Kuokštinė šaknų sistema"]},
  {e:"🫘",h:"Dviskilčiai",items:["2 sėklaskiltės","Gyslos tinkliškos","Žiedo dalių po 4 arba 5","Liemeninė šaknų sistema"]}]},
 {k:"memo",t:"Žolė prieš pupą",x:"Vienaskiltis – kaip <b>žolė</b>: lapas su lygiagrečiomis gyslomis, šaknų kuokštas. Dviskiltis – kaip <b>pupa</b>: sėkla skyla į dvi puses, lapas tinkliškas, viena pagrindinė šaknis."},
-{k:"bins",q:"Vienaskiltis ar dviskiltis?",bins:["Vienaskilčiai","Dviskilčiai"],items:[["Kvietys",0],["Pupa",1],["Kukurūzas",0],["Pomidoras",1],["Tulpė",0],["Saulėgrąža",1],["Svogūnas",0],["Obelis",1]],why:"Dar vienaskilčiai: orchidėjos, lelijos, bananai. Dviskilčiai: žirniai, rožės, klevai."},
-{k:"tf",q:"Augalo žiedas turi 5 vainiklapius, lapų gyslos tinkliškos. Tai vienaskiltis.",a:false,why:"Tai dviskilčio požymiai. Vienaskilčio žiedo dalių būtų po 3, o gyslos lygiagrečios."},
-{k:"fill",q:"Permo periode klimatas tapo ___ , todėl ėmė vyrauti sėkliniai augalai.",opts:["sausesnis ir vėsesnis","drėgnesnis ir šiltesnis","toks pat kaip anksčiau"],why:"Besėkliams daugintis būtinas vanduo. Sėklai ir žiedadulkei jo nereikia."},
+{k:"bins",q:"Vienaskiltis ar dviskiltis šis augalas?",bins:["Vienaskilčiai","Dviskilčiai"],items:[["Kvietys",0],["Pupa",1],["Kukurūzas",0],["Pomidoras",1],["Tulpė",0],["Saulėgrąža",1],["Svogūnas",0],["Obelis",1]],why:"Dar vienaskilčiai: orchidėjos, lelijos, bananai. Dviskilčiai: žirniai, rožės, klevai."},
+{k:"tf",q:"Augalo žiedas turi 5 vainiklapius, lapų gyslos tinkliškos. Šis augalas – vienaskiltis.",a:false,why:"Tai dviskilčio požymiai. Vienaskilčio žiedo dalių būtų po 3, o gyslos lygiagrečios."},
+{k:"fill",q:"Permo periode klimatas tapo ___, todėl ėmė vyrauti sėkliniai augalai.",opts:["sausesnis ir vėsesnis","drėgnesnis ir šiltesnis","toks pat kaip anksčiau"],why:"Besėkliams daugintis būtinas vanduo. Sėklai ir žiedadulkei jo nereikia."},
 {k:"pick",q:"Kodėl pušis paleidžia debesis žiedadulkių, o obelis – ne?",opts:["Pušį apdulkina vėjas, obelį – vabzdžiai","Pušis didesnė už obelį","Obelis žiedadulkių negamina"],why:"Vėjas neša aklai – reikia milžiniško kiekio. Bitė pristato tiksliai, todėl obeliai užtenka kur kas mažiau."}
 ],
 videos:[

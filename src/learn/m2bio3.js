@@ -6,7 +6,7 @@ cards:[
  {e:"🌱",h:"Augalinė",items:["Celiuliozinė sienelė","Chloroplastai – fotosintezė","Didelė centrinė vakuolė","Atsargos – krakmolas"]},
  {e:"🐾",h:"Gyvūninė",items:["Sienelės nėra","Chloroplastų nėra","Didelės vakuolės nėra"]},
  {e:"🍄",h:"Grybinė",items:["Sienelė iš chitino","Chloroplastų nėra","Minta gatavomis organinėmis medžiagomis"]}]},
-{k:"bins",q:"Kieno tai ląstelė?",bins:["Augalo","Gyvūno","Grybo"],items:[["Sienelė iš celiuliozės",0],["Sienelė iš chitino",2],["Jokios sienelės",1],["Turi chloroplastų",0],["Kaupia krakmolą",0]],why:"Sienelę turi ir augalas, ir grybas, bet iš skirtingų medžiagų. Chloroplastai – tik augalo."},
+{k:"bins",q:"Kurios ląstelės tai požymis?",bins:["Augalo ląstelės","Gyvūno ląstelės","Grybo ląstelės"],items:[["Sienelė iš celiuliozės",0],["Sienelė iš chitino",2],["Neturi ląstelės sienelės",1],["Turi chloroplastų",0],["Kaupia krakmolą",0]],why:"Sienelę turi ir augalas, ir grybas, bet iš skirtingų medžiagų. Chloroplastai – tik augalo."},
 {k:"parts",t:"Augalo audiniai",items:[
  {e:"🧥",h:"Dengiamasis",x:"Epidermis su žiotelėmis: saugo augalą ir reguliuoja dujų apykaitą."},
  {e:"🧱",h:"Pamatinis",x:"Parenchima – fotosintezė ir atsargos; kolenchima ir sklerenchima – atrama."},
@@ -25,7 +25,7 @@ cards:[
  {e:"🎈",h:"Daugintis → sporos",x:"Lengvos ląstelės tvirtu apvalkalu – jas išnešioja vėjas."},
  {e:"🏗️",h:"Stovėti stačiam → indai",x:"Tvirti indai ne tik neša vandenį, bet ir remia augalą."}]},
 {k:"analogy",e:"🧥",t:"Kutikulė – kaip neperšlampama striukė",x:"Vaškas nepraleidžia vandens, todėl lapas neišdžiūsta. Bet aklinai užsegta striukė uždusintų – todėl yra <b>žiotelės</b>: angelės, per kurias augalas keičiasi dujomis su aplinka."},
-{k:"pick",q:"Kas saugo sausumos augalą nuo išdžiūvimo?",opts:["Kutikulė","Rizoidai","Sporos","Chloroplastai"],why:"Kutikulė – vandens nepraleidžiantis vaškinis sluoksnis ant lapų ir stiebų epidermio."},
+{k:"pick",q:"Kas saugo sausumos augalo lapus ir stiebus nuo išdžiūvimo?",opts:["Kutikulė","Rizoidai","Sporos","Chloroplastai"],why:"Kutikulė – vandens nepraleidžiantis vaškinis sluoksnis ant lapų ir stiebų epidermio."},
 {k:"vs",t:"Spora ar sėkla?",cols:[
  {e:"🎈",h:"Spora",items:["Mikroskopinė, dažniausiai viena ląstelė","Tvirtas apvalkalas","Nėra gemalo ir maisto atsargų"]},
  {e:"🥜",h:"Sėkla",items:["Daugialąstė","Turi gemalą","Turi maisto atsargų"]}]},
@@ -41,13 +41,13 @@ cards:[
  {e:"🌱",h:"Tikri organai",x:"Šaknys, stiebai ir lapai."},
  {e:"🌿",h:"Kas jie?",x:"Paparčiai (kelminis papartis), asiūkliai (dirvinis asiūklis), pataisai (pataisas varinčius)."},
  {e:"⛏️",h:"Akmens anglys",x:"Senovėje jų giminaičiai buvo medžio dydžio ir sudarė akmens anglių klodus."}]},
-{k:"bins",q:"Samana ar sporinis induotis?",bins:["Samanos","Sporiniai induočiai"],items:[["Kiminas",0],["Kelminis papartis",1],["Dirvinis asiūklis",1],["Kerpsamanė",0],["Pataisas varinčius",1]],why:"Paparčiai, asiūkliai ir pataisai turi indus. Kiminas ir kerpsamanės – ne."},
+{k:"bins",q:"Kuriai augalų grupei priklauso šis augalas?",bins:["Samanos","Sporiniai induočiai"],items:[["Kiminas",0],["Kelminis papartis",1],["Dirvinis asiūklis",1],["Kerpsamanė",0],["Pataisas varinčius",1]],why:"Paparčiai, asiūkliai ir pataisai turi indus. Kiminas ir kerpsamanės – ne."},
 {k:"idea",e:"💧",t:"Kas juos vienija?",big:"Sporos + vanduo",x:"Ir samanos, ir sporiniai induočiai dauginasi <b>sporomis</b>, neturi žiedų ir sėklų. Apvaisinimui būtinas <b>vanduo</b>: vyriškoji lytinė ląstelė iki kiaušialąstės turi nuplaukti."},
 {k:"pick",q:"Ko būtinai reikia samanų ir paparčių apvaisinimui?",opts:["Vandens","Vabzdžių","Vėjo"],why:"Vyriškosios lytinės ląstelės plaukia vandens lašeliu. Vėjas išnešioja tik sporas."},
 {k:"pick",q:"Kodėl paparčiai užauga didesni už samanas?",opts:["Jie turi apytakinius audinius","Jie turi sėklas","Jie neturi kutikulės","Jie dauginasi sporomis"],why:"Indai išnešioja vandenį po visą augalą ir suteikia atramą. Sėklų paparčiai neturi."},
-{k:"fill",q:"Augalai, kurie turi indus, bet neturi sėklų, vadinami ___ .",opts:["sporiniais induočiais","samanomis","plikasėkliais"],why:"Samanos – be indų ir be sėklų. Plikasėkliai – su indais ir su sėklomis."},
-{k:"sort",q:"Sudėk augalų grupes nuo seniausių iki jauniausių",items:["Žaliadumbliai","Samanos","Sporiniai induočiai","Plikasėkliai","Gaubtasėkliai"],why:"Pirma atsirado indai, paskui sėklos, galiausiai – žiedai ir vaisiai."},
-{k:"tf",q:"Samanos žemos, nes neturi indų, kurie neštų vandenį aukštyn ir remtų kūną.",a:true,why:"Štai tas trūkstamas „išradimas“ – apytakiniai audiniai. Paparčiai juos turi, todėl ir stiebiasi aukštyn."}
+{k:"fill",q:"Augalai, kurie turi indus, bet neturi sėklų, vadinami ___.",opts:["sporiniais induočiais","samanomis","plikasėkliais"],why:"Samanos – be indų ir be sėklų. Plikasėkliai – su indais ir su sėklomis."},
+{k:"sort",q:"Sudėk augalų grupes nuo seniausiai atsiradusios iki jauniausios",items:["Žaliadumbliai","Samanos","Sporiniai induočiai","Plikasėkliai","Gaubtasėkliai"],why:"Pirma atsirado indai, paskui sėklos, galiausiai – žiedai ir vaisiai."},
+{k:"tf",q:"Samanos žemos, nes neturi indų, kurie neštų vandenį aukštyn ir remtų kūną.",a:true,why:"Samanos neturi apytakinių audinių. Paparčiai juos turi, todėl ir stiebiasi aukštyn."}
 ],
 videos:[
 {id:"5WSPPev2Nxw",t:"Augalų karalystė. Samanos",lang:"lt",min:18,why:"lietuviška pamoka apie samanas"},

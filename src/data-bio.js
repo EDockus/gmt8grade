@@ -14,7 +14,7 @@ qa:[
 ["Kas yra nukleoidas? Kokią funkciją jis atlieka?","Nukleoidas – citoplazmos sritis, kurioje yra bakterijos žiedinė DNR (ji neapgaubta membrana). Jame saugoma genetinė informacija, valdanti visas ląstelės funkcijas."],
 ["Kas yra plazmidė? Kokį vaidmenį ji atlieka bakterijos gyvybinėse funkcijose?","Plazmidė – mažas žiedinis DNR fragmentas, atskiras nuo pagrindinės DNR. Ji turi papildomų genų, suteikiančių pranašumų, pvz., atsparumą antibiotikams; bakterijos gali plazmidėmis keistis tarpusavyje."],
 ["Ar plazmidės būtinos bakterijos išgyvenimui?","Ne. Įprastomis sąlygomis bakterija gali gyventi be plazmidžių – jos tik suteikia papildomų savybių, naudingų ypatingomis sąlygomis (pvz., kai aplinkoje yra antibiotikų)."],
-["Kas yra ribosoma? Kokias funkcijas ji atlieka?","Ribosoma – labai maža, membranos neturinti ląstelės struktūra. Ji gamina (sintetina) baltymus pagal DNR užkoduotą informaciją."],
+["Kas yra ribosoma? Kokią funkciją ji atlieka?","Ribosoma – labai maža, membranos neturinti ląstelės struktūra. Ji gamina (sintetina) baltymus pagal DNR užkoduotą informaciją."],
 ["Kur bakterijos ląstelėje randamos ribosomos?","Jos laisvai išsibarsčiusios citozolyje (citoplazmoje)."],
 ["Kas yra citozolis? Iš ko jis sudarytas?","Citozolis – ląstelės vidų užpildanti pusiau skysta terpė. Jį sudaro vanduo, ištirpusių įvairių medžiagų molekulės ir fermentai. Jame vyksta biocheminės reakcijos ir kaupiamos maisto medžiagų atsargos."],
 ["Kuo skiriasi citoplazma ir citozolis?","Citozolis – tik skystoji dalis. Citoplazma – visas ląstelės turinys, kurį gaubia plazminė membrana: citoplazma = citozolis + nukleoidas + plazmidės + ribosomos."],
@@ -26,10 +26,10 @@ qa:[
 ],
 quiz:[
 ["Kur saugoma bakterijos pagrindinė DNR?",["Nukleoide","Branduolyje","Mitochondrijoje","Kapsulėje"],"Bakterija branduolio neturi – jos DNR yra citoplazmos srityje, vadinamoje nukleoidu."],
-["Kuri struktūra gamina baltymus?",["Ribosoma","Plazmidė","Žiuželis","Kapsulė"],"Ribosomos sintetina baltymus ir prokariotuose, ir eukariotuose."],
+["Kuri bakterijos ląstelės struktūra gamina baltymus?",["Ribosoma","Plazmidė","Žiuželis","Kapsulė"],"Ribosomos sintetina baltymus ir prokariotuose, ir eukariotuose."],
 ["Bakterija staiga tapo atspari antibiotikui, nes gavo naują geną iš kitos bakterijos. Kas greičiausiai jį atnešė?",["Plazmidė","Ribosoma","Ląstelės sienelė","Citozolis"],"Plazmidės – maži DNR žiedai, kuriais bakterijos keičiasi; jose dažnai būna atsparumo antibiotikams genai."],
-["Kuris dangalų išdėstymas nuo vidaus į išorę yra teisingas?",["Plazminė membrana → sienelė → kapsulė","Kapsulė → sienelė → membrana","Sienelė → membrana → kapsulė","Membrana → kapsulė → sienelė"],"Arčiausiai citoplazmos – plazminė membrana, virš jos sienelė, išorėje – kapsulė."],
-["Kuris teiginys apie citoplazmą ir citozolį teisingas?",["Citozolis yra citoplazmos skystoji dalis","Tai visiškai tas pats","Citoplazma yra citozolio dalis","Citozolis yra tik eukariotuose"],"Citoplazma = citozolis + nukleoidas + plazmidės + ribosomos."],
+["Kuria tvarka išsidėstę bakterijos ląstelės dangalai, einant nuo ląstelės vidaus į išorę?",["Plazminė membrana → sienelė → kapsulė","Kapsulė → sienelė → plazminė membrana","Sienelė → plazminė membrana → kapsulė","Plazminė membrana → kapsulė → sienelė"],"Arčiausiai citoplazmos – plazminė membrana, virš jos sienelė, išorėje – kapsulė."],
+["Kuris teiginys apie citoplazmą ir citozolį teisingas?",["Citozolis yra citoplazmos skystoji dalis","Citoplazma ir citozolis – visiškai tas pats","Citoplazma yra citozolio dalis","Citozolį turi tik eukariotų ląstelės"],"Citoplazma = citozolis + nukleoidas + plazmidės + ribosomos."],
 ["Lazdelės formos bakterijos vadinamos…",["bacilomis","kokais","spirilomis","plazmidėmis"],"Kokai – rutuliški, bacilos – lazdelės, spiralinės – susisukusios."],
 ["Ko bakterijos ląstelėje NĖRA?",["Mitochondrijų","Ribosomų","Plazminės membranos","Citozolio"],"Prokariotai neturi membrana dengtų organelių, taigi ir mitochondrijų."]
 ],
@@ -64,9 +64,9 @@ quiz:[
 ["Kuri organelė vadinama ląstelės „elektrine“?",["Mitochondrija","Lizosoma","Goldžio kompleksas","Vakuolė"],"Mitochondrijose iš maisto medžiagų išlaisvinama energija."],
 ["Baltymas pagamintas ir turi būti išsiųstas iš ląstelės. Kuri organelė jį „supakuos ir išsiųs“?",["Goldžio kompleksas","Mitochondrija","Chloroplastas","Citoskeletas"],"Goldžio kompleksas modifikuoja, rūšiuoja ir siunčia baltymus bei lipidus."],
 ["Iš ko sudaryta augalo ląstelės sienelė?",["Iš celiuliozės","Iš baltymų","Iš fosfolipidų","Iš krakmolo"],"Celiuliozė – polisacharidas, suteikiantis sienelei tvirtumo."],
-["Kurių struktūrų turi VISOS ląstelės – ir bakterijų, ir augalų, ir gyvūnų?",["Membraną, citozolį ir ribosomas","Branduolį, membraną ir sienelę","Mitochondrijas ir ribosomas","Sienelę ir kapsulę"],"Tik šios trys struktūros bendros prokariotams ir eukariotams."],
-["Ameba juda…",["pseudopodijomis","blakstienėlėmis","žiuželiu","citoskeleto nenaudodama"],"Pseudopodijos – membranos išlinkiai, į kuriuos teka citoplazma."],
-["Ko NERASI gyvūno ląstelėje?",["Chloroplastų","Mitochondrijų","Ribosomų","Lizosomų"],"Chloroplastai (ir celiuliozinė sienelė) būdingi augalams."],
+["Kurias struktūras turi VISOS ląstelės – ir bakterijų, ir augalų, ir gyvūnų?",["Plazminę membraną, citozolį ir ribosomas","Branduolį, plazminę membraną ir sienelę","Mitochondrijas, citozolį ir ribosomas","Sienelę, kapsulę ir ribosomas"],"Tik šios trys struktūros bendros prokariotams ir eukariotams."],
+["Ameba juda…",["pseudopodijomis","blakstienėlėmis","žiuželiu","pilomis"],"Pseudopodijos – membranos išlinkiai, į kuriuos teka citoplazma."],
+["Kurių organelių NĖRA gyvūno ląstelėje?",["Chloroplastų","Mitochondrijų","Ribosomų","Lizosomų"],"Chloroplastai (ir celiuliozinė sienelė) būdingi augalams."],
 ["Kas ardo į ląstelę patekusias bakterijas ir susidėvėjusias organeles?",["Lizosomos","Ribosomos","Chloroplastai","Mitochondrijos"],"Lizosomos pilnos skaidančių fermentų."]
 ],
 terms:[["Branduolys","Saugo DNR, valdo ląstelę"],["Mitochondrija","Gamina energiją"],["Chloroplastas","Vykdo fotosintezę"],["Goldžio kompleksas","Rūšiuoja ir siunčia baltymus"],["Lizosoma","Skaido atliekas fermentais"],["Citoskeletas","Ląstelės griaučiai ir raumenys"],["Endoplazminis tinklas","Membranų sistema medžiagų sintezei"]]
@@ -96,12 +96,12 @@ qa:[
 ["Kuo lipidai skiriasi nuo riebalų?","Lipidai – visa didelė medžiagų grupė, o riebalai – tik viena jos rūšis (glicerolis + 3 riebalų rūgštys). Visi riebalai yra lipidai, bet ne visi lipidai – riebalai."],
 ["Kokios yra pagrindinės lipidų rūšys?","Keturios: riebalai, fosfolipidai, vaškai, steroidai."],
 ["Kas yra fosfolipidai?","Fosfolipidai – lipidai, turintys vandenį mėgstančią (hidrofilinę) „galvutę“ su fosfato grupe ir dvi vandens vengiančias (hidrofobines) riebalų rūgščių „uodegėles“. Dvigubas jų sluoksnis sudaro ląstelių membranas."],
-["Kokios medžiagos gali kirsti membranas?","Laisvai praeina mažos nepolinės molekulės (O₂, CO₂) ir riebaluose tirpios medžiagos; vanduo – lėtai arba pro specialius kanalus. Jonai ir didelės polinės molekulės (gliukozė, aminorūgštys) pačios nepraeina – joms reikia baltymų nešiklių ar kanalų."],
+["Kurios medžiagos pačios praeina pro ląstelės membraną, o kurioms reikia baltymų pagalbos?","Laisvai praeina mažos nepolinės molekulės (O₂, CO₂) ir riebaluose tirpios medžiagos; vanduo – lėtai arba pro specialius kanalus. Jonai ir didelės polinės molekulės (gliukozė, aminorūgštys) pačios nepraeina – joms reikia baltymų nešiklių ar kanalų."],
 ["Kokias pagrindines funkcijas nukleorūgštys atlieka organizme?","Saugo, perduoda ir realizuoja genetinę (paveldimą) informaciją."],
 ["Kas yra nukleorūgšties monomeras?","Nukleotidas. Jį sudaro trys dalys: fosfato grupė, cukrus (pentozė) ir azotinė bazė."],
 ["Kokios yra dvi nukleorūgščių rūšys?","DNR (deoksiribonukleorūgštis) ir RNR (ribonukleorūgštis)."],
 ["Kuo skiriasi DNR ir RNR vaidmuo?","DNR saugo genetinę informaciją. RNR realizuoja DNR užkoduotą informaciją – perneša ją iš branduolio ir dalyvauja gaminant baltymus."],
-["Kas yra angliavandenių monomeras? Pateik jų pavyzdžių.","Monosacharidas (paprastasis cukrus), pvz., gliukozė, fruktozė, galaktozė."],
+["Kaip vadinamas angliavandenių monomeras? Pateik pavyzdžių.","Monosacharidas (paprastasis cukrus), pvz., gliukozė, fruktozė, galaktozė."],
 ["Kaip vadinamas darinys, sudarytas iš dviejų angliavandenių monomerų? Pateik tokių junginių pavyzdžių.","Disacharidas, pvz., sacharozė (valgomasis cukrus), laktozė (pieno cukrus), maltozė (salyklo cukrus)."],
 ["Kaip vadinami junginiai, sudaryti iš daug pasikartojančių angliavandenių monomerų? Pateik jų pavyzdžių.","Polisacharidai, pvz., krakmolas, glikogenas, celiuliozė, chitinas."],
 ["Kokios yra angliavandenių funkcijos organizme?","Pagrindinis greitos energijos šaltinis (gliukozė), energijos atsargos (krakmolas augaluose, glikogenas gyvūnuose), statybinė medžiaga (celiuliozė augalų sienelėse, chitinas)."],
@@ -111,13 +111,13 @@ qa:[
 ],
 quiz:[
 ["Koks yra baltymų monomeras?",["Aminorūgštis","Nukleotidas","Monosacharidas","Riebalų rūgštis"],"Baltymai – aminorūgščių grandinės."],
-["Kuris ryšys jungia aminorūgštis baltyme?",["Peptidinis","Joninis","Vandenilinis","Metališkasis"],"Peptidinis ryšys susidaro tarp vienos aminorūgšties karboksigrupės ir kitos amino grupės, atskylant vandeniui."],
+["Kuriuo ryšiu aminorūgštys viena po kitos sujungiamos į baltymo grandinę?",["Peptidinis","Joninis","Vandenilinis","Metališkasis"],"Peptidinis ryšys susidaro tarp vienos aminorūgšties karboksigrupės ir kitos amino grupės, atskylant vandeniui."],
 ["Kuri pora yra „polimeras – jo monomeras“?",["Krakmolas – gliukozė","Riebalai – aminorūgštis","DNR – monosacharidas","Baltymas – nukleotidas"],"Krakmolas – polisacharidas iš gliukozės liekanų."],
-["Kuris teiginys teisingas?",["Visi riebalai yra lipidai, bet ne visi lipidai – riebalai","Lipidai ir riebalai – tas pats","Lipidai gerai tirpsta vandenyje","Lipidai sudaryti iš aminorūgščių"],"Lipidų rūšys: riebalai, fosfolipidai, vaškai, steroidai."],
+["Kuris teiginys apie lipidus teisingas?",["Visi riebalai yra lipidai, bet ne visi lipidai – riebalai","Lipidai ir riebalai – tas pats, tik skirtingi pavadinimai","Lipidai gerai tirpsta vandenyje, bet netirpsta riebaluose","Lipidai – polimerai, sudaryti iš aminorūgščių"],"Lipidų rūšys: riebalai, fosfolipidai, vaškai, steroidai."],
 ["Iš ko daugiausia sudaryta ląstelės membrana?",["Iš dvigubo fosfolipidų sluoksnio","Iš celiuliozės","Iš krakmolo","Iš DNR"],"Fosfolipidų galvutės atsisukusios į vandenį, uodegėlės – į vidų."],
-["Kuri molekulė pati lengviausiai praeis pro membraną?",["Deguonis O₂","Natrio jonas Na⁺","Gliukozė","Baltymas"],"Mažos nepolinės molekulės laisvai difunduoja pro lipidų sluoksnį."],
+["Kuri dalelė lengviausiai, be baltymų nešiklių pagalbos, praeina pro ląstelės membraną?",["Deguonies molekulė O₂","Natrio jonas Na⁺","Gliukozės molekulė","Baltymo molekulė"],"Mažos nepolinės molekulės laisvai difunduoja pro lipidų sluoksnį."],
 ["Sacharozė yra…",["disacharidas","monosacharidas","polisacharidas","lipidas"],"Sacharozė = gliukozė + fruktozė."],
-["Kuris sąrašas – TIK gyvybės požymiai?",["Homeostazė, dauginimasis, paveldimumas","Augimas, degimas, dauginimasis","Tirpimas, homeostazė, paveldimumas","Kristalizacija, augimas, ląstelinė sandara"],"7 požymiai: ląstelinė sandara, medžiagų ir energijos apykaita, homeostazė, augimas ir vystymasis, dauginimasis, paveldimumas, reakcija į aplinką."],
+["Kuriame sąraše išvardyti TIK gyvybės požymiai (būdingi gyviems organizmams)?",["Homeostazė, dauginimasis, paveldimumas","Augimas, degimas, dauginimasis","Tirpimas, homeostazė, paveldimumas","Kristalizacija, augimas, ląstelinė sandara"],"7 požymiai: ląstelinė sandara, medžiagų ir energijos apykaita, homeostazė, augimas ir vystymasis, dauginimasis, paveldimumas, reakcija į aplinką."],
 ["Kas yra homeostazė?",["Pastovios vidinės terpės palaikymas","Požymių perdavimas palikuonims","Ląstelių dalijimasis","Maisto virškinimas"],"Pvz., pastovi kūno temperatūra."]
 ],
 terms:[["Monomeras","Viena polimero grandis"],["Aminorūgštis","Baltymų monomeras"],["Nukleotidas","Nukleorūgščių monomeras"],["Fermentas","Baltymas – reakcijų greitintojas"],["Fosfolipidas","Membranų statybinė molekulė"],["DNR","Saugo genetinę informaciją"],["Polisacharidas","Daug sujungtų monosacharidų"]]
@@ -142,29 +142,29 @@ qa:[
 ["Kaip stiebai prisitaiko prie aplinkos?","Atšiauriomis sąlygomis augančių augalų stiebai būna gulsti – taip jie apsisaugo nuo vėjo ir šalčio. Miške augančių augalų stiebai aukšti ir statūs – stiebiasi į šviesą."],
 ["Kokia yra meristeminių audinių funkcija?","Meristeminių (gaminamųjų) audinių ląstelės nuolat dalijasi – dėl jų augalas auga į ilgį ir storį, iš jų susidaro visi kiti audiniai. Jie yra šaknų ir ūglių viršūnėse, pumpuruose, brazde."],
 ["Kokie yra nuolatinių augalų audinių tipai?","Dengiamasis, apytakos (apytakinis), asimiliacinis; taip pat ramstinis ir kaupiamasis."],
-["Kokios yra dengiamojo audinio funkcijos?","Saugo augalą nuo išdžiūvimo, nuo parazitų, nuo aplinkos poveikio ir užtikrina medžiagų mainus (garavimą, difuziją, osmosą)."],
-["Kaip dengiamojo audinio ląstelės užtikrina tas funkcijas?","Ląstelės išsidėsčiusios labai glaudžiai – tai apsauga. Jos dažniausiai skaidrios – praleidžia šviesą į lapo vidų. Tarp jų yra žiotelių – pro jas vyksta dujų mainai."],
+["Kokios yra augalo dengiamojo audinio funkcijos?","Saugo augalą nuo išdžiūvimo, nuo parazitų, nuo aplinkos poveikio ir užtikrina medžiagų mainus (garavimą, difuziją, osmosą)."],
+["Kaip augalo dengiamojo audinio sandara padeda jam saugoti augalą, praleisti šviesą ir užtikrinti dujų mainus?","Ląstelės išsidėsčiusios labai glaudžiai – tai apsauga. Jos dažniausiai skaidrios – praleidžia šviesą į lapo vidų. Tarp jų yra žiotelių – pro jas vyksta dujų mainai."],
 ["Kas yra žiotelės?","Žiotelės – nedidelės angos dengiamajame audinyje, kurias sudaro dvi varstomosios ląstelės. Daugelio sausumos augalų jos išsidėsčiusios apatinėje lapų pusėje."],
 ["Kokias funkcijas atlieka žiotelės?","Pro jas vyksta dujų mainai (CO₂ ir O₂) ir garinamas vanduo. Pro žioteles gali judėti tik dujinės medžiagos."],
 ["Kaip vyksta dujų apytaka pro žioteles?","Difuzijos būdu, pagal koncentracijos gradientą. Dieną (vykstant fotosintezei) CO₂ juda į lapą, o deguonies perteklius – iš lapo. Naktį fotosintezė nevyksta, augalas tik kvėpuoja: šiek tiek deguonies patenka į lapą, CO₂ išeina (žiotelės naktį beveik užsidariusios). Vandens perteklius išgarinamas – tai vėsina augalą."],
-["Kokie yra apytakinių audinių tipai?","Vandens indai (ksilema) ir rėtiniai indai (floema). Jie yra šaknyse, stiebe ir lapų gyslose."],
-["Kokia yra vandens indų funkcija?","Vandens indais vanduo ir jame ištirpusios mineralinės medžiagos iš šaknų kyla į stiebą, lapus ir pasiekia visus augalo organus."],
-["Kas yra turgorinis slėgis?","Tai slėgis, kuriuo vandens pripildytos ląstelės turinys (vakuolė) spaudžia ląstelės sienelę. Dėl jo augalas būna standus; trūkstant vandens turgoras sumažėja ir augalas vysta."],
-["Kokiomis savybėmis pasižymi vandens indai?","Juos sudaro negyvos, tuščiavidurės, viena su kita sujungtos ląstelės storomis sumedėjusiomis sienelėmis – tarsi ilgi vamzdeliai. Sumedėjusiame stiebe jie yra medienoje. Medžiagos juda viena kryptimi – aukštyn."],
-["Kokiomis savybėmis pasižymi rėtiniai indai?","Juos sudaro gyvos ląstelės, kurių skersinės sienelės skylėtos kaip rėtis. Jais iš lapų į kitus organus pernešamos fotosintezės metu susidariusios organinės medžiagos. Sumedėjusių augalų rėtiniai indai yra žievėje."],
-["Kuo skiriasi vandens ir rėtiniai indai?","Vandens indai – negyvos ląstelės, neša vandenį ir mineralus aukštyn, yra medienoje. Rėtiniai indai – gyvos ląstelės, neša organines medžiagas iš lapų (ir žemyn, ir aukštyn), yra žievėje. Todėl nulupus žievės žiedą šaknys negauna maisto ir augalas žūsta."],
-["Kas yra asimiliacinis audinys?","Tai lapo viduje esančios ląstelės, kurių citozolyje daug chloroplastų – jose vyksta fotosintezė."],
-["Kokie yra asimiliacinio audinio tipai?","Du sluoksniai. Statusis: ląstelės išsidėsčiusios tvarkingai, sugeria daug šviesos – fotosintezė intensyvi. Purusis: tarp laisvai išsidėsčiusių ląstelių yra oro tarpų dujų difuzijai; šviesos mažiau – fotosintezė silpnesnė."]
+["Kokie yra augalų apytakinių audinių tipai?","Vandens indai (ksilema) ir rėtiniai indai (floema). Jie yra šaknyse, stiebe ir lapų gyslose."],
+["Kokia yra augalo vandens indų (ksilemos) funkcija?","Vandens indais vanduo ir jame ištirpusios mineralinės medžiagos iš šaknų kyla į stiebą, lapus ir pasiekia visus augalo organus."],
+["Kas yra augalo ląstelės turgorinis slėgis?","Tai slėgis, kuriuo vandens pripildytos ląstelės turinys (vakuolė) spaudžia ląstelės sienelę. Dėl jo augalas būna standus; trūkstant vandens turgoras sumažėja ir augalas vysta."],
+["Kokiomis savybėmis pasižymi augalo vandens indai?","Juos sudaro negyvos, tuščiavidurės, viena su kita sujungtos ląstelės storomis sumedėjusiomis sienelėmis – tarsi ilgi vamzdeliai. Sumedėjusiame stiebe jie yra medienoje. Medžiagos juda viena kryptimi – aukštyn."],
+["Kokiomis savybėmis pasižymi augalo rėtiniai indai (floema)?","Juos sudaro gyvos ląstelės, kurių skersinės sienelės skylėtos kaip rėtis. Jais iš lapų į kitus organus pernešamos fotosintezės metu susidariusios organinės medžiagos. Sumedėjusių augalų rėtiniai indai yra žievėje."],
+["Kuo skiriasi augalo vandens indai ir rėtiniai indai?","Vandens indai – negyvos ląstelės, neša vandenį ir mineralus aukštyn, yra medienoje. Rėtiniai indai – gyvos ląstelės, neša organines medžiagas iš lapų (ir žemyn, ir aukštyn), yra žievėje. Todėl nulupus žievės žiedą šaknys negauna maisto ir augalas žūsta."],
+["Kas yra augalo asimiliacinis audinys?","Tai lapo viduje esančios ląstelės, kurių citozolyje daug chloroplastų – jose vyksta fotosintezė."],
+["Kokie du sluoksniai sudaro lapo asimiliacinį audinį ir kuo jie skiriasi?","Du sluoksniai. Statusis: ląstelės išsidėsčiusios tvarkingai, sugeria daug šviesos – fotosintezė intensyvi. Purusis: tarp laisvai išsidėsčiusių ląstelių yra oro tarpų dujų difuzijai; šviesos mažiau – fotosintezė silpnesnė."]
 ],
 quiz:[
-["Kurie organai yra vegetatyviniai?",["Lapai, stiebas, šaknys","Žiedai, vaisiai, sėklos","Lapai, žiedai, šaknys","Tik šaknys"],"Vegetatyviniai organai reikalingi augti; žiedai, vaisiai ir sėklos – daugintis."],
-["Kokiais indais vanduo kyla iš šaknų į lapus?",["Vandens indais (ksilema)","Rėtiniais indais (floema)","Žiotelėmis","Meristema"],"Ksilema – negyvų ląstelių vamzdeliai vandeniui ir mineralams."],
-["Aplink medžio kamieną nulupamas žievės žiedas. Kodėl medis ilgainiui žūsta?",["Pažeidžiami rėtiniai indai – šaknys negauna organinių medžiagų","Vanduo nebegali kilti į lapus","Lapai nebegali vykdyti fotosintezės","Užsidaro žiotelės"],"Rėtiniai indai yra žievėje; vandens indai (medienoje) lieka sveiki."],
+["Kurie augalo organai yra vegetatyviniai?",["Lapai, stiebas, šaknys","Žiedai, vaisiai, sėklos","Lapai, žiedai, šaknys","Stiebas, vaisiai, sėklos"],"Vegetatyviniai organai reikalingi augti; žiedai, vaisiai ir sėklos – daugintis."],
+["Kokiais indais vanduo augale kyla iš šaknų į lapus?",["Vandens indais (ksilema)","Rėtiniais indais (floema)","Žiotelėmis","Meristema"],"Ksilema – negyvų ląstelių vamzdeliai vandeniui ir mineralams."],
+["Aplink medžio kamieną nulupamas žievės žiedas. Kodėl medis ilgainiui žūsta?",["Pažeidžiami rėtiniai indai – šaknys negauna organinių medžiagų","Pažeidžiami vandens indai – vanduo nebekyla į lapus","Pažeidžiama meristema – lapai nebevykdo fotosintezės","Užsidaro žiotelės – medis nebegali kvėpuoti"],"Rėtiniai indai yra žievėje; vandens indai (medienoje) lieka sveiki."],
 ["Kur daugumos sausumos augalų lapuose daugiausia žiotelių?",["Apatinėje lapo pusėje","Viršutinėje lapo pusėje","Lapkotyje","Lapo gyslose"],"Apačioje mažiau saulės – mažiau išgaruoja vandens."],
 ["Kaktuso spygliai yra prisitaikymas…",["mažinti vandens garavimą","gaudyti daugiau šviesos","greičiau augti","pritraukti vabzdžius"],"Mažas lapo paviršius – mažiau prarandamo vandens sausoje aplinkoje."],
 ["Bulvės gumbas yra…",["pakitęs stiebas (stiebagumbis)","pakitusi šaknis","vaisius","sėkla"],"Pakitę stiebai: šakniastiebis, stiebagumbis, svogūnas."],
-["Kurio audinio ląstelės nuolat dalijasi?",["Meristeminio","Dengiamojo","Asimiliacinio","Apytakos"],"Meristema – augalo augimo audinys."],
-["Kuriame lapo sluoksnyje fotosintezė intensyviausia?",["Stačiajame asimiliaciniame","Puriajame asimiliaciniame","Dengiamajame","Vandens induose"],"Stačiojo sluoksnio ląstelės tvarkingai išsidėsčiusios ir gauna daugiausia šviesos."]
+["Kurio augalo audinio ląstelės nuolat dalijasi ir taip augina augalą?",["Meristeminio","Dengiamojo","Asimiliacinio","Apytakos"],"Meristema – augalo augimo audinys."],
+["Kuriame augalo lapo audinyje fotosintezė vyksta intensyviausiai?",["Stačiajame asimiliaciniame","Puriajame asimiliaciniame","Dengiamajame","Vandens induose"],"Stačiojo sluoksnio ląstelės tvarkingai išsidėsčiusios ir gauna daugiausia šviesos."]
 ],
 terms:[["Žiotelė","Anga dujoms ir vandens garams"],["Ksilema","Vandens indai"],["Floema","Rėtiniai indai"],["Meristema","Besidalijančių ląstelių audinys"],["Turgoras","Ląstelės turinio slėgis į sienelę"],["Asimiliacinis audinys","Chloroplastų pilnas lapo vidus"]]
 });
@@ -203,14 +203,14 @@ qa:[
 ],
 quiz:[
 ["Kiek yra pagrindinių gyvūnų audinių tipų?",["4","2","3","7"],"Epitelinis, raumeninis, nervinis ir jungiamasis."],
-["Kuris raumeninis audinys valdomas valia?",["Griaučių","Širdies","Lygusis","Nė vienas"],"Griaučių raumenis sutraukiame sąmoningai."],
+["Kurį raumeninį audinį žmogus gali sutraukti savo valia?",["Griaučių","Širdies","Lygųjį","Nė vieno"],"Griaučių raumenis sutraukiame sąmoningai."],
 ["Kraujas priskiriamas…",["jungiamajam audiniui","epiteliniam audiniui","raumeniniam audiniui","nerviniam audiniui"],"Kraujas – skystas jungiamasis audinys (ląstelės plazmoje)."],
 ["Kuris audinys iškloja žarnyno vidų ir įsiurbia maisto medžiagas?",["Epitelinis","Kaulinis","Nervinis","Riebalinis"],"Epitelis dengia paviršius ir ertmes."],
 ["Žarnyno sienelės raumenys yra…",["lygieji, nevalingi","griaučių, valingi","širdies, nevalingi","lygieji, valingi"],"Vidaus organų sieneles sudaro lygieji raumenys, jų valia nevaldome."],
 ["Pagrindinė nervinio audinio ląstelė yra…",["neuronas","adipocitas","eritrocitas","osteocitas"],"Neuronai perduoda nervinius impulsus."],
-["Kas suteikia kaului kietumo?",["Kalcio druskos","Riebalų lašai","Plazma","Aksonai"],"Mineralinės druskos – kietumas, kolagenas – tamprumas."]
+["Kuri medžiaga suteikia kaului kietumo?",["Kalcio druskos","Riebalų lašai","Plazma","Aksonai"],"Mineralinės druskos – kietumas, kolagenas – tamprumas."]
 ],
-terms:[["Epitelinis audinys","Dengia ir iškloja"],["Lygieji raumenys","Vidaus organų sienelėse"],["Neuronas","Perduoda nervinius impulsus"],["Adipocitas","Riebalinė ląstelė"],["Eritrocitas","Perneša deguonį"],["Limfa","Grąžina audinių skystį į kraują"],["Organas","Keli audiniai, dirbantys kartu"]]
+terms:[["Epitelinis audinys","Dengia ir iškloja"],["Lygieji raumenys","Nevalingi raumenys vidaus organų sienelėse"],["Neuronas","Perduoda nervinius impulsus"],["Adipocitas","Riebalinė ląstelė"],["Eritrocitas","Perneša deguonį"],["Limfa","Grąžina audinių skystį į kraują"],["Organas","Keli audiniai, dirbantys kartu"]]
 });
 
 L({id:"bio6", s:"bio", code:"Bio6", t:"Difuzija ir osmosas", d:"2026-09-28", icon:"💧",
@@ -225,14 +225,14 @@ qa:[
 ["Kas yra Brauno judėjimas?","Tai netvarkingas, zigzaginis mažų dalelių judėjimas skystyje ar dujose. Jis vyksta todėl, kad dalelę iš visų pusių nevienodai daužo chaotiškai judančios skysčio molekulės. 1827 m. jį pro mikroskopą pastebėjo škotų botanikas Robertas Braunas, stebėdamas žiedadulkių daleles vandenyje."],
 ["Kas yra difuzija?","Difuzija – savaiminis dalelių sklidimas iš didesnės koncentracijos vietos į mažesnės koncentracijos vietą (pagal koncentracijos gradientą), kol koncentracija susilygina. Ji vyksta dėl atsitiktinio dalelių judėjimo ir nereikalauja ląstelės energijos."],
 ["Kas yra osmosas? Kuo jis skiriasi nuo difuzijos?","Osmosas – vandens molekulių difuzija pro pusiau laidžią membraną iš ten, kur ištirpusių medžiagų mažiau (vandens daugiau), ten, kur ištirpusių medžiagų daugiau. Skirtumai: osmose juda tik tirpiklis (vanduo) ir būtina pusiau laidi membrana; difuzijoje juda bet kokios dalelės ir membranos nereikia."],
-["Kokį vaidmenį biologijoje atlieka atsitiktinumas?","Ląstelėje nėra „vairuotojo“ – molekulės juda atsitiktinai ir nuolat susiduria. Būtent dėl šio atsitiktinio judėjimo vyksta difuzija ir osmosas, medžiagos pasiekia reikiamas vietas, fermentai „suranda“ savo medžiagas. Iš daugybės atsitiktinių judesių susidaro nuspėjamas, tvarkingas rezultatas."]
+["Kodėl atsitiktinis molekulių judėjimas svarbus ląstelei?","Ląstelėje nėra „vairuotojo“ – molekulės juda atsitiktinai ir nuolat susiduria. Būtent dėl šio atsitiktinio judėjimo vyksta difuzija ir osmosas, medžiagos pasiekia reikiamas vietas, fermentai „suranda“ savo medžiagas. Iš daugybės atsitiktinių judesių susidaro nuspėjamas, tvarkingas rezultatas."]
 ],
 quiz:[
 ["Į stiklinę vandens įlašinus dažų, po kurio laiko nusidažo visas vanduo. Koks tai reiškinys?",["Difuzija","Osmosas","Turgoras","Fotosintezė"],"Dažų dalelės sklinda iš didelės koncentracijos į mažą."],
-["Kas juda osmoso metu?",["Vanduo pro pusiau laidžią membraną","Ištirpusios medžiagos pro membraną","Tik dujos","Baltymai"],"Osmosas – vandens (tirpiklio) difuzija pro pusiau laidžią membraną."],
+["Kas osmoso metu juda pro pusiau laidžią membraną?",["Vanduo","Ištirpusi druska","Ištirpęs cukrus","Baltymai"],"Osmosas – vandens (tirpiklio) difuzija pro pusiau laidžią membraną."],
 ["Agurko griežinėlis pabarstytas druska „paleidžia“ sultis. Kodėl?",["Vanduo osmoso būdu išeina iš ląstelių ten, kur druskos daugiau","Druska įeina į ląsteles ir jas susprogdina","Druska ištirpdo ląstelių sieneles","Tai Brauno judėjimas"],"Išorėje ištirpusių medžiagų koncentracija didesnė, todėl vanduo juda iš ląstelių."],
-["Kodėl žiedadulkių dalelės vandenyje juda zigzagais?",["Jas netolygiai daužo vandens molekulės","Jos gyvos ir plaukia","Jas traukia Žemė","Jas neša vandens srovė"],"Tai Brauno judėjimas – įrodymas, kad molekulės nuolat chaotiškai juda."],
-["Difuzija vyksta greičiau, kai…",["temperatūra aukštesnė","temperatūra žemesnė","dalelės didesnės","koncentracijos vienodos"],"Šiltesnės dalelės juda greičiau; kai koncentracijos vienodos, bendro sklidimo nebelieka."],
+["Pro mikroskopą matyti, kad smulkios žiedadulkių dalelės ramiai stovinčiame vandenyje be perstojo juda zigzagais. Kodėl?",["Jas netolygiai daužo vandens molekulės","Jos gyvos ir pačios plaukia","Jas traukia Žemės trauka","Jas šildo mikroskopo šviesa"],"Tai Brauno judėjimas – įrodymas, kad molekulės nuolat chaotiškai juda."],
+["Kada difuzija vyksta greičiau?",["Kai temperatūra aukštesnė","Kai temperatūra žemesnė","Kai dalelės didesnės ir sunkesnės","Kai koncentracija visur vienoda"],"Kuo aukštesnė temperatūra, tuo greičiau juda dalelės; kai koncentracija visur vienoda, bendro sklidimo nebelieka."],
 ["Kuris mokslininkas 1827 m. pro mikroskopą pastebėjo chaotišką dalelių judėjimą skystyje?",["Robertas Braunas","Karlas Linėjus","Ernestas Rezerfordas","Anri Bekerelis"],"Škotų botanikas Robertas Braunas, 1827 m."]
 ],
 terms:[["Difuzija","Sklidimas iš didelės koncentracijos į mažą"],["Osmosas","Vandens difuzija pro pusiau laidžią membraną"],["Brauno judėjimas","Zigzaginis dalelių judėjimas dėl molekulių smūgių"],["Koncentracijos gradientas","Koncentracijų skirtumas tarp dviejų vietų"],["Pusiau laidi membrana","Praleidžia vandenį, bet ne ištirpusias medžiagas"]]
@@ -257,14 +257,14 @@ qa:[
 ["Kokios yra eukariotų karalystės?","Keturios: protistai, grybai, augalai, gyvūnai."]
 ],
 quiz:[
-["Kuris mokslinis pavadinimas užrašytas taisyklingai?",["Vulpes vulpes","vulpes Vulpes","Vulpes Vulpes","VULPES VULPES"],"Gentis – didžiąja raide, rūšies epitetas – mažąja."],
-["Kuris rangas gyvūnų sistemoje eina iškart po klasės?",["Būrys","Šeima","Tipas","Gentis"],"…Tipas → Klasė → Būrys → Šeima…"],
+["Kuris rudosios lapės mokslinis pavadinimas užrašytas taisyklingai?",["Vulpes vulpes","vulpes Vulpes","Vulpes Vulpes","VULPES VULPES"],"Gentis – didžiąja raide, rūšies epitetas – mažąja."],
+["Kuris gyvūnų taksonominis rangas yra vienu laipteliu smulkesnis už klasę?",["Būrys","Šeima","Tipas","Gentis"],"Nuo stambiausio iki smulkiausio: …Tipas → Klasė → Būrys → Šeima… Tipas už klasę stambesnis, šeima – jau dviem laipteliais smulkesnė."],
 ["Kaip augalų sistemoje vadinamas rangas, atitinkantis gyvūnų „tipą“?",["Skyrius","Eilė","Būrys","Domenas"],"Augalų – skyrius ir eilė; gyvūnų – tipas ir būrys."],
 ["Kiek yra gyvybės domenų?",["3","2","4","5"],"Bakterijos, archėjos, eukarijai."],
-["Kuri iš šių NĖRA eukariotų karalystė?",["Bakterijos","Grybai","Protistai","Augalai"],"Bakterijos – atskiras domenas, jos prokariotai."],
-["Pavadinime Homo sapiens žodis „Homo“ reiškia…",["gentį","rūšį","šeimą","būrį"],"Binominėje nomenklatūroje pirmas žodis – gentis."],
-["Kuris rangas yra smulkiausias (apima mažiausiai organizmų)?",["Rūšis","Gentis","Šeima","Karalystė"],"Rūšis – pagrindinis ir smulkiausias rangas."]
+["Kuri iš šių grupių NĖRA eukariotų karalystė?",["Bakterijos","Grybai","Protistai","Augalai"],"Bakterijos – atskiras domenas, jos prokariotai."],
+["Moksliniame pavadinime Homo sapiens žodis „Homo“ nurodo…",["gentį","rūšį","šeimą","būrį"],"Binominėje nomenklatūroje pirmas žodis – gentis."],
+["Kuris taksonominis rangas yra smulkiausias (apima mažiausiai organizmų)?",["Rūšis","Gentis","Šeima","Karalystė"],"Rūšis – pagrindinis ir smulkiausias rangas."]
 ],
 terms:[["Taksonomija","Mokslas apie organizmų klasifikavimą"],["Binominė nomenklatūra","Dviejų žodžių moksliniai pavadinimai"],["Gentis","Pirmasis mokslinio pavadinimo žodis"],["Domenas","Aukščiausias taksonominis rangas"],["Archėjos","Prokariotų domenas, ne bakterijos"],["Skyrius","Augalų rangas, atitinkantis gyvūnų tipą"]],
-order:{title:"Sudėliok gyvūnų rangus nuo didžiausio iki mažiausio", items:["Domenas","Karalystė","Tipas","Klasė","Būrys","Šeima","Gentis","Rūšis"]}
+order:{title:"Sudėliok gyvūnų taksonominius rangus nuo stambiausio (apima daugiausia organizmų) iki smulkiausio", items:["Domenas","Karalystė","Tipas","Klasė","Būrys","Šeima","Gentis","Rūšis"]}
 });

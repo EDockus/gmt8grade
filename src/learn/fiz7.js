@@ -17,14 +17,14 @@ cards:[
  {e:"⬜",h:"m²",x:"Kvadratinis metras: kvadrato 1 m × 1 m plotas."},
  {e:"📦",h:"m³",x:"Kubinis metras: 1 m kraštinės kubo tūris."},
  {e:"🚀",h:"m/s²",x:"Metras per sekundę kvadratu: kiek pakinta greitis per 1 s."}]},
-{k:"bins",q:"Pagrindinis ar išvestinis vienetas?",bins:["Pagrindinis","Išvestinis"],items:[["kg",0],["m/s",1],["s",0],["m²",1],["K",0],["m³",1]],why:"Išvestinis sudarytas iš pagrindinių dauginant ar dalijant."},
+{k:"bins",q:"Tai pagrindinis ar išvestinis SI vienetas?",bins:["Pagrindinis","Išvestinis"],items:[["kg",0],["m/s",1],["s",0],["m²",1],["K",0],["m³",1]],why:"Išvestinis sudarytas iš pagrindinių dauginant ar dalijant."},
 {k:"steps",t:"Kambarys 5 m × 4 m. Dėžė 2 m × 3 m × 1 m. Rask plotą ir tūrį.",steps:[
  "Plotas: <b>S = a·b</b> = 5·4 = <b>20 m²</b>.",
  "Tūris: <b>V = a·b·c</b> = 2·3·1 = <b>6 m³</b>."],a:"Vienetai dauginasi kartu su skaičiais: m·m = m², m·m·m = m³."},
-{k:"num",q:"Akvariumas 2 m × 0,5 m × 1 m. Koks jo tūris?",num:1,tol:0.01,unit:"m³",why:"V = 2·0,5·1 = 1 m³."},
+{k:"num",q:"Akvariumo matmenys 2 m × 0,5 m × 1 m. Koks jo tūris?",num:1,tol:0.01,unit:"m³",why:"V = 2·0,5·1 = 1 m³."},
 {k:"idea",e:"🥤",t:"Litras – patogus, bet ne SI",big:"1 L = 1 dm³",x:"SI tūrio vienetas – m³. Litras – <b>nesisteminis</b> (kaip minutė, valanda, tona). 1 m³ = 1000 L, 1 mL = 1 cm³."},
 {k:"flow",t:"Akmens tūris be formulės",steps:[{e:"🧪",x:"Menzūroje 50 mL vandens"},{e:"🪨",x:"Panardini akmenį"},{e:"📈",x:"Lygis pakyla iki 70 mL"},{e:"✅",x:"Tūris: 20 mL = 20 cm³"}],x:"Formulė – taisyklingiems kūnams, matavimo cilindras (menzūra) – skysčiams ir netaisyklingiems."},
-{k:"pick",q:"Kaip rasi rakto tūrį?",opts:["Panardinsiu į menzūrą su vandeniu","Pagal formulę V = a·b·c","Pasversiu svarstyklėmis"],why:"Raktas netaisyklingos formos: jo tūris – kiek pakyla vandens lygis."},
+{k:"pick",q:"Kaip išmatuoti netaisyklingos formos rakto tūrį?",opts:["Panardinsiu į menzūrą su vandeniu","Pagal formulę V = a·b·c","Pasversiu svarstyklėmis"],why:"Raktas netaisyklingos formos: jo tūris – kiek pakyla vandens lygis."},
 {k:"idea",e:"🏃",t:"Greitis – kelias per laiko vienetą",big:"v = s / t",x:"100 m per 20 s: v = 100 / 20 = <b>5 m/s</b>. Tai <b>vidutinis</b> greitis: visas kelias / visas laikas. Spidometras rodo <b>momentinį</b> – šios akimirkos."},
 {k:"num",q:"Paspirtuku 240 m nuvažiavai per 30 s. Koks vidutinis greitis?",num:8,tol:0.01,unit:"m/s",why:"v = 240 / 30 = 8 m/s."},
 {k:"pick",q:"Ką rodo automobilio spidometras?",opts:["Momentinį greitį","Vidutinį kelionės greitį","Pagreitį"],why:"Greitį būtent šią akimirką."},
@@ -50,7 +50,7 @@ cards:[
  {e:"⚡",h:"vatas (W)",x:"Galia: darbas per sekundę. W = J/s."},
  {e:"🎸",h:"hercas (Hz)",x:"Dažnis: svyravimai per sekundę. Hz = 1/s."}]},
 {k:"num",q:"Lauke 27 °C. Kiek tai kelvinų? Suapvalink iki sveikojo.",num:300,tol:0.2,unit:"K",why:"T = 27 + 273,15 ≈ 300 K."},
-{k:"guess",q:"Tai kodėl dingo Marso zondas?",opts:["Baigėsi kuras","Komandos naudojo skirtingus vienetus","Pataikė meteoritas"],a:1,x:"Viena programa skaičiavo angliškais svarais, kita laukė niutonų. Zondas priartėjo per arti Marso ir sudegė. Todėl <b>visada rašyk vienetą</b>."}
+{k:"guess",q:"Kodėl 1999 m. dingo NASA Marso zondas?",opts:["Baigėsi kuras","Komandos naudojo skirtingus vienetus","Pataikė meteoritas"],a:1,x:"Viena programa skaičiavo angliškais svarais, kita laukė niutonų. Zondas priartėjo per arti Marso ir sudegė. Todėl <b>visada rašyk vienetą</b>."}
 ],
 videos:[
 {id:"vmCOX9S7ISE",t:"Judėjimas ir greitis  | 8 klasė (Fizika)",lang:"lt",min:3,why:"kas yra greitis ir kaip jis apskaičiuojamas"},

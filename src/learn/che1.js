@@ -9,7 +9,7 @@ cards:[
 {k:"pick",q:"Kur sutelkta beveik visa atomo masė?",opts:["Branduolyje","Elektronuose","Tuštumoje tarp jų","Visur po lygiai"],why:"Protonai ir neutronai sunkūs, o elektronai beveik nieko nesveria – branduoliui tenka daugiau kaip 99,9 % masės."},
 {k:"idea",e:"🪪",t:"Protonų skaičius – elemento pasas",big:"6 p⁺ = anglis",x:"6 protonai – visada anglis, 7 – azotas, 8 – deguonis. Protonų skaičius vadinamas <b>atominiu skaičiumi</b>."},
 {k:"analogy",e:"🎒",t:"Asmens kodas ir kuprinė",x:"Protonai – tavo asmens kodas, neutronai – knygos kuprinėje. Įsidėjai daugiau knygų – sveri daugiau, bet vis tiek esi tu. Pakeitei asmens kodą – jau kitas žmogus."},
-{k:"bins",q:"Kas gaunama pakeitus branduolį?",bins:["Kitas elementas","Kitas izotopas"],items:[["Pridedam 1 protoną",0],["Pridedam 1 neutroną",1],["Atimam 2 neutronus",1],["Atimam 1 protoną",0],["Buvo 6 p⁺, liko 5 p⁺",0],["Buvo 8 n⁰, liko 6 n⁰",1]],why:"Protonai keičia elementą, neutronai – tik masę."},
+{k:"bins",q:"Atomo branduolys pakeičiamas. Kas gaunama – kitas elementas ar to paties elemento izotopas?",bins:["Kitas elementas","To paties elemento izotopas"],items:[["Pridedamas 1 protonas",0],["Pridedamas 1 neutronas",1],["Atimami 2 neutronai",1],["Atimamas 1 protonas",0],["Buvo 6 p⁺, liko 5 p⁺",0],["Buvo 8 n⁰, liko 6 n⁰",1]],why:"Protonai keičia elementą, neutronai – tik masę."},
 {k:"idea",e:"🧮",t:"Masės skaičius",big:"A = p⁺ + n⁰",x:"Tai skaičius prie pavadinimo: anglis-<b>14</b> arba <sup>14</sup>C. Jis rodo, kiek branduolyje iš viso protonų ir neutronų."},
 {k:"steps",t:"Anglies atomas turi 6 protonus. Kiek neutronų turi anglis-14?",steps:["Masės skaičius: A = 14.","Protonų: 6 (anglis – visada 6).","Neutronų: 14 − 6 = <b>8</b>."],a:"Anglis-14 turi 8 neutronus."},
 {k:"num",q:"Deguonis turi 8 protonus. Kiek neutronų turi izotopas deguonis-18?",num:10,tol:0,unit:"",why:"18 − 8 = 10 neutronų."},
@@ -22,13 +22,13 @@ cards:[
 {k:"memo",t:"Svertinis vidurkis – kaip pažymiai",x:"Gavai tris dešimtukus ir vieną šešetą. Vidurkis – 9, o ne 8: dešimtukų daugiau, tad jie „sveria“ daugiau. Su izotopais lygiai taip pat."},
 {k:"bars",t:"Chloras gamtoje",u:"%",rows:[{l:"Chloras-35",v:76},{l:"Chloras-37",v:24}],x:"Lengvesnio izotopo daugiau, todėl vidurkis arčiau 35."},
 {k:"steps",t:"Apskaičiuok chloro atominę masę: 76 % chloro-35 ir 24 % chloro-37.",steps:["Procentus versk dalimis: 0,76 ir 0,24.","0,76 · 35 = 26,6","0,24 · 37 = 8,88","Sudėk: 26,6 + 8,88 = <b>35,48</b>"],a:"≈ 35,5 u (lentelėje 35,45 – ten skaičiuota tiksliau)."},
-{k:"num",q:"Boras: 20 % boro-10 ir 80 % boro-11. Kokia jo atominė masė?",num:10.8,tol:0.05,unit:"u",why:"0,2 · 10 + 0,8 · 11 = 2 + 8,8 = 10,8 u."},
-{k:"pick",q:"Geležies izotopai: 54, 56, 57 ir 58. Net 92 % sudaro geležis-56. Kokia masė lentelėje?",opts:["55,85 u","54,00 u","57,50 u"],why:"Vidurkį labiausiai traukia gausiausias izotopas, todėl jis arti 56."},
+{k:"num",q:"Gamtoje 20 % boro atomų yra boras-10, o 80 % – boras-11. Apskaičiuok boro atominę masę (svertinį vidurkį).",num:10.8,tol:0.05,unit:"u",why:"0,2 · 10 + 0,8 · 11 = 2 + 8,8 = 10,8 u."},
+{k:"pick",q:"Geležies izotopų masės skaičiai: 54, 56, 57, 58. Net 92 % atomų – geležis-56. Kokia geležies atominė masė lentelėje?",opts:["55,85 u","54,00 u","57,50 u"],why:"Vidurkį labiausiai traukia gausiausias izotopas, todėl jis arti 56."},
 {k:"idea",e:"☢️",t:"Radioizotopas",x:"Izotopas, kurio branduolys <b>nestabilus</b>: jis savaime skyla, virsta kitu branduoliu ir skleidžia jonizuojančiąją spinduliuotę. Pavyzdys – anglis-14."},
 {k:"flow",t:"Anglies-14 laikrodis",steps:[{e:"🌱",x:"Gyvas organizmas nuolat gauna anglies-14"},{e:"💀",x:"Miršta – nebegauna"},{e:"⏳",x:"Anglis-14 pamažu skyla"},{e:"🔬",x:"Matuojama, kiek jos liko"}],x:"Maždaug per 5700 metų suskyla pusė anglies-14."},
 {k:"pick",q:"Kas yra radioizotopas?",opts:["Nestabilus, savaime skylantis izotopas","Izotopas, turintis daugiau protonų","Bet kuris sunkesnis izotopas","Izotopas be neutronų"],why:"Svarbu ne masė, o branduolio nestabilumas: jis skyla ir spinduliuoja."},
 {k:"pick",q:"Dėl ko gali skirtis dviejų atomų branduolių masė?",opts:["Skiriasi protonų arba neutronų skaičius","Skiriasi tik elektronų skaičius","Branduolių masė visada vienoda"],why:"Branduolį sudaro tik protonai ir neutronai – nuo jų skaičiaus ir priklauso masė."},
-{k:"pick",q:"Tai kaip sužinomas seno kaulo amžius?",opts:["Išmatuojama, kiek anglies-14 liko","Suskaičiuojami kaulo protonai","Kaulas pasveriamas","Pagal kaulo spalvą"],why:"Kuo mažiau radioaktyvios anglies-14 likę, tuo seniau organizmas mirė."}
+{k:"pick",q:"Kaip mokslininkai nustato labai seno kaulo amžių?",opts:["Išmatuoja, kiek jame liko anglies-14","Suskaičiuoja kaulo atomų protonus","Tiksliai pasveria kaulą","Įvertina kaulo spalvą"],why:"Kuo mažiau radioaktyvios anglies-14 likę, tuo seniau organizmas mirė."}
 ],
 videos:[
 {id:"vSrfMgBI2Ig",t:"Atomo sandara. Izotopai.",lang:"lt",min:2,why:"trumpai lietuviškai: atomo sandara ir izotopai"},

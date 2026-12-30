@@ -13,7 +13,7 @@ cards:[
 {k:"analogy",e:"🧳",t:"Tankis – kaip prikrautas lagaminas",x:"Tas pats lagaminas su knygomis sunkus, su pūkine striuke – lengvas. Švino atomai sunkūs ir susigrūdę glaudžiai. Medienos dalelės lengvesnės, tarp jų – oro tarpai."},
 {k:"guess",q:"Geležinį strypą perpjovei pusiau. Koks vienos pusės tankis?",opts:["Perpus mažesnis","Toks pat","Dvigubai didesnis"],a:1,x:"Masė sumažėjo perpus, tūris – irgi, santykis nepakito. Tankis – <b>medžiagos savybė</b>: nesvarbu, vinis tai ar tiltas."},
 {k:"flow",t:"Kodėl ledas plūduriuoja?",steps:[{e:"💧",x:"Vandenyje molekulės arti viena kitos"},{e:"❄️",x:"Šaldamos rikiuojasi į gardelę"},{e:"🕳️",x:"Gardelėje tarpai didesni"},{e:"🧊",x:"Ledo tankis ≈ 900 kg/m³"},{e:"🏊",x:"Mažiau nei 1000 – plūduriuoja"}]},
-{k:"pick",q:"Kodėl ledas plūduriuoja vandenyje?",opts:["Ledo tankis mažesnis","Ledas šaltesnis","Ledo masė lygi nuliui","Ledas lengvesnis už orą"],why:"Lede molekulės išsidėsčiusios rečiau – tame pačiame tūryje masės mažiau."},
+{k:"pick",q:"Kodėl ledas plūduriuoja vandenyje?",opts:["Ledo tankis mažesnis nei vandens","Ledas šaltesnis už vandenį","Ledo tankis didesnis nei vandens","Ledas kietas, o vanduo skystas"],why:"Lede molekulės išsidėsčiusios rečiau – tame pačiame tūryje masės mažiau."},
 {k:"idea",e:"🚌",t:"Koncentracija – kiek dalelių tūrio vienete",big:"n = N / V",x:"N – dalelių skaičius; vienetas 1/m³. Tankis skaičiuoja <b>kilogramus</b>, koncentracija – <b>daleles</b>. Kaip autobuse: 60 keleivių – didelė koncentracija, 5 – maža."},
 {k:"guess",q:"Į arbatą vietoj vieno įdėjai tris šaukštelius cukraus. Kas padidėjo?",opts:["Tik koncentracija","Tik tankis","Ir koncentracija, ir tankis"],a:2,x:"Cukraus dalelių tame pačiame tūryje – triskart daugiau. Masė padidėjo labiau nei tūris – tad truputį padidėjo ir tankis."},
 {k:"parts",t:"Masė, sunkis ir svoris – ne tas pats",items:[
@@ -30,10 +30,10 @@ cards:[
 {k:"bars",t:"50 kg žmogaus sunkis",u:"N",rows:[{l:"Žemėje",v:500},{l:"Lėktuve, 11 km",v:498,s:"≈ 498"},{l:"Kosminėje stotyje",v:450,s:"≈ 450"},{l:"Mėnulyje",v:80}],x:"Orbitoje Žemė traukia vos 10 % silpniau. Kodėl tada astronautai plūduriuoja?"},
 {k:"idea",e:"🎢",t:"Nesvarumas: svoris 0, o sunkis – ne",x:"Stotis ir astronautas kartu <b>laisvai krinta</b> aplink Žemę. Krintantis kūnas atramos nespaudžia – svoris lygus nuliui. Sunkis nedingo: jis ir laiko stotį orbitoje."},
 {k:"pick",q:"Astronautas kosminėje stotyje plūduriuoja. Kuris teiginys teisingas?",opts:["Svoris lygus 0, sunkis – ne","Sunkis lygus 0, svoris – ne","Abu lygūs 0","Masė lygi 0"],why:"Krinta kartu su stotimi – atramos nespaudžia. Žemė vis tiek traukia."},
-{k:"bins",q:"Apie ką kalbama?",bins:["Masė","Sunkis","Svoris"],items:[["Matuojama kilogramais",0],["Žemė traukia kūną",1],["Kūnas spaudžia grindis",2],["Mėnulyje tokia pati",0],["Orbitoje lygus nuliui",2],["Krepšys tempia ranką",2]],why:"Sunkis veikia patį kūną, svoris – atramą ar pakabą."},
+{k:"bins",q:"Kurį dydį apibūdina teiginys: masę, sunkį ar svorį?",bins:["Masė","Sunkis","Svoris"],items:[["Matuojama kilogramais",0],["Jėga, kuria Žemė traukia kūną",1],["Jėga, kuria kūnas spaudžia grindis",2],["Mėnulyje ir Žemėje vienoda",0],["Orbitoje lygus nuliui",2],["Jėga, kuria krepšys tempia ranką",2]],why:"Sunkis veikia patį kūną, svoris – atramą ar pakabą."},
 {k:"tf",q:"Kai panyri į baseiną, tavo sunkis sumažėja.",a:false,why:"Sunkis m·g nepakinta. Sumažėja svoris: vanduo stumia aukštyn (Archimedo jėga), ir tu silpniau spaudi dugną."},
 {k:"pick",q:"Kuris dydis vienodas ir geležinei viniai, ir geležiniam tiltui?",opts:["Tankis","Svoris","Masė","Tūris"],why:"Tankis – medžiagos savybė. Svoris priklauso nuo masės ir vietos."},
-{k:"pick",q:"Tai kur svarstyklės rodytų nulį?",opts:["Kosminėje stotyje orbitoje","Mėnulyje","Aukštai kalnuose","Ant Žemės pusiaujo"],why:"Orbitoje krinti kartu su svarstyklėmis ir jų nespaudi. Mėnulyje rodytų 6 kartus mažiau."}
+{k:"pick",q:"Kur atsistojus ant svarstyklių jos rodytų nulį?",opts:["Kosminėje stotyje orbitoje","Mėnulyje","Aukštai kalnuose","Ant Žemės pusiaujo"],why:"Orbitoje krinti kartu su svarstyklėmis ir jų nespaudi. Mėnulyje rodytų 6 kartus mažiau."}
 ],
 videos:[
 {id:"r_nJ91vVAvU",t:"KAS YRA TANKIS? | 8 klasė (Fizika)",lang:"lt",min:3,why:"kas yra tankis ir kaip jį apskaičiuoti"},

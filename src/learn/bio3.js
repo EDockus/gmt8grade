@@ -31,24 +31,24 @@ cards:[
  {e:"🟢",h:"Laisvai",items:["Mažos nepolinės: O₂, CO₂","Riebaluose tirpios medžiagos"]},
  {e:"🟡",h:"Vanduo",items:["Lėtai","Arba pro specialius kanalus"]},
  {e:"🔴",h:"Tik per baltymus",items:["Jonai (Na⁺)","Gliukozė, aminorūgštys"]}]},
-{k:"bins",q:"Praeis pati ar reikės baltymo nešiklio?",bins:["Praeis pati","Reikia baltymo"],items:[["O₂",0],["Na⁺ jonas",1],["CO₂",0],["Gliukozė",1],["Aminorūgštis",1]],why:"Membranos vidus hidrofobinis: jonų ir didelių polinių molekulių jis nepraleidžia."},
+{k:"bins",q:"Ar ši dalelė pati praeina pro ląstelės membraną, ar jai reikia baltymo nešiklio?",bins:["Praeina pati","Reikia baltymo"],items:[["O₂",0],["Na⁺ jonas",1],["CO₂",0],["Gliukozė",1],["Aminorūgštis",1]],why:"Membranos vidus hidrofobinis: jonų ir didelių polinių molekulių jis nepraleidžia."},
 {k:"vs",t:"Angliavandeniai: 1, 2, daug",cols:[
  {e:"🍬",h:"Monosacharidai",items:["1 grandis","Gliukozė, fruktozė, galaktozė","Greita energija"]},
  {e:"🍭",h:"Disacharidai",items:["2 grandys","Sacharozė, laktozė, maltozė"]},
  {e:"🍞",h:"Polisacharidai",items:["Daug grandžių","Atsargos: krakmolas (augalų), glikogenas (gyvūnų)","Statyba: celiuliozė, chitinas"]}]},
-{k:"bins",q:"Mono-, di- ar polisacharidas?",bins:["Mono","Di","Poli"],items:[["Gliukozė",0],["Sacharozė",1],["Krakmolas",2],["Laktozė",1],["Celiuliozė",2],["Fruktozė",0],["Glikogenas",2]]},
+{k:"bins",q:"Kuriai angliavandenių grupei priklauso ši medžiaga?",bins:["Monosacharidas","Disacharidas","Polisacharidas"],items:[["Gliukozė",0],["Sacharozė",1],["Krakmolas",2],["Laktozė",1],["Celiuliozė",2],["Fruktozė",0],["Glikogenas",2]]},
 {k:"parts",t:"Nukleorūgštys: kas ką veikia",items:[
  {e:"🧱",h:"Nukleotidas",x:"Monomeras: fosfato grupė + cukrus (pentozė) + azotinė bazė."},
  {e:"🧬",h:"DNR",x:"Deoksiribonukleorūgštis. Saugo genetinę informaciją."},
  {e:"✉️",h:"iRNR",x:"RNR – ribonukleorūgštis. Informacinė: perneša baltymo „receptą“ iš DNR."},
  {e:"🚚",h:"tRNR",x:"Transportinė: atveža aminorūgštis į ribosomą."},
  {e:"🏭",h:"rRNR",x:"Ribosominė: kartu su baltymais sudaro pačią ribosomą."}]},
-{k:"pick",q:"DNR informaciją saugo. O ką daro RNR?",opts:["Ją realizuoja – padeda gaminti baltymus","Ją saugo antrą kartą","Teikia ląstelei energiją"],why:"RNR perneša DNR „receptą“ ir pagal jį ribosomoje surenkamas baltymas."},
+{k:"pick",q:"DNR genetinę informaciją saugo. O ką daro RNR?",opts:["Ją realizuoja – padeda gaminti baltymus","Ją saugo antrą kartą","Teikia ląstelei energiją"],why:"RNR perneša DNR „receptą“ ir pagal jį ribosomoje surenkamas baltymas."},
 {k:"fill",q:"Aminorūgštis į ribosomą atveža ___.",opts:["tRNR","iRNR","rRNR","DNR"],why:"t – transportinė. iRNR neša informaciją, rRNR sudaro ribosomą."},
 {k:"memo",t:"7 gyvybės požymiai: hipopotamas padės",x:"<b>L</b>abai <b>M</b>andagus <b>H</b>ipopotamas <b>A</b>tnešė <b>D</b>ovanų <b>P</b>ilną <b>R</b>ankinę: <b>L</b>ąstelinė sandara, <b>M</b>edžiagų ir energijos apykaita, <b>H</b>omeostazė (pastovi vidinė terpė), <b>A</b>ugimas ir vystymasis, <b>D</b>auginimasis, <b>P</b>aveldimumas, <b>R</b>eakcija į aplinką."},
-{k:"bins",q:"Gyvybės požymis ar ne?",bins:["Požymis","Ne požymis"],items:[["Homeostazė",0],["Degimas",1],["Paveldimumas",0],["Tirpimas",1],["Dauginimasis",0],["Kristalizacija",1]],why:"Degti, tirpti ir kristalizuotis gali ir negyvi daiktai."},
-{k:"sort",q:"Sudėk baltymo sandaros lygius: nuo pirminės iki ketvirtinės",items:["Aminorūgščių seka","Spiralė arba klostė","Erdvinė forma","Kelios grandinės kartu"]},
-{k:"pick",q:"Tai kodėl kepto kiaušinio nebeatkepsi?",opts:["Karštis negrįžtamai pakeitė baltymų formą","Išgaravo visos aminorūgštys","Baltymai virto angliavandeniais"],why:"Baltymai denatūravo: aminorūgščių seka liko, bet erdvinė forma suiro. O forma nusprendžia funkciją."}
+{k:"bins",q:"Ar tai gyvybės požymis, būdingas tik gyviems organizmams?",bins:["Gyvybės požymis","Ne gyvybės požymis"],items:[["Homeostazė",0],["Degimas",1],["Paveldimumas",0],["Tirpimas",1],["Dauginimasis",0],["Kristalizacija",1]],why:"Degti, tirpti ir kristalizuotis gali ir negyvi daiktai."},
+{k:"sort",q:"Sudėk baltymo sandaros lygių aprašymus: nuo pirminės sandaros iki ketvirtinės",items:["Aminorūgščių seka","Spiralė arba klostė","Erdvinė forma","Kelios grandinės kartu"]},
+{k:"pick",q:"Kodėl iškepto kiaušinio nebegalima vėl paversti žaliu?",opts:["Karštis negrįžtamai pakeitė baltymų formą","Išgaravo visos aminorūgštys","Baltymai virto angliavandeniais"],why:"Baltymai denatūravo: aminorūgščių seka liko, bet erdvinė forma suiro. O forma nusprendžia funkciją."}
 ],
 videos:[
 {id:"1Dx7LDwINLU",t:"Biomolecules (Updated 2023)",lang:"en",min:8,why:"visos keturios biomolekulių grupės piešiniais"},

@@ -12,9 +12,9 @@ cards:[
 {k:"vs",t:"Elektromagnetinė: traukia ar stumia?",cols:[
  {e:"🧲",h:"Traukia",items:["Skirtingi krūviai: + ir −","Branduolys ir elektronai"]},
  {e:"↔️",h:"Stumia",items:["Vienodi krūviai: + + arba − −","Du protonai"]}]},
-{k:"pick",q:"Du protonai branduolyje stumia vienas kitą. Kodėl branduolys nesubyra?",opts:["Stiprioji sąveika nugali elektrinę stūmą","Juos laiko gravitacija","Juos laiko elektronai","Branduolyje protonai netenka krūvio"],why:"Branduolio dydžio atstumais stiprioji sąveika stipresnė už elektromagnetinę stūmą."},
+{k:"pick",q:"Du protonai branduolyje stumia vienas kitą. Kodėl branduolys nesubyra?",opts:["Juos laiko stiprioji sąveika","Juos laiko gravitacinė sąveika","Juos laiko aplink skriejantys elektronai","Branduolyje protonai netenka krūvio"],why:"Branduolio dydžio atstumais stiprioji sąveika stipresnė už elektromagnetinę stūmą."},
 {k:"flow",t:"Nuo stipriausios iki silpniausios",steps:[{e:"💪",x:"Stiprioji"},{e:"⚡",x:"Elektromagnetinė"},{e:"☢️",x:"Silpnoji"},{e:"🌍",x:"Gravitacinė"}],x:"Stiprioji už gravitacinę stipresnė apie 10³⁸ kartų, bet veikia tik branduolio viduje."},
-{k:"sort",q:"Sudėk nuo stipriausios iki silpniausios",items:["Stiprioji","Elektromagnetinė","Silpnoji","Gravitacinė"]},
+{k:"sort",q:"Sudėk fundamentaliąsias sąveikas nuo stipriausios iki silpniausios",items:["Stiprioji","Elektromagnetinė","Silpnoji","Gravitacinė"]},
 {k:"analogy",e:"🏀",t:"Bozonas – kaip perduodamas kamuolys",x:"Du krepšininkai, mėtydami kamuolį, veikia vienas kitą nesiliesdami. Dalelės sąveikauja panašiai – keisdamosi <b>bozonais</b>, sąveikos nešėjais."},
 {k:"parts",t:"Kuris bozonas ką neša?",items:[
  {e:"💡",h:"Fotonas",x:"Neša elektromagnetinę. Šviesos kvantas – mažiausia nedaloma jos porcija. Be masės ir krūvio."},
@@ -23,7 +23,7 @@ cards:[
  {e:"❓",h:"Gravitonas",x:"Turėtų nešti gravitacinę, bet dar neatrastas."}]},
 {k:"fill",q:"Elektromagnetinę sąveiką perneša ___ .",opts:["fotonas","gliuonas","W bozonas","gravitonas"],why:"Fotonas – šviesos kvantas. Gliuonas neša stipriąją, W ir Z – silpnąją sąveiką."},
 {k:"idea",e:"🚲",t:"Elektromagnetinė – kasdienybės sąveika",x:"Ji laiko elektronus prie branduolio ir jungia atomus į molekules. Todėl <b>trintis, tamprumas, šviesa ir elektra</b> – irgi elektromagnetinė sąveika."},
-{k:"bins",q:"Kuri sąveika čia veikia?",bins:["Gravitacinė","Elektromagnetinė","Stiprioji"],items:[["Žemė skrieja aplink Saulę",0],["Elektronai laikosi prie branduolio",1],["Kvarkai protone",2],["Atomai jungiasi į molekulę",1],["Krinta obuolys",0],["Protonai ir neutronai branduolyje",2],["Trintis stabdant dviratį",1]],why:"Trintis kyla tarp besiliečiančių paviršių atomų, o juos valdo elektromagnetinė sąveika."},
+{k:"bins",q:"Kuri fundamentalioji sąveika tai lemia?",bins:["Gravitacinė","Elektromagnetinė","Stiprioji"],items:[["Žemė skrieja aplink Saulę",0],["Elektronai laikosi prie branduolio",1],["Kvarkai laikosi protone",2],["Atomai jungiasi į molekulę",1],["Krinta obuolys",0],["Protonai ir neutronai laikosi branduolyje",2],["Trintis stabdant dviratį",1]],why:"Trintis kyla tarp besiliečiančių paviršių atomų, o juos valdo elektromagnetinė sąveika."},
 {k:"idea",e:"🔋",t:"Elektros krūvis",big:"e = 1,6·10⁻¹⁹ C",x:"Krūvis matuojamas <b>kulonais (C)</b>. Mažiausia jo porcija – <b>elementarusis krūvis e</b>. Protono krūvis +e, elektrono −e."},
 {k:"steps",t:"Kiek elektronų krūvių sudaro 1 C?",steps:[
  "Vieno elektrono krūvio dydis: e = 1,6·10⁻¹⁹ C.",
@@ -38,12 +38,12 @@ cards:[
  "Sudedame kvarkų krūvius: +⅔ + ⅔ − ⅓.",
  "+⅔ + ⅔ = +4⁄3.",
  "4⁄3 − ⅓ = 3⁄3 = <b>+1</b>."],a:"Protono krūvis +1, t. y. +e."},
-{k:"num",q:"Tavo eilė: neutronas = up + down + down. Koks jo krūvis?",num:0,tol:0,unit:"e",why:"+⅔ − ⅓ − ⅓ = 0. Todėl neutronas neutralus."},
+{k:"num",q:"Neutronas = up + down + down. Up krūvis +⅔, down −⅓. Koks neutrono krūvis?",num:0,tol:0,unit:"e",why:"+⅔ − ⅓ − ⅓ = 0. Todėl neutronas neutralus."},
 {k:"flow",t:"Silpnoji sąveika: beta skilimas",steps:[{e:"⚪",x:"Neutronas branduolyje"},{e:"🔀",x:"Vienas down virsta up"},{e:"➕",x:"Neutronas tapo protonu"},{e:"💨",x:"Išlekia elektronas ir antineutrinas"}],x:"Protonų padaugėjo – elementas kitas: anglis-14 → azotas-14. Neutrinas – labai lengva, bekrūvė, su medžiaga beveik nesąveikaujanti dalelė."},
-{k:"pick",q:"Dėl kurios sąveikos anglis-14 virsta azotu-14?",opts:["Silpnosios","Stipriosios","Gravitacinės","Elektromagnetinės"],why:"Tik silpnoji sąveika neutroną paverčia protonu. Jos nešėjai – W ir Z bozonai."},
+{k:"pick",q:"Dėl kurios sąveikos anglis-14 virsta azotu-14 (neutronas virsta protonu)?",opts:["Silpnosios","Stipriosios","Gravitacinės","Elektromagnetinės"],why:"Tik silpnoji sąveika neutroną paverčia protonu. Jos nešėjai – W ir Z bozonai."},
 {k:"tf",q:"Gravitacija gali ir traukti, ir stumti.",a:false,why:"Gravitacija tik traukia. Ir traukti, ir stumti gali elektromagnetinė – priklauso nuo krūvių ženklų."},
 {k:"fill",q:"Kvarkus protone „klijuoja“ ___ .",opts:["gliuonai","fotonai","gravitonai"],why:"Gliuonas – stipriosios sąveikos nešėjas."},
-{k:"pick",q:"Tai kodėl neprasmengi pro kėdę?",opts:["Kėdės ir tavo atomus stumia elektromagnetinė sąveika","Tave aukštyn stumia gravitacija","Kėdę laiko stiprioji sąveika"],why:"Atomų elektronai (− ir −) stumia vieni kitus. O prie kėdės tave spaudžia gravitacija."}
+{k:"pick",q:"Kuri sąveika neleidžia tau prasmegti pro kėdę?",opts:["Elektromagnetinė","Gravitacinė","Stiprioji","Silpnoji"],why:"Atomų elektronai (− ir −) stumia vieni kitus. O prie kėdės tave spaudžia gravitacija."}
 ],
 videos:[
 {id:"5OFu2pmTB2s",t:"Fundamentalios fizikinės jėgos",lang:"lt",min:4,why:"keturios fundamentaliosios sąveikos lietuviškai"},

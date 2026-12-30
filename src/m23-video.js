@@ -10,14 +10,14 @@ sum:[
 "Metodas tinka maždaug iki 60 000 metų amžiaus radiniams; senesniems naudojami elementai su ilgesniu pusamžiu."],
 qa:[["Kaip pagal filmuką nustatomas fosilijos amžius?","Išmatuojamas anglies-14 ir anglies-12 santykis. Anglis-14 po organizmo mirties skyla (pusamžis 5730 m.), o anglies-12 kiekis nekinta, todėl iš santykio galima apskaičiuoti, kiek tūkstančių metų praėjo. Metodas tinka maždaug iki 60 000 metų."]],
 quiz:[
-["Koks anglies-14 pusamžis?",["5730 metų","573 metai","57 300 metų","5,7 mln. metų"],"Kas 5730 metų suskyla pusė atomų."],
+["Koks anglies-14 pusamžis (skilimo pusėjimo trukmė)?",["5730 metų","573 metai","57 300 metų","5,7 mln. metų"],"Kas 5730 metų suskyla pusė atomų."],
 ["Kiek neutronų turi anglies-14 branduolys?",["8","6","7","14"],"6 protonai + 8 neutronai = 14."],
 ["Kaip atmosferoje atsiranda anglis-14?",["Kosminiai spinduliai pataiko į azoto atomus","Ją išskiria augalai","Ji susidaro degant angliai","Ji atkeliauja iš Saulės"],"Aukštai atmosferoje."],
 ["Kuo virsta skildama anglis-14?",["Azotu","Anglimi-12","Deguonimi","Heliu"],"Ji skyla atgal į azotą."],
 ["Kokia anglies-14 dalis lieka po trijų pusamžių?",["Aštuntadalis","Trečdalis","Ketvirtadalis","Šeštadalis"],"1/2 → 1/4 → 1/8."],
-["Kodėl anglies-14 ima mažėti tik organizmui žuvus?",["Gyvas organizmas ją nuolat papildo su maistu","Gyvame kūne ji neskyla","Ji atsiranda tik po mirties","Šaltyje ji neskyla"],"Žuvęs organizmas anglies nebegauna."],
+["Kodėl anglies-14 kiekis organizme ima mažėti tik jam žuvus?",["Gyvas organizmas jos atsargas nuolat papildo","Gyvame organizme anglis-14 neskyla","Anglis-14 organizme atsiranda tik po mirties","Žuvusiame organizme anglis-14 skyla greičiau"],"Augalai anglį gauna iš CO₂, gyvūnai – su maistu. Žuvęs organizmas anglies nebegauna, o turima anglis-14 toliau skyla."],
 ["Kas matuojama nustatant amžių radioanglies metodu?",["Anglies-14 ir anglies-12 santykis","Fosilijos masė","Fosilijos temperatūra","Deguonies kiekis"],"Anglies-12 kiekis nekinta."],
-["Iki kokio amžiaus radiniams tinka radioanglies metodas?",["Maždaug iki 60 000 metų","Iki 1000 metų","Iki 1 mln. metų","Iki 4,5 mlrd. metų"],"Senesniuose anglies-14 lieka per mažai."]]},
+["Pagal vaizdo įrašą, iki kokio amžiaus radiniams tinka radioanglies metodas?",["Maždaug iki 60 000 metų","Iki 1000 metų","Iki 1 mln. metų","Iki 4,5 mlrd. metų"],"Senesniuose anglies-14 lieka per mažai."]]},
 xrk7Mt2fx6Y:{l:"m2fiz2",
 sum:[
 "Skilimas – atomo branduolių dalijimasis (atominės elektrinės). Sintezė – branduolių jungimasis (taip energiją gamina Saulė).",
@@ -29,14 +29,14 @@ sum:[
 qa:[["Kodėl branduolinės reakcijos išskiria daug daugiau energijos nei kuro deginimas?","Deginant vyksta cheminės reakcijos – keičiamasi tik elektronais, branduoliai nepaliečiami. Skylant ar jungiantis branduoliams išsilaisvina stipriosios sąveikos energija, laikanti protonus ir neutronus kartu, – ji nepalyginamai didesnė. 1 kg urano prilygsta beveik 19 000 kg akmens anglies."]],
 quiz:[
 ["Kas sukelia urano branduolio skilimą?",["Į branduolį pataikęs neutronas","Į branduolį pataikęs elektronas","Stiprus šildymas","Šviesa"],"Neutronas neturi krūvio, todėl lengvai pasiekia branduolį."],
-["Kas palaiko grandininę reakciją?",["Skylant išlėkę neutronai","Išsiskyrę elektronai","Šiluma","Protonai"],"Jie skaldo kitus branduolius."],
-["Kiek akmens anglies atstoja 1 kg gamtinio urano?",["Beveik 19 000 kg","190 kg","1900 kg","1 kg"],"Arba 12 000 litrų naftos."],
+["Kas palaiko grandininę urano branduolių skilimo reakciją?",["Skylant išlėkę neutronai","Skylant išlėkę elektronai","Skylant išsiskyrusi šiluma","Skylant išlėkę protonai"],"Neutronai pataiko į kitus branduolius ir juos skaldo."],
+["Pagal vaizdo įrašą, kiek akmens anglies energija atstoja 1 kg gamtinio urano?",["Beveik 19 000 kg","190 kg","1900 kg","1 kg"],"Arba 12 000 litrų naftos."],
 ["Kokia sąveika laiko protonus branduolyje?",["Stiprioji","Gravitacinė","Elektromagnetinė","Silpnoji"],"Ji stipriausia iš keturių pagrindinių sąveikų."],
-["Kuo filmuke palyginama stiprioji sąveika?",["Su stipria gumine juosta","Su tvora","Su magnetu","Su spyruokle"],"Ji laiko kartu vienas kitą stumiančius protonus."],
+["Su kuo vaizdo įraše palyginama stiprioji sąveika?",["Su stipria gumine juosta","Su tvora","Su magnetu","Su vandens srove"],"Ji laiko kartu vienas kitą stumiančius protonus."],
 ["Kas vyksta degant angliai ar naftai?",["Cheminė reakcija – keičiamasi tik elektronais","Branduolių skilimas","Branduolių sintezė","Radioaktyvusis skilimas"],"Branduoliai lieka nepaliesti."],
-["Kokia jėga trukdo dviem protonams susijungti?",["Kulono (elektrinės stūmos) jėga","Stiprioji sąveika","Gravitacija","Trintis"],"Vienodi krūviai stumia vienas kitą."],
-["Kokia temperatūra Saulės gelmėse, kur vyksta sintezė?",["Apie 15 mln. laipsnių","Apie 6000 laipsnių","Apie 1 mln. laipsnių","Apie 150 mlrd. laipsnių"],"Ir milžiniškas slėgis."],
-["Kodėl Žemėje sintezei reikėtų apie 150 mln. laipsnių – daugiau nei Saulėje?",["Žemėje negalime sukurti tokio slėgio kaip Saulėje","Žemėje kitoks vandenilis","Žemėje per šalta","Saulė arčiau"],"Kuo mažesnis slėgis, tuo aukštesnės temperatūros reikia."],
+["Kokia jėga trukdo dviem protonams suartėti ir susijungti?",["Kulono (elektrinės stūmos) jėga","Stiprioji sąveika","Gravitacija","Trintis"],"Vienodi krūviai stumia vienas kitą."],
+["Pagal vaizdo įrašą, kokia temperatūra Saulės gelmėse, kur vyksta sintezė?",["Apie 15 mln. laipsnių","Apie 6000 laipsnių","Apie 1 mln. laipsnių","Apie 150 mlrd. laipsnių"],"Ir milžiniškas slėgis."],
+["Kodėl sintezės reaktoriuje Žemėje reikėtų apie 150 mln. laipsnių – daugiau nei Saulės gelmėse?",["Žemėje negalime sukurti tokio slėgio kaip Saulėje","Žemėje vandenilio branduoliai neturi krūvio","Žemėje protonai vienas kitą traukia","Žemėje nėra vandenilio izotopų"],"Kuo mažesnis slėgis, tuo aukštesnės temperatūros reikia."],
 ["Koks elementas susidaro Saulėje jungiantis vandenilio branduoliams?",["Helis","Uranas","Anglis","Deguonis"],"Keturi protonai → helio branduolys."]]},
 uzjA5d0QXv8:{l:"m2fiz3",
 sum:[
@@ -46,12 +46,12 @@ sum:[
 "Niutono dėsnis: jėga tiesiogiai proporcinga masių sandaugai ir atvirkščiai proporcinga atstumo kvadratui.",
 "Todėl jaučiame Žemės trauką, bet nejaučiame Mėnulio – jis ir mažesnis, ir toliau. Vis dėlto Mėnulis traukia Žemę – tai rodo potvynių bangos."],
 quiz:[
-["Kaip gravitaciją apibūdino Niutonas?",["Traukos jėga tarp visų masę turinčių kūnų","Erdvės ir laiko išlinkimas","Oro slėgis","Magnetinė jėga"],"„Veikimas per atstumą“."],
-["Kaip gravitaciją aiškino Einšteinas?",["Kaip erdvės ir laiko išlinkimą","Kaip traukos jėgą","Kaip elektros krūvių sąveiką","Kaip Žemės sukimosi pasekmę"],"Didesnė masė – didesnis išlinkimas."],
-["Nuo ko priklauso gravitacijos jėga?",["Nuo kūnų masių ir atstumo tarp jų","Tik nuo masių","Tik nuo atstumo","Nuo kūnų spalvos ir formos"],"Taip teigia ir Niutonas, ir Einšteinas."],
-["Kaip kinta gravitacijos jėga didėjant atstumui?",["Greitai mažėja","Didėja","Nekinta","Iš pradžių didėja, paskui mažėja"],"Atvirkščiai proporcinga atstumo kvadratui."],
-["Kodėl nejaučiame Mėnulio traukos taip, kaip Žemės?",["Mėnulis mažesnis ir toli","Mėnulis neturi masės","Mėnulis mūsų netraukia","Tarp mūsų ir Mėnulio yra oras"],"Mažesnė masė ir didelis atstumas."],
-["Kas įrodo, kad Mėnulis traukia Žemę?",["Potvyniai ir atoslūgiai","Žemės drebėjimai","Vėjas","Metų laikai"],"Potvynių bangos."]]},
+["Kaip gravitaciją apibūdino Niutonas?",["Kaip traukos jėgą tarp visų masę turinčių kūnų","Kaip erdvės ir laiko išlinkimą","Kaip oro slėgio poveikį kūnams","Kaip magnetinę jėgą tarp kūnų"],"„Veikimas per atstumą“."],
+["Kaip gravitaciją aiškino Einšteinas?",["Kaip erdvės ir laiko išlinkimą","Kaip paslaptingą jėgą, veikiančią per atstumą","Kaip elektros krūvių sąveiką","Kaip Žemės sukimosi pasekmę"],"Didesnė masė – didesnis išlinkimas."],
+["Nuo ko priklauso gravitacijos jėga tarp dviejų kūnų?",["Nuo kūnų masių ir atstumo tarp jų","Tik nuo kūnų masių","Tik nuo atstumo tarp kūnų","Nuo kūnų temperatūros ir masių"],"Didesnės masės – stipresnė trauka, didesnis atstumas – silpnesnė."],
+["Kaip kinta gravitacijos jėga tarp dviejų kūnų, didėjant atstumui tarp jų?",["Mažėja","Didėja","Nekinta","Iš pradžių didėja, paskui mažėja"],"Atvirkščiai proporcinga atstumo kvadratui."],
+["Kodėl stovėdami ant Žemės nejaučiame Mėnulio traukos taip, kaip Žemės traukos?",["Mėnulio masė mažesnė ir jis toli","Mėnulis neturi masės","Mėnulis mūsų visai netraukia","Trauka neveikia per kosmoso tuštumą"],"Mažesnė masė ir didelis atstumas."],
+["Koks reiškinys Žemėje rodo, kad Mėnulis ją traukia?",["Potvyniai ir atoslūgiai","Žemės drebėjimai","Vėjas","Metų laikai"],"Potvynių bangos."]]},
 _sayCU1TNyg:{l:"m2fiz3",
 sum:[
 "Koriolio jėga „atsiranda“ tik stebint iš besisukančios sistemos – tai tariamoji jėga, kaip ir išcentrinė.",
@@ -61,9 +61,9 @@ sum:[
 "Nuo karuselės mestas kamuolys stebėtojui ant žemės skrieja tiesiai, o besisukančiam ant karuselės atrodo, kad jis krypsta į šoną."],
 quiz:[
 ["Kokia jėga yra Koriolio jėga?",["Tariamoji – matoma tik iš besisukančios sistemos","Viena iš keturių pagrindinių sąveikų","Gravitacijos rūšis","Trinties rūšis"],"Iš šalies žiūrint jos nėra."],
-["Ar Koriolio efektas lemia vandens sukimosi kryptį kriauklėje?",["Ne, tokiam mažam mastui jis per silpnas","Taip, visada","Tik Šiaurės pusrutulyje","Tik žiemą"],"Lemia kriauklės forma ir vandens judėjimas."],
-["Kuria kryptimi sukasi uraganai Šiaurės pusrutulyje?",["Prieš laikrodžio rodyklę","Pagal laikrodžio rodyklę","Jie nesisuka","Kasmet skirtingai"],"Pietų pusrutulyje – atvirkščiai."],
-["Kas nutinka uraganams prie pusiaujo?",["Jie jo nekerta","Jie sustiprėja","Jie pakeičia sukimosi kryptį","Jie virsta viesulais"],"Ties pusiauju Koriolio efektas išnyksta."],
-["Ką parodo Fuko švytuoklė?",["Kad Žemė sukasi","Kad Žemė apvali","Kad veikia gravitacija","Kad oras turi masę"],"Jos svyravimo plokštuma pamažu sukasi."],
-["Kaip nuo karuselės mestą kamuolį mato ant žemės stovintis stebėtojas?",["Kamuolys skrieja tiesiai","Kamuolys suka ratus","Kamuolys krypsta į šoną","Kamuolys sustoja ore"],"Jį veikia tik sunkio jėga."]]}
+["Ar Koriolio jėga lemia, į kurią pusę sukasi iš kriauklės ištekantis vanduo?",["Ne, tokiam mažam mastui jis per silpnas","Taip, visada","Tik Šiaurės pusrutulyje","Tik žiemą"],"Lemia kriauklės forma ir vandens judėjimas."],
+["Kuria kryptimi, žiūrint iš viršaus, sukasi uraganai Šiaurės pusrutulyje?",["Prieš laikrodžio rodyklę","Pagal laikrodžio rodyklę","Jie nesisuka","Kasmet skirtingai"],"Pietų pusrutulyje – atvirkščiai."],
+["Pagal vaizdo įrašą, kas būdinga uraganams ties pusiauju?",["Jie pusiaujo nekerta","Jie ten labiausiai sustiprėja","Jie ten pakeičia sukimosi kryptį","Jie ten nustoja suktis ir juda toliau"],"Ties pusiauju Koriolio efektas išnyksta."],
+["Ką įrodo pamažu besisukanti Fuko švytuoklės svyravimo plokštuma?",["Kad Žemė sukasi apie savo ašį","Kad Žemė yra rutulio formos","Kad Žemė skrieja aplink Saulę","Kad oras turi masę"],"Švytuoklė svyruoja ta pačia kryptimi, o Žemė po ja pasisuka."],
+["Nuo besisukančios karuselės metamas kamuolys. Kaip jo kelią mato šalia ant žemės stovintis stebėtojas?",["Kamuolys lekia tiesiai, nekrypdamas į šoną","Kamuolys krypsta į šoną lanku","Kamuolys skrieja ratu aplink karuselę","Kamuolys sustoja ir pakimba ore"],"Į šoną kamuolio niekas nestumia. Kad jis krypsta, atrodo tik besisukančiam ant karuselės."]]}
 });

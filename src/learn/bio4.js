@@ -6,11 +6,11 @@ cards:[
  {e:"🍃",h:"Lapai",x:"Fotosintezė, vandens garinimas, dujų apykaita."},
  {e:"🌱",h:"Stiebas",x:"Iškelia lapus į šviesą. Vanduo juo kyla aukštyn, organinės medžiagos keliauja žemyn."},
  {e:"🥕",h:"Šaknys",x:"Įtvirtina dirvoje, siurbia vandenį su mineralais, kaupia atsargas."}]},
-{k:"bins",q:"Kokiam darbui skirtas organas?",bins:["Augti","Daugintis"],items:[["Lapas",0],["Žiedas",1],["Šaknis",0],["Vaisius",1],["Stiebas",0],["Sėkla",1]],why:"Vegetatyviniai – lapai, stiebas, šaknys. Žiedai, vaisiai ir sėklos skirti daugintis."},
+{k:"bins",q:"Kam skirtas šis augalo organas – augti ar daugintis?",bins:["Augti","Daugintis"],items:[["Lapas",0],["Žiedas",1],["Šaknis",0],["Vaisius",1],["Stiebas",0],["Sėkla",1]],why:"Vegetatyviniai – lapai, stiebas, šaknys. Žiedai, vaisiai ir sėklos skirti daugintis."},
 {k:"vs",t:"Lapai prisitaiko prie vietos",cols:[
  {e:"🌴",h:"Drėgna vieta",items:["Dideli, platūs lapai","Intensyvesnė fotosintezė","Sudėtiniai – atsparesni vėjui"]},
  {e:"🌵",h:"Sausa vieta",items:["Maži lapai arba spygliai","Vaško sluoksnis, plaukeliai","Sultingi lapai kaupia vandenį"]}]},
-{k:"pick",q:"Kam kaktusui spygliai vietoj lapų?",opts:["Kad mažiau išgaruotų vandens","Kad gaudytų daugiau šviesos","Kad greičiau augtų"],why:"Mažas paviršius – mažai garinama. Dykumoje svarbiausia taupyti vandenį."},
+{k:"pick",q:"Kodėl kaktusas vietoj plačių lapų turi spyglius?",opts:["Kad mažiau išgaruotų vandens","Kad gaudytų daugiau šviesos","Kad greičiau augtų"],why:"Mažas paviršius – mažai garinama. Dykumoje svarbiausia taupyti vandenį."},
 {k:"parts",t:"Stiebai: pakitę ir prisitaikę",items:[
  {e:"🌿",h:"Šakniastiebis",x:"Požeminis stiebas, pvz., paparčio. Kaupia atsargas, juo dauginamasi."},
  {e:"🥔",h:"Stiebagumbis",x:"Bulvės gumbas – sustorėjęs stiebas su atsargomis."},
@@ -25,7 +25,7 @@ cards:[
  {e:"☀️",h:"Asimiliacinis",x:"Lapo vidus, pilnas chloroplastų – čia vyksta fotosintezė."},
  {e:"🦴",h:"Ramstinis",x:"Suteikia tvirtumo."},
  {e:"📦",h:"Kaupiamasis",x:"Kaupia atsargas."}]},
-{k:"pick",q:"Kurio audinio ląstelės nuolat dalijasi?",opts:["Meristeminio","Dengiamojo","Asimiliacinio","Apytakos"],why:"Meristema augina augalą; nuolatiniai audiniai jau turi savo darbą."},
+{k:"pick",q:"Kurio augalo audinio ląstelės nuolat dalijasi?",opts:["Meristeminio","Dengiamojo","Asimiliacinio","Apytakos"],why:"Meristema augina augalą; nuolatiniai audiniai jau turi savo darbą."},
 {k:"analogy",e:"🪟",t:"Dengiamasis audinys – langas su orlaidėmis",x:"Ląstelės sustojusios <b>glaudžiai</b> – apsauga. Jos <b>skaidrios</b> – šviesa patenka į lapo vidų. „Orlaidės“ – <b>žiotelės</b>: angos tarp dviejų varstomųjų ląstelių, dažniausiai lapo <b>apačioje</b>."},
 {k:"flow",t:"Dieną pro žioteles",steps:[{e:"💨",x:"CO₂ – į lapą"},{e:"☀️",x:"Vyksta fotosintezė"},{e:"🫧",x:"O₂ perteklius – lauk"},{e:"💧",x:"Vandens garai – lauk"}],x:"Tai <b>difuzija</b>: dujos pačios juda ten, kur jų mažiau. Naktį fotosintezės nėra, augalas tik kvėpuoja: O₂ – į lapą, CO₂ – lauk. Garinimas augalą vėsina."},
 {k:"tf",q:"Daugumos sausumos augalų žiotelių daugiausia viršutinėje lapo pusėje.",a:false,why:"Apatinėje: ten mažiau saulės, todėl išgaruoja mažiau vandens."},
@@ -34,20 +34,20 @@ cards:[
  {e:"💧",h:"Vandens indai (ksilema)",items:["Negyvos tuščiavidurės ląstelės, sienelės sumedėjusios","Vanduo ir mineralai","Tik aukštyn ↑","Medienoje"]},
  {e:"🍬",h:"Rėtiniai indai (floema)",items:["Gyvos ląstelės, skylėtos pertvaros","Organinės medžiagos iš lapų","Žemyn ir aukštyn ↕","Žievėje"]}]},
 {k:"memo",t:"Kad nesupainiotum",x:"<b>Rėtiniai</b> – nuo žodžio „rėtis“: jų pertvaros skylėtos. <b>Ksilema</b> – nuo graikiško <i>xylon</i>, „mediena“: vandens indai yra medienoje."},
-{k:"bins",q:"Kuriems indams tai tinka?",bins:["Vandens indai","Rėtiniai indai"],items:[["Negyvos ląstelės",0],["Neša cukrų iš lapų",1],["Yra žievėje",1],["Tik aukštyn",0],["Gyvos ląstelės",1],["Vanduo su mineralais",0]]},
+{k:"bins",q:"Kuriems augalo indams tinka šis apibūdinimas?",bins:["Vandens indai","Rėtiniai indai"],items:[["Sudaryti iš negyvų ląstelių",0],["Neša cukrų iš lapų",1],["Medžio kamiene yra žievėje",1],["Neša tik aukštyn",0],["Sudaryti iš gyvų ląstelių",1],["Neša vandenį su mineralais",0]]},
 {k:"idea",e:"🎈",t:"Turgoras: kodėl nelaistyta gėlė nusvyra",x:"Vandens pilna vakuolė spaudžia ląstelės sienelę – kaip oras pripūstą kamuolį. Tai <b>turgorinis slėgis</b>: augalas standus. Trūksta vandens – slėgis krinta, augalas vysta."},
 {k:"tf",q:"Nuvytusio augalo ląstelėse turgorinis slėgis didesnis nei ką tik palaistyto.",a:false,why:"Atvirkščiai: nuvytusiam trūksta vandens, vakuolė silpniau spaudžia sienelę."},
 {k:"vs",t:"Asimiliacinis audinys: du sluoksniai",cols:[
  {e:"☀️",h:"Statusis (viršuje)",items:["Ląstelės tvarkingai, glaudžiai","Daug šviesos","Fotosintezė intensyvi"]},
  {e:"🧽",h:"Purusis (apačioje)",items:["Ląstelės laisvai, tarp jų oras","Dujos lengvai difunduoja","Šviesos mažiau – fotosintezė silpnesnė"]}]},
-{k:"sort",q:"Sudėk lapo sluoksnius nuo viršaus žemyn",items:["Viršutinis dengiamasis audinys","Statusis asimiliacinis","Purusis asimiliacinis","Apatinis dengiamasis su žiotelėmis"],why:"Oro tarpai puriajame sluoksnyje – iškart virš žiotelių."},
+{k:"sort",q:"Sudėk augalo lapo sluoksnius nuo viršutinio paviršiaus iki apatinio",items:["Viršutinis dengiamasis audinys","Statusis asimiliacinis","Purusis asimiliacinis","Apatinis dengiamasis su žiotelėmis"],why:"Oro tarpai puriajame sluoksnyje – iškart virš žiotelių."},
 {k:"pick",q:"Kas nutiktų augalui be meristemos?",opts:["Jis nebeaugtų","Nebevyktų fotosintezė","Vanduo nebekiltų aukštyn"],why:"Tik meristemos ląstelės dalijasi ir gamina naujus audinius."},
 {k:"steps",t:"Detektyvas: aplink kamieną nulupamas žievės žiedas. Kodėl medis žūsta?",steps:[
  "Kas yra žievėje? <b>Rėtiniai indai</b>.",
  "Mediena sveika – vandens indai dirba, lapai vandens gauna.",
  "Bet lapų pagamintos organinės medžiagos nebepasiekia šaknų.",
  "Šaknys badauja ir žūsta – nebėra kam siurbti vandens."],a:"Medis žūsta, nes šaknys nebegauna maisto iš lapų."},
-{k:"pick",q:"Kurie indai nutraukiami nulupus žievės žiedą?",opts:["Rėtiniai – jie žievėje","Vandens – jie medienoje","Ir vieni, ir kiti"],why:"Vandens indai giliau, medienoje – jie lieka sveiki."}
+{k:"pick",q:"Kurie indai nutraukiami aplink medžio kamieną nulupus žievės žiedą?",opts:["Rėtiniai – jie žievėje","Vandens – jie medienoje","Ir vieni, ir kiti"],why:"Vandens indai giliau, medienoje – jie lieka sveiki."}
 ],
 videos:[
 {id:"lWcIhIyKeog",t:"Parts of a Plant | Plant | Biology | FuseSchool",lang:"en",min:5,why:"augalo organai – šaknys, stiebas, lapai – ir ką jie veikia"},

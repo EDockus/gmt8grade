@@ -13,12 +13,12 @@ qa:[
 ["Iš ko Boras suprato, kad elektronai gali turėti tik tam tikrą energiją?","Iš vandenilio spektro. Gavęs energijos elektronas pakyla į aukštesnį sluoksnį, o grįždamas išspinduliuoja šviesą. Vandenilis švyti ne visa vaivorykšte, o tik keliomis tam tikromis spalvomis – vadinasi, elektronų energija gali būti tik tam tikrų verčių (kvantuota)."]],
 quiz:[
 ["Kodėl Demokrito idėja apie atomus buvo pamiršta beveik 2000 metų?",["Žmonės patikėjo garsesniu Aristoteliu, o bandymų niekas nedarė","Bandymai parodė, kad atomų nėra","Demokritas pats savo idėjos atsisakė","Daltonas įrodė, kad Demokritas klydo"],"Abu buvo filosofai be bandymų duomenų – nugalėjo autoritetas, o ne įrodymai."],
-["Kuo Daltono teorija skyrėsi nuo senovės graikų idėjų?",["Ji rėmėsi bandymų duomenimis","Ji teigė, kad atomų nėra","Ji aprašė elektronų sluoksnius","Ji buvo sukurta vien samprotaujant"],"Daltonas tyrė junginius ir rėmėsi tuo, ką išmatavo."],
-["Kokį faktą apie junginius pastebėjo Daltonas?",["Junginys visada susidaro tuo pačiu santykiu, pvz., vanduo visada H₂O","Junginiai susidaro tik kaitinant","Visi junginiai turi deguonies","Junginiuose atomai išnyksta"],"Iš to jis padarė išvadą, kad medžiagos sudarytos iš atomų."],
+["Kuo Daltono atomų teorija skyrėsi nuo senovės graikų filosofų idėjų apie atomus?",["Ji rėmėsi bandymų duomenimis","Ji teigė, kad atomų nėra","Ji aprašė elektronų sluoksnius","Ji buvo sukurta vien samprotaujant"],"Daltonas tyrė junginius ir rėmėsi tuo, ką išmatavo."],
+["Kokiu faktu apie junginius rėmėsi Daltonas, kurdamas atomų teoriją?",["Junginio elementai visada jungiasi tuo pačiu santykiu","Junginiai susidaro tik medžiagas kaitinant","Visuose junginiuose yra deguonies","Susidarant junginiui atomai išnyksta"],"Pavyzdžiui, vanduo visada H₂O. Iš to jis padarė išvadą, kad medžiagos sudarytos iš atomų."],
 ["Kaip Tomsonas suprato, kad katodinių spindulių dalelės turi neigiamą krūvį?",["Spindulį atstūmė neigiamai įelektrinta plokštelė","Dalelės atšoko nuo aukso folijos","Dalelės praėjo pro šviną","Spindulys nukrypo link neigiamos plokštelės"],"Vienodi krūviai stumia vienas kitą – taip atrastas elektronas."],
-["Kodėl Tomsonas manė, kad likusi atomo dalis yra teigiama?",["Nes visas atomas elektriškai neutralus","Nes jis matė protonus pro mikroskopą","Nes alfa dalelės atšoko atgal","Nes elektronai labai sunkūs"],"Jei atome yra neigiamų elektronų, o atomas neutralus, kažkas turi būti teigiama."],
+["Tomsonas atome atrado neigiamus elektronus. Kodėl jis manė, kad likusi atomo dalis yra teigiama?",["Nes visas atomas elektriškai neutralus","Nes jis matė protonus pro mikroskopą","Nes alfa dalelės atšoko atgal","Nes elektronai labai sunkūs"],"Jei atome yra neigiamų elektronų, o atomas neutralus, kažkas turi būti teigiama."],
 ["Iš ko Boras suprato, kad elektronų energija gali būti tik tam tikrų verčių?",["Sužadintas vandenilis švyti tik tam tikromis spalvomis","Alfa dalelės atšoko nuo aukso","Katodinis spindulys nukrypo","Uranas pajuodino fotopopierių"],"Jei energija galėtų būti bet kokia, matytume visą vaivorykštę."],
-["Koks buvo Boro modelio trūkumas?",["Jis tiko tik vandeniliui","Jame nebuvo branduolio","Jame nebuvo elektronų","Jis tiko tik metalams"],"Kitų elementų spektrų jis nepaaiškino – tai padarė kvantinis modelis."],
+["Koks buvo Boro atomo modelio trūkumas?",["Jis tiko tik vandenilio atomui","Jame nebuvo branduolio","Jame nebuvo elektronų","Jis tiko tik metalų atomams"],"Kitų elementų spektrų jis nepaaiškino – tai padarė kvantinis modelis."],
 ["Kas ir kada atrado neutroną?",["Džeimsas Čadvikas, 1932 m.","Ernestas Rezerfordas, 1911 m.","Nilsas Boras, 1913 m.","Dž. Dž. Tomsonas, 1897 m."],"Neutronas neturi krūvio, todėl jį aptikti buvo sunkiausia."]
 ]},
 "9KqrsZknBfE":{l:"fiz4",
@@ -28,10 +28,10 @@ sum:[
 "Išvada: beveik visas teigiamas krūvis ir masė sutelkti mažame branduolyje, o didžioji atomo dalis – tuštuma. Kuo arčiau branduolio pralekia dalelė, tuo labiau nukrypsta.",
 "Rezerfordo modelis nepaaiškino, kodėl atomas stabilus – tai vėliau bandė paaiškinti Boras."],
 quiz:[
-["Kas Rezerfordo bandyme rodė, kur nulėkė alfa dalelės?",["Cinko sulfido ekranas, sužimbantis ten, kur pataiko dalelė","Fotoaparatas su blykste","Termometras prie folijos","Magnetas už folijos"],"Kiekvienas blyksnis – viena alfa dalelė."],
-["Ko reikėjo tikėtis, jei Tomsono modelis būtų teisingas?",["Beveik visos dalelės praeitų tik truputį nukrypusios","Visos dalelės atšoktų atgal","Visos dalelės įstrigtų folijoje","Folija imtų švytėti"],"Išsklaidytas teigiamas krūvis negalėtų stipriai atstumti greitų alfa dalelių."],
-["Nuo ko priklauso, kiek alfa dalelė nukrypsta?",["Kuo arčiau branduolio ji pralekia, tuo labiau nukrypsta","Nuo folijos spalvos","Nuo ekrano dydžio","Visos dalelės nukrypsta vienodai"],"Arti branduolio elektrinė stūma stipriausia."],
-["Ko Rezerfordo modelis nepaaiškino?",["Kodėl atomas stabilus","Kodėl dauguma dalelių praeina kiaurai","Kodėl kai kurios dalelės atšoka","Kur sutelkta atomo masė"],"Šią problemą sprendė Boras, įvedęs elektronų energijos lygmenis."]
+["Kas Rezerfordo bandyme su aukso folija rodė, kur nulėkė alfa dalelės?",["Cinko sulfido ekranas, sužimbantis pataikius dalelei","Termometras, įšylantis pataikius dalelei","Magnetas, pritraukiantis daleles už folijos","Svarstyklės, sveriančios pataikiusias daleles"],"Kiekvienas blyksnis – viena alfa dalelė."],
+["Ko reikėjo tikėtis Rezerfordo bandyme su aukso folija, jei Tomsono atomo modelis būtų teisingas?",["Visos alfa dalelės praeitų beveik nenukrypusios","Visos alfa dalelės atšoktų atgal","Visos alfa dalelės įstrigtų folijoje","Pusė alfa dalelių atšoktų atgal"],"Išsklaidytas teigiamas krūvis negalėtų stipriai atstumti greitų alfa dalelių."],
+["Nuo ko priklauso, kiek nukrypsta pro aukso foliją lekianti alfa dalelė?",["Nuo to, kaip arti branduolio ji pralekia","Nuo to, kokios spalvos folija","Nuo to, kokio dydžio ekranas","Nuo nieko – visos nukrypsta vienodai"],"Kuo arčiau branduolio pralekia dalelė, tuo stipresnė elektrinė stūma ir didesnis nuokrypis."],
+["Ko Rezerfordo (planetinis) atomo modelis nepaaiškino?",["Kodėl atomas stabilus","Kodėl dauguma dalelių praeina kiaurai","Kodėl kai kurios dalelės atšoka","Kur sutelkta atomo masė"],"Šią problemą sprendė Boras, įvedęs elektronų energijos lygmenis."]
 ]},
 "-0Mg8Bu07fI":{l:"fiz5",
 sum:[
@@ -42,11 +42,11 @@ sum:[
 qa:[
 ["Kaip Bekerelis atrado radioaktyvumą?","Jis tyrė, ar švytinčios (fluorescuojančios) urano druskos veikia fotopopierių taip, kaip rentgeno spinduliai. Kartą paliko nešvytintį uraną visiškoje tamsoje šalia fotopopieriaus – popierius vis tiek pajuodo. Vadinasi, uranas pats, be jokios šviesos, nuolat skleidžia nematomus skvarbius spindulius."]],
 quiz:[
-["Ką iš pradžių tyrinėjo Bekerelis?",["Fluorescenciją – medžiagų švytėjimą","Elektros srovę","Planetų judėjimą","Dujų slėgį"],"Radioaktyvumą jis aptiko tirdamas visai kitą reiškinį."],
-["Kas parodė, kad uranas pats skleidžia nematomus spindulius?",["Fotopopierius pajuodo net tamsoje šalia nešvytinčio urano","Uranas tamsoje ėmė šviesti žaliai","Uranas įkaito iki raudonumo","Uranas pritraukė geležies drožles"],"Šviesos nebuvo, o popierius vis tiek sureagavo."],
+["Kokį reiškinį tyrinėjo Bekerelis, kai netikėtai atrado radioaktyvumą?",["Fluorescenciją – medžiagų švytėjimą","Elektros srovę","Planetų judėjimą","Dujų slėgį"],"Radioaktyvumą jis aptiko tirdamas visai kitą reiškinį."],
+["Kas Bekereliui parodė, kad uranas pats skleidžia nematomus spindulius?",["Fotopopierius pajuodo net tamsoje šalia nešvytinčio urano","Uranas tamsoje ėmė šviesti žaliai","Uranas įkaito iki raudonumo","Uranas pritraukė geležies drožles"],"Šviesos nebuvo, o popierius vis tiek sureagavo."],
 ["Kokį elementą, dar aktyvesnį už uraną, išskyrė Marija ir Pjeras Kiuri?",["Radį","Helį","Auksą","Šviną"],"Jie atrado ir polonį."],
 ["Kas 1903 m. gavo Nobelio fizikos premiją už radioaktyvumo tyrimus?",["Bekerelis ir Marija bei Pjeras Kiuri","Rezerfordas ir Boras","Rentgenas ir Tomsonas","Daltonas ir Šrėdingeris"],"Premija padalyta trims mokslininkams."],
-["Kas nutiko, kai Bekerelis nešiojosi radžio mėginį kišenėje?",["Nudegė odą – žaizda gijo kelias savaites","Nieko, radis nepavojingas","Mėginys išgaravo","Sugedo jo laikrodis"],"Tada dar niekas nežinojo, kokia pavojinga jonizuojanti spinduliuotė."]
+["Pagal vaizdo įrašą, kas nutiko, kai Bekerelis nešiojosi radžio mėginį kišenėje?",["Spinduliuotė nudegino jam odą","Nieko nenutiko, nes radis nepavojingas","Mėginys kišenėje išgaravo","Mėginys pradegino kišenę"],"Tada dar niekas nežinojo, kokia pavojinga jonizuojanti spinduliuotė."]
 ]},
 "VTHQYjkCqV0":{l:"fiz5",
 sum:[
@@ -54,10 +54,10 @@ sum:[
 "Alfa spinduliai linksta link neigiamos plokštelės (jie teigiami), beta – link teigiamos (jie neigiami), gama lekia tiesiai (krūvio neturi).",
 "Alfa: sunkiausi, lėčiausi, sulaiko popierius, jonizuoja stipriausiai. Beta: lengvesni ir greitesni, sulaiko aliuminio folija. Gama: skvarbiausi, sulaiko tik švinas, jonizuoja silpniausiai."],
 quiz:[
-["Į kurią pusę elektriniame lauke nukrypsta alfa spinduliai?",["Link neigiamos plokštelės","Link teigiamos plokštelės","Jie nenukrypsta","Jie apsisuka atgal"],"Alfa dalelės teigiamos (krūvis +2), o skirtingi krūviai traukia vienas kitą."],
-["Į kurią pusę elektriniame lauke nukrypsta beta spinduliai?",["Link teigiamos plokštelės","Link neigiamos plokštelės","Jie nenukrypsta","Jie sustoja"],"Beta dalelės – neigiami elektronai."],
+["Alfa spinduliai lekia tarp teigiamai ir neigiamai įelektrintų plokštelių. Į kurią pusę jie nukrypsta?",["Link neigiamos plokštelės","Link teigiamos plokštelės","Jie nenukrypsta","Jie apsisuka atgal"],"Alfa dalelės teigiamos (krūvis +2), o skirtingi krūviai traukia vienas kitą."],
+["Beta spinduliai lekia tarp teigiamai ir neigiamai įelektrintų plokštelių. Į kurią pusę jie nukrypsta?",["Link teigiamos plokštelės","Link neigiamos plokštelės","Jie nenukrypsta","Jie sustoja"],"Beta dalelės – neigiami elektronai."],
 ["Kodėl gama spinduliai elektriniame lauke nenukrypsta?",["Jie neturi krūvio – tai elektromagnetinės bangos","Jie per sunkūs","Jie per lėti","Juos sulaiko oras"],"Elektrinis laukas veikia tik krūvį turinčias daleles."],
-["Kurių spindulių jonizuojamoji geba didžiausia?",["Alfa","Beta","Gama","Visų vienoda"],"Alfa jonizuoja stipriausiai, bet skverbiasi silpniausiai; gama – atvirkščiai."]
+["Kurių radioaktyviųjų spindulių jonizuojamoji geba didžiausia?",["Alfa","Beta","Gama","Visų trijų vienoda"],"Alfa jonizuoja stipriausiai, bet skverbiasi silpniausiai; gama – atvirkščiai."]
 ]},
 "dvhqzQ-K7K8":{l:"fiz5",
 sum:[
@@ -69,13 +69,13 @@ qa:[
 ["Kaip veikia dūmų detektorius?","Jame yra silpnas alfa spinduliuotės šaltinis ir jutiklis. Kol alfa dalelės pasiekia jutiklį – tylu. Kai į detektorių patenka dūmų, jie sulaiko alfa daleles, jutiklis jų nebefiksuoja ir įsijungia signalas. Namuose tai saugu, nes alfa dalelės ore nulekia tik kelis centimetrus."],
 ["Kuo skiriasi apšvita ir radioaktyvusis užterštumas?","Apšvita – kai spinduliuotės šaltinis yra kūno išorėje. Užterštumas – kai radioaktyvi medžiaga patenka į kūno vidų (įkvėpus ar prarijus). Išorėje pavojingiausia gama (prasiskverbia giliai), viduje – alfa (labai stipriai jonizuoja vienoje vietoje)."]],
 quiz:[
-["Kada branduolys išspinduliuoja alfa dalelę?",["Kai jis per didelis","Kai jame per daug neutronų","Kai jis netenka elektronų","Kai jis atšąla"],"Išmetęs 2 protonus ir 2 neutronus branduolys sumažėja."],
-["Kada branduolys išspinduliuoja beta dalelę?",["Kai jame per daug neutronų – vienas virsta protonu","Kai jis per didelis","Kai jame per daug protonų ir elektronų","Kai į jį pataiko šviesa"],"Neutronas virsta protonu, o elektronas išlekia."],
-["Kuo skiriasi apšvita ir užterštumas?",["Apšvita – šaltinis kūno išorėje, užterštumas – kūno viduje","Apšvita – šaltinis kūno viduje, užterštumas – išorėje","Tai tas pats","Apšvita būna tik nuo alfa dalelių"],"Nuo to priklauso, kuri spinduliuotė pavojingiausia."],
-["Kuri spinduliuotė pavojingiausia, kai šaltinis patenka į kūno VIDŲ?",["Alfa","Beta","Gama","Visos vienodai"],"Alfa labai stipriai jonizuoja ir visą žalą padaro vienoje vietoje."],
-["Kuri spinduliuotė pavojingiausia, kai šaltinis yra kūno IŠORĖJE?",["Gama","Alfa","Beta","Nė viena"],"Alfa nepraeina pro odą, o gama prasiskverbia iki vidaus organų."],
-["Kur naudojamas alfa spinduliuotės šaltinis?",["Dūmų detektoriuose","Popieriaus storiui matuoti","Medicininiam vaizdinimui","Maistui šildyti"],"Dūmai sulaiko alfa daleles – įsijungia signalas."],
-["Kam pramonėje naudojama beta spinduliuotė?",["Popieriaus storiui matuoti jo neliečiant","Dūmams aptikti","Vandeniui virinti","Metalui lydyti"],"Kuo storesnis lapas, tuo mažiau beta dalelių pro jį praeina."]
+["Pagal vaizdo įrašą, kada branduolys išspinduliuoja alfa dalelę?",["Kai jis per didelis","Kai jame per daug neutronų","Kai jis netenka elektronų","Kai jis atšąla"],"Išmetęs 2 protonus ir 2 neutronus branduolys sumažėja."],
+["Pagal vaizdo įrašą, kada branduolys išspinduliuoja beta dalelę (elektroną)?",["Kai jame per daug neutronų","Kai jis per didelis","Kai jame per daug elektronų","Kai į jį pataiko šviesa"],"Vienas neutronas virsta protonu, o elektronas išlekia."],
+["Kuo skiriasi apšvita ir radioaktyvusis užterštumas?",["Apšvita – šaltinis kūno išorėje, užterštumas – kūno viduje","Apšvita – šaltinis kūno viduje, užterštumas – išorėje","Tai tas pats","Apšvita būna tik nuo alfa dalelių"],"Nuo to priklauso, kuri spinduliuotė pavojingiausia."],
+["Kuri spinduliuotė pavojingiausia, kai radioaktyvus šaltinis patenka į kūno VIDŲ?",["Alfa","Beta","Gama","Visos vienodai pavojingos"],"Alfa labai stipriai jonizuoja ir visą žalą padaro vienoje vietoje."],
+["Kuri spinduliuotė pavojingiausia, kai radioaktyvus šaltinis yra kūno IŠORĖJE?",["Gama","Alfa","Beta","Visos vienodai pavojingos"],"Alfa nepraeina pro odą, o gama prasiskverbia iki vidaus organų."],
+["Pagal vaizdo įrašą, kur naudojamas alfa spinduliuotės šaltinis?",["Dūmų detektoriuose","Popieriaus storio matuokliuose","Medicininio vaizdinimo aparatuose","Mikrobangų krosnelėse"],"Dūmai sulaiko alfa daleles – įsijungia signalas."],
+["Pagal vaizdo įrašą, kam pramonėje naudojama beta spinduliuotė?",["Popieriaus storiui matuoti","Dūmams aptikti","Vandeniui virinti","Metalui lydyti"],"Kuo storesnis lapas, tuo mažiau beta dalelių pro jį praeina."]
 ]},
 "VeXpMijpazE":{l:"fiz5",
 sum:[
@@ -86,9 +86,9 @@ sum:[
 quiz:[
 ["Ką reiškia, kad medžiaga radioaktyvi?",["Ją sudaro nestabilūs izotopai, kurių branduoliai skyla","Ji visada švyti tamsoje","Ji labai karšta","Ji turi daug elektronų"],"Skildami branduoliai tampa stabilesni ir kažką išspinduliuoja."],
 ["Iš kur atsiranda beta dalelės elektronas?",["Branduolyje neutronas virsta protonu ir elektronu","Jis atplėšiamas nuo išorinio elektronų sluoksnio","Jis atlekia iš kito atomo","Jis susidaro iš gama spindulio"],"Protonas lieka branduolyje, o elektronas dideliu greičiu išlekia."],
-["Kas dar, be alfa, beta ir gama, gali būti išspinduliuota iš branduolio?",["Neutronas","Molekulė","Elektronų sluoksnis","Jonas"],"Jei branduolyje per daug neutronų, jis gali vieną tiesiog išmesti."],
-["Kada dažnai išspinduliuojami gama spinduliai?",["Po alfa ar beta skilimo – branduolys atsikrato energijos pertekliaus","Tik kaitinant medžiagą","Tik tamsoje","Prieš kiekvieną cheminę reakciją"],"Gama neturi nei masės, nei krūvio – tai energija."],
-["Kas sulaiko beta daleles?",["Keli milimetrai aliuminio","Popieriaus lapas","Tik storas švinas","Niekas"],"Popierius sulaiko alfa, aliuminis – beta, storas švinas – gama."]
+["Pagal vaizdo įrašą, kokia yra ketvirta radioaktyviosios spinduliuotės rūšis, be alfa, beta ir gama?",["Neutronų spinduliavimas","Molekulių spinduliavimas","Jonų spinduliavimas","Garso bangos"],"Jei branduolyje per daug neutronų, jis gali vieną tiesiog išmesti."],
+["Kada branduolys dažnai išspinduliuoja gama spindulius?",["Po alfa ar beta skilimo","Tik kaitinant medžiagą","Tik laikant medžiagą tamsoje","Prieš kiekvieną cheminę reakciją"],"Taip branduolys atsikrato energijos pertekliaus. Gama neturi nei masės, nei krūvio – tai elektromagnetinė banga."],
+["Kokios ploniausios iš šių kliūčių pakanka beta dalelėms sulaikyti?",["Kelių milimetrų aliuminio lakšto","Popieriaus lapo","Storo švino sluoksnio","Kelių metrų betono sienos"],"Popierius sulaiko alfa, aliuminis – beta, storas švinas – gama."]
 ]},
 "TJgc28csgV0":{l:"fiz5",
 sum:[
@@ -99,12 +99,12 @@ sum:[
 qa:[
 ["Ar radioaktyvumas tik pavojingas? Kur jis naudingas?","Ne tik. Dūmų detektoriuose naudojamas alfa šaltinis (americis); medicinoje radioaktyvūs žymėtieji atomai parodo, kur organizme keliauja medžiagos; gama spinduliais naikinamos bakterijos maiste ir vėžio ląstelės (spindulinė terapija); skilimo šiluma tiekia energiją kosminiams zondams. Pavojinga tai, kad jonizuojanti spinduliuotė pažeidžia DNR."]],
 quiz:[
-["Kuo virsta anglies branduolys, išspinduliavęs beta dalelę?",["Azoto branduoliu","Helio branduoliu","Urano branduoliu","Lieka anglies branduoliu"],"Neutronui virtus protonu, protonų padaugėja vienu – tai jau kitas elementas."],
+["Kuo virsta radioaktyvus anglies-14 branduolys, išspinduliavęs beta dalelę?",["Azoto branduoliu","Helio branduoliu","Urano branduoliu","Lieka anglies branduoliu"],"Neutronui virtus protonu, protonų padaugėja vienu – tai jau kitas elementas."],
 ["Kokia radioaktyvi medžiaga naudojama dūmų detektoriuose?",["Americis","Uranas","Radis","Anglis"],"Jis skleidžia alfa daleles, kurios ore nulekia vos kelis centimetrus."],
-["Kam naudojami gama spinduliai?",["Bakterijoms vaisiuose naikinti ir spindulinei terapijai","Dūmams aptikti","Popieriaus storiui matuoti","Akiniams gaminti"],"Gama spinduliai skvarbūs ir turi labai daug energijos."],
-["Kas yra jonizacija?",["Spinduliuotė išmuša elektronus iš atomų, į kuriuos pataiko","Atomai virsta molekulėmis","Branduolys suskyla pusiau","Medžiaga ištirpsta vandenyje"],"Atomas, netekęs elektrono, tampa jonu."],
-["Kokia rimčiausia spinduliuotės žala žmogui?",["DNR pažeidimai","Pakitusi plaukų spalva","Sulėtėjęs augimas","Padidėjęs apetitas"],"Pažeista DNR gali sukelti ligas."],
-["Kur panaudojama radioaktyvių medžiagų skilimo šiluma?",["Kosminių zondų energijai","Dūmų detektoriams","Rentgeno nuotraukoms","Maistui konservuoti"],"Toli nuo Saulės zondams reikia kito energijos šaltinio."]
+["Pagal vaizdo įrašą, kam naudojami gama spinduliai?",["Bakterijoms maiste naikinti ir vėžiui gydyti","Dūmams detektoriuose aptikti","Kosminių zondų energijai gaminti","Radinių amžiui nustatyti"],"Gama spinduliai skvarbūs ir turi labai daug energijos."],
+["Kas yra jonizacija?",["Elektronų išmušimas iš atomų – atomai virsta jonais","Atomų jungimasis į molekules","Branduolio skilimas į dvi dalis","Medžiagos tirpimas vandenyje"],"Atomas, netekęs elektrono, tampa jonu."],
+["Kuo jonizuojančioji spinduliuotė labiausiai kenkia gyvoms ląstelėms?",["Pažeidžia ląstelių DNR","Atšaldo ląsteles","Padaro ląsteles radioaktyvias visam laikui","Pakeičia ląstelių spalvą"],"Spinduliuotė išmuša elektronus iš molekulių; pažeista DNR gali sukelti ligas, pvz., vėžį."],
+["Pagal vaizdo įrašą, kur panaudojama radioaktyviųjų medžiagų skilimo šiluma?",["Kosminiams zondams aprūpinti energija","Dūmams detektoriuose aptikti","Rentgeno nuotraukoms daryti","Bakterijoms maiste naikinti"],"Toli nuo Saulės zondams reikia kito energijos šaltinio."]
 ]},
 "7bUVjJWA6Vw":{l:"fiz7",
 sum:[
@@ -115,11 +115,11 @@ sum:[
 qa:[
 ["Kodėl svarbu, kad visi naudotų tuos pačius matavimo vienetus?","Kad matavimus būtų galima palyginti ir jais dalytis – moksle, prekyboje, technikoje. Kai vienetai skirtingi, atsiranda klaidų: NASA zondas prie Marso sudužo, nes viena komanda skaičiavo JAV vienetais, o kita – SI vienetais."]],
 quiz:[
-["Kodėl sudužo NASA zondas prie Marso?",["Buvo supainioti JAV ir SI matavimo vienetai","Baigėsi kuras","Į jį pataikė meteoritas","Sugedo antena"],"Klaida perskaičiuojant vienetus kainavo apie 200 milijonų dolerių."],
+["Pagal vaizdo įrašą, kodėl 1999 m. buvo prarastas NASA zondas prie Marso?",["Buvo supainioti JAV ir SI matavimo vienetai","Baigėsi kuras","Į jį pataikė meteoritas","Sugedo antena"],"Viena komanda skaičiavo JAV vienetais, kita – SI vienetais, ir brangus zondas buvo prarastas."],
 ["Kur ir kada sukurta metrinė sistema?",["Prancūzijoje po 1789 m. revoliucijos","Anglijoje viduramžiais","JAV XX amžiuje","Senovės Romoje"],"Revoliucionieriai norėjo vienos, protu pagrįstos sistemos visiems."],
-["Kaip iš pradžių buvo apibrėžtas metras?",["1/10 000 000 atstumo nuo pusiaujo iki Šiaurės ašigalio","Karaliaus žingsnio ilgis","Tūkstantis grūdų iš eilės","Atstumas, kurį garsas nulekia per sekundę"],"Vienetą siekta susieti su gamta, o ne su valdovu."],
-["Kuo šiandien remiasi vienetų apibrėžimai?",["Gamtos konstantomis, pvz., šviesos greičiu","Paryžiuje saugomais metaliniais etalonais","Žmogaus kūno dalių dydžiais","Žemės apskritimu"],"Konstantos visur vienodos ir nesidėvi."],
-["Kuri šalis – viena iš trijų, iki galo nepriėmusių metrinės sistemos?",["JAV","Prancūzija","Portugalija","Nyderlandai"],"Ten vis dar įprastos pėdos ir svarai."]
+["Kaip XVIII a. pabaigoje Prancūzijoje iš pradžių buvo apibrėžtas metras?",["Dešimtmilijonoji atstumo nuo pusiaujo iki Šiaurės ašigalio dalis","Dešimtmilijonoji atstumo nuo Žemės iki Mėnulio dalis","Prancūzijos karaliaus žingsnio ilgis","Atstumas, kurį garsas nulekia per sekundę"],"Vienetą siekta susieti su gamta, o ne su valdovu."],
+["Kuo šiandien remiasi SI matavimo vienetų apibrėžimai?",["Gamtos konstantomis, pvz., šviesos greičiu","Paryžiuje saugomais metaliniais etalonais","Žmogaus kūno dalių dydžiais","Žemės apskritimu"],"Konstantos visur vienodos ir nesidėvi."],
+["Kuri iš šių šalių iki šiol oficialiai nėra perėjusi prie metrinės sistemos?",["JAV","Prancūzija","Portugalija","Nyderlandai"],"Ten vis dar įprastos pėdos ir svarai."]
 ]},
 "PEQzAbizMYs":{l:"fiz8",
 sum:[
@@ -127,9 +127,9 @@ sum:[
 "Sunkvežimį sunku pastumti dėl didelės masės, o pakelti – dėl sunkio.",
 "Kitoje planetoje tavo masė ta pati, o sunkis kitoks, nes kitokia gravitacija."],
 quiz:[
-["Kas yra masė pagal filmuką?",["Kiek kūne medžiagos ir kaip sunku pakeisti jo judėjimą","Jėga, kuria kūną traukia Žemė","Kūno užimamas tūris","Kūno greitis"],"Masė matuojama kilogramais ir nepriklauso nuo vietos."],
-["Kas pasikeistų tau nuskridus į kitą planetą?",["Sunkis pasikeistų, masė liktų ta pati","Masė pasikeistų, sunkis liktų tas pats","Pasikeistų ir masė, ir sunkis","Niekas nepasikeistų"],"Medžiagos tavyje tiek pat, bet planeta traukia kitaip."],
-["Kodėl stovintį sunkvežimį labai sunku pastumti keliu?",["Dėl didelės masės – sunku pakeisti jo judėjimą","Dėl to, kad jis aukštas","Dėl mažo tankio","Dėl to, kad jis neturi sunkio"],"Kuo didesnė masė, tuo didesnės jėgos reikia judėjimui pakeisti."]
+["Pagal vaizdo įrašą, kas yra kūno masė?",["Kiek kūne medžiagos ir kaip sunku pakeisti jo judėjimą","Jėga, kuria kūną traukia Žemė","Kūno užimamas tūris","Kūno greitis"],"Masė matuojama kilogramais ir nepriklauso nuo vietos."],
+["Nuskridai į planetą, kurios trauka kitokia nei Žemės. Kas pasikeistų: tavo masė ar sunkis?",["Sunkis pasikeistų, masė liktų ta pati","Masė pasikeistų, sunkis liktų tas pats","Pasikeistų ir masė, ir sunkis","Niekas nepasikeistų"],"Medžiagos tavyje tiek pat, bet planeta traukia kitaip."],
+["Pagal vaizdo įrašą, kodėl stovintį sunkvežimį labai sunku išjudinti stumiant lygiu keliu?",["Dėl didelės masės – sunku pakeisti jo judėjimą","Dėl didelio tūrio – jis užima daug vietos","Dėl mažo tankio – jis labai lengvas","Dėl oro slėgio – oras jį spaudžia prie kelio"],"Kuo didesnė masė, tuo didesnės jėgos reikia judėjimui pakeisti."]
 ]},
 "c6KliNGReTQ":{l:"fiz8",
 sum:[
@@ -141,11 +141,11 @@ qa:[
 ["Kodėl astronautai orbitoje sklando, nors Žemė juos traukia?","Orbitoje Žemės trauka (sunkis) siekia apie 90 % traukos paviršiuje. Astronautai sklando, nes jie kartu su stotimi nuolat krinta – stotis lekia į šoną taip greitai, kad vis „nepataiko“ į Žemę. Krisdami jie nespaudžia jokios atramos, todėl jų svoris lygus nuliui (nesvarumas), nors sunkis niekur nedingo."],
 ["Ką rodo svarstyklės lifte ir kodėl?","Svarstyklės matuoja jėgą, kuria kūnas spaudžia atramą (svorį). Liftui pradedant leistis, atramai nebereikia taip stipriai laikyti kūno – rodmuo trumpam sumažėja. Liftui pradedant kilti – padidėja. Kai liftas stovi arba juda pastoviu greičiu, rodmuo įprastas. Sunkis visą laiką nesikeičia."]],
 quiz:[
-["Ką iš tikrųjų matuoja vonios svarstyklės?",["Jėgą, kuria tu ir svarstyklės spaudžiate vienas kitą","Žemės traukos jėgą tiesiogiai","Tavo tūrį","Tavo tankį"],"Todėl lifte ar pasirėmus į sieną jų rodmuo pasikeičia."],
-["Liftas pradeda judėti ŽEMYN. Ką trumpam rodo svarstyklės?",["Mažiau nei įprastai","Daugiau nei įprastai","Tą patį","Nulį"],"Atramai nebereikia taip stipriai tavęs laikyti."],
-["Liftas pradeda kilti AUKŠTYN. Ką trumpam rodo svarstyklės?",["Daugiau nei įprastai","Mažiau nei įprastai","Tą patį","Nulį"],"Svarstyklės turi stumti stipriau, kad įgreitintų tave aukštyn."],
-["Liftas juda pastoviu greičiu. Ką rodo svarstyklės?",["Tą patį, ką stovint","Daugiau nei įprastai","Mažiau nei įprastai","Nulį"],"Rodmuo keičiasi tik tada, kai keičiasi greitis."],
-["Kodėl astronautai orbitoje sklando?",["Jie kartu su stotimi nuolat krinta","Ten visai nėra gravitacijos","Jų masė lygi nuliui","Juos stumia Saulės vėjas"],"Orbitoje Žemės trauka siekia apie 90 % traukos paviršiuje."],
+["Pagal vaizdo įrašą, ką iš tikrųjų matuoja vonios svarstyklės, kai ant jų atsistoji?",["Jėgą, kuria tu ir svarstyklės spaudžiate vienas kitą","Jėgą, kuria tave traukia Žemė, – tiesiogiai","Tavo kūno tūrį","Tavo kūno tankį"],"Todėl lifte ar pasirėmus į sieną jų rodmuo pasikeičia."],
+["Stovi ant svarstyklių lifte. Liftas pradeda judėti ŽEMYN. Ką trumpam rodo svarstyklės?",["Mažiau nei įprastai","Daugiau nei įprastai","Tą patį","Nulį"],"Atramai nebereikia taip stipriai tavęs laikyti."],
+["Stovi ant svarstyklių lifte. Liftas pradeda kilti AUKŠTYN. Ką trumpam rodo svarstyklės?",["Daugiau nei įprastai","Mažiau nei įprastai","Tą patį","Nulį"],"Svarstyklės turi stumti stipriau, kad įgreitintų tave aukštyn."],
+["Stovi ant svarstyklių lifte. Liftas juda pastoviu greičiu. Ką rodo svarstyklės?",["Tą patį, ką liftui stovint","Daugiau nei liftui stovint","Mažiau nei liftui stovint","Nulį"],"Rodmuo keičiasi tik tada, kai keičiasi greitis."],
+["Kodėl astronautai kosminėje stotyje orbitoje sklando?",["Jie kartu su stotimi nuolat krinta","Ten visai nėra gravitacijos","Jų masė lygi nuliui","Juos stumia Saulės vėjas"],"Orbitoje Žemės trauka siekia apie 90 % traukos paviršiuje."],
 ["Kas yra orbita pagal filmuką?",["Kritimas, kai leki į šoną taip greitai, kad vis nepataikai į Žemę","Vieta, kurioje baigiasi gravitacija","Skrydis varikliais tiesiai aukštyn","Sklandymas ore be judėjimo"],"Stotis visą laiką krinta, bet Žemės paviršius po ja „nulinksta“."]
 ]},
 "Xxm_beTs2LU":{l:"fiz9",
@@ -156,12 +156,12 @@ sum:[
 "Bandymą kartok kelis kartus, viską užsirašyk. Grafike nepriklausomas kintamasis – x ašyje, priklausomas – y ašyje. Jei hipotezė nepasitvirtino – tai irgi rezultatas."],
 quiz:[
 ["Kuris klausimas tinkamiausias moksliniam tyrimui?",["Kaip skysčio rūgštingumas veikia burbuliukų formą?","Kaip pagaminti burbuliukus?","Ar burbuliukai skanūs?","Kas pirmasis sugalvojo burbuliukus?"],"Geras klausimas yra konkretus ir patikrinamas bandymu."],
-["Kuris žingsnis eina iškart po klausimo iškėlimo?",["Informacijos paieška","Duomenų analizė","Rezultatų pristatymas","Grafiko braižymas"],"Pirma sužinok, kas jau žinoma, – tada lengviau iškelti hipotezę."],
-["Kiek nepriklausomų kintamųjų keičiama viename bandyme?",["Vienas","Du","Visi iš karto","Nė vieno"],"Jei keistum kelis, nežinotum, kuris lėmė rezultatą."],
-["Kam reikalingi kontroliuojami kintamieji?",["Kad pokytį lemtų tik nepriklausomas kintamasis","Kad bandymas truktų ilgiau","Kad būtų daugiau duomenų","Kad nereikėtų hipotezės"],"Visa kita – temperatūra, kiekiai – laikoma vienodai."],
-["Kodėl bandymą reikia pakartoti kelis kartus?",["Kad rezultatai būtų patikimi, o ne atsitiktiniai","Kad sunaudotume visas medžiagas","Kad hipotezė visada pasitvirtintų","Kad nereikėtų skaičiuoti vidurkio"],"Iš kelių bandymų skaičiuojamas vidurkis."],
+["Pagal vaizdo įrašą, kuris mokslinio tyrimo žingsnis eina iškart po klausimo iškėlimo?",["Informacijos paieška","Duomenų analizė","Rezultatų pristatymas","Grafiko braižymas"],"Pirma sužinok, kas jau žinoma, – tada lengviau iškelti hipotezę."],
+["Kiek nepriklausomų kintamųjų reikia keisti viename bandyme?",["Vieną","Du","Visus iš karto","Nė vieno"],"Jei keistum kelis, nežinotum, kuris lėmė rezultatą."],
+["Kodėl bandyme kontroliuojamus kintamuosius reikia laikyti vienodus?",["Kad pokytį lemtų tik nepriklausomas kintamasis","Kad bandymas truktų ilgiau","Kad būtų daugiau duomenų","Kad nereikėtų hipotezės"],"Visa kita – temperatūra, kiekiai – laikoma vienodai."],
+["Kodėl bandymą reikia pakartoti kelis kartus?",["Kad rezultatai būtų patikimi, o ne atsitiktiniai","Kad būtų sunaudotos visos medžiagos","Kad hipotezė tikrai pasitvirtintų","Kad nereikėtų kontroliuojamų kintamųjų"],"Iš kelių bandymų skaičiuojamas vidurkis."],
 ["Kurioje grafiko ašyje žymimas nepriklausomas kintamasis?",["x ašyje","y ašyje","Bet kurioje","Jis nežymimas"],"Priklausomas (matuojamas) kintamasis – y ašyje."],
-["Ką daryti, jei duomenys hipotezės nepatvirtino?",["Taip ir užrašyti išvadoje – tai irgi rezultatas","Pakeisti duomenis","Bandymą nuslėpti","Kartoti, kol pasitvirtins"],"Mokslininkams tai nutinka dažnai ir iškelia naujų klausimų."]
+["Ką daryti, jei bandymo duomenys hipotezės nepatvirtino?",["Taip ir užrašyti išvadoje – tai irgi rezultatas","Pakeisti duomenis, kad tiktų hipotezei","Bandymo rezultatų niekam nerodyti","Išmesti netinkamus matavimus"],"Mokslininkams tai nutinka dažnai ir iškelia naujų klausimų."]
 ]},
 "uIV031bnmFA":{l:"fiz9",
 sum:[
@@ -173,10 +173,10 @@ qa:[
 ["Kuo skiriasi mokslinis metodas ir inžinerinis projektavimas?","Mokslinis metodas siekia suprasti gamtą: klausimas → hipotezė → bandymas → išvada. Inžinerinis projektavimas siekia išspręsti problemą: problema → reikalavimai → idėjos → prototipas → bandymas ir tobulinimas. Moksle keliama hipotezė, inžinerijoje – reikalavimai gaminiui. Abu prasideda informacijos paieška ir baigiasi rezultatų pristatymu."]],
 quiz:[
 ["Koks inžinerinio projektavimo tikslas?",["Išspręsti problemą sukuriant ar patobulinant gaminį","Suprasti, kodėl vyksta gamtos reiškinys","Patvirtinti hipotezę","Surinkti kuo daugiau duomenų"],"Mokslas aiškinasi, inžinerija kuria."],
-["Ką inžinerijoje atitinka mokslinio metodo hipotezė?",["Reikalavimai (kriterijai) gaminiui","Prototipas","Grafikas","Išvada"],"Pvz., lesykla turi būti tvirta, atspari lietui, saugi paukščiams."],
-["Kas yra prototipas?",["Pirmas bandomasis gaminio variantas","Galutinis gaminys parduotuvėje","Bandymo išvada","Gaminio reklama"],"Jį išbandai ir tada tobulini."],
-["„Kuris lesalas pritrauks daugiausia paukščių?“ Kuris kelias tinka?",["Mokslinis metodas","Inžinerinis projektavimas","Nė vienas","Tik informacijos paieška"],"Tai klausimas apie gamtą – į jį atsako bandymas."],
-["„Ar galiu sukurti geresnę lesyklą?“ Kuris kelias tinka?",["Inžinerinis projektavimas","Mokslinis metodas","Nė vienas","Tik stebėjimas"],"Čia reikia sukurti gaminį, o ne atsakyti į klausimą apie gamtą."],
-["Kas yra iteracija?",["Kartojamas tobulinimas: keisti, gaminti, bandyti iš naujo","Vienkartinis bandymas","Hipotezės kėlimas","Rezultatų pristatymas"],"Kartojama tol, kol gaminys atitinka visus reikalavimus."]
+["Pagal vaizdo įrašą, ką inžineriniame projektavime atitinka mokslinio metodo hipotezė?",["Reikalavimai (kriterijai) gaminiui","Prototipas","Grafikas","Išvada"],"Pvz., lesykla turi būti tvirta, atspari lietui, saugi paukščiams."],
+["Kas inžinerijoje yra prototipas?",["Pirmas bandomasis gaminio variantas","Galutinis gaminys parduotuvėje","Bandymo išvada","Gaminio reklama"],"Jį išbandai ir tada tobulini."],
+["Nori bandymu išsiaiškinti, kuris lesalas pritraukia daugiausia paukščių. Kuris kelias tam tinka?",["Mokslinis metodas","Inžinerinis projektavimas","Prototipo kūrimas","Nė vienas iš jų"],"Tai klausimas apie gamtą – į jį atsako bandymas."],
+["Nori sukurti geresnę lesyklą paukščiams. Kuris kelias tam tinka?",["Inžinerinis projektavimas","Mokslinis metodas","Hipotezės tikrinimas","Nė vienas iš jų"],"Čia reikia sukurti gaminį, o ne atsakyti į klausimą apie gamtą."],
+["Kas inžineriniame projektavime yra iteracija?",["Kartojamas prototipo tobulinimas ir bandymas iš naujo","Vienkartinis galutinio gaminio bandymas","Reikalavimų gaminiui surašymas","Rezultatų pristatymas kitiems"],"Kartojama tol, kol gaminys atitinka visus reikalavimus."]
 ]}
 };

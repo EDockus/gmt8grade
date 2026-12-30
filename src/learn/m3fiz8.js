@@ -5,14 +5,14 @@ cards:[
 {k:"vs",t:"Dvi išteklių komandos",cols:[
  {e:"♻️",h:"Atsinaujinantys",items:["Vėjas, saulės spinduliuotė","Upės vanduo","Geoterminė šiluma, biokuras","Nuolat atsikuria"]},
  {e:"⛽",h:"Neatsinaujinantys",items:["Akmens anglis, nafta","Gamtinės dujos","Uranas","Atsargos ribotos"]}]},
-{k:"bins",q:"Atsinaujinantis ar ne?",bins:["Atsinaujinantis","Neatsinaujinantis"],items:[["Vėjas",0],["Nafta",1],["Upės vanduo",0],["Uranas",1],["Biokuras",0],["Gamtinės dujos",1],["Geoterminė šiluma",0],["Akmens anglis",1]]},
+{k:"bins",q:"Ar šis energijos išteklius atsinaujinantis?",bins:["Atsinaujinantis","Neatsinaujinantis"],items:[["Vėjas",0],["Nafta",1],["Upės vanduo",0],["Uranas",1],["Biokuras",0],["Gamtinės dujos",1],["Geoterminė šiluma",0],["Akmens anglis",1]]},
 {k:"idea",e:"🦕",t:"Kodėl iškastinis kuras neatsinaujina?",x:"Anglis, nafta ir dujos susidarė iš senovės augalų ir gyvūnų liekanų per <b>milijonus metų</b>. Sudeginame per kelis šimtmečius – naujas atsirasti nespėja."},
 {k:"analogy",e:"🐷",t:"Taupyklė ir kišenpinigiai",x:"Iškastinis kuras – taupyklė, kurią gamta pildė milijonus metų: išleidai – ir viskas. Vėjas ir saulė – kišenpinigiai: ateina vis iš naujo, bet ne visada laiku."},
-{k:"pick",q:"Kuris kuras NĖRA iškastinis?",opts:["Biokuras","Nafta","Akmens anglis","Gamtinės dujos"],why:"Jis gaminamas iš dabar augančių augalų, todėl atsinaujina."},
+{k:"pick",q:"Kuris kuras NĖRA iškastinis?",opts:["Biokuras","Nafta","Akmens anglis","Gamtinės dujos"],why:"Biokuras gaminamas iš dabar augančių augalų, todėl atsinaujina."},
 {k:"idea",e:"🔌",t:"Pirminis ar antrinis šaltinis?",x:"<b>Pirminis</b> – randamas gamtoje: anglis, uranas, vėjas, saulė. <b>Antrinis</b> – pagamintas iš pirminio: <b>elektra</b>, benzinas."},
-{k:"bins",q:"Pirminis ar antrinis?",bins:["Pirminis","Antrinis"],items:[["Vėjas",0],["Elektros energija",1],["Akmens anglis",0],["Benzinas",1],["Uranas",0],["Saulės spinduliuotė",0]]},
+{k:"bins",q:"Ar šis energijos šaltinis pirminis, ar antrinis?",bins:["Pirminis","Antrinis"],items:[["Vėjas",0],["Elektros energija",1],["Akmens anglis",0],["Benzinas",1],["Uranas",0],["Saulės spinduliuotė",0]]},
 {k:"flow",t:"Šiluminė elektrinė: 4 energijos",steps:[{e:"🔥",x:"Kuro <b>cheminė</b> energija"},{e:"♨️",x:"Garų <b>vidinė</b> energija"},{e:"⚙️",x:"Turbinos <b>mechaninė</b> energija"},{e:"⚡",x:"<b>Elektros</b> energija"}],x:"Kuras kaitina vandenį, garai suka turbiną, ši – generatorių."},
-{k:"sort",q:"Sudėk energijos virsmus šiluminėje elektrinėje",items:["Kuro cheminė energija","Garų vidinė energija","Turbinos mechaninė energija","Elektros energija"]},
+{k:"sort",q:"Sudėk energijos virsmus šiluminėje elektrinėje nuo pirmo iki paskutinio",items:["Kuro cheminė energija","Garų vidinė energija","Turbinos mechaninė energija","Elektros energija"]},
 {k:"parts",t:"Kas suka turbiną kitose elektrinėse?",items:[
  {e:"💧",h:"Hidroelektrinė",x:"Užtvenkto vandens potencinė → krintančio kinetinė → mechaninė → elektros."},
  {e:"🌬️",h:"Vėjo",x:"Vėjo kinetinė → mechaninė → elektros."},
@@ -29,17 +29,17 @@ cards:[
  "Formulė: Eₚ = m·g·h.",
  "Eₚ = 1000 · 10 · 100 = <b>1 000 000 J</b>.",
  "1 000 000 J = <b>1 MJ</b>."],a:"Kiekvienas kubinis metras sukaupia apie 1 MJ."},
-{k:"num",q:"Į 100 m aukštį pakelta 5000 kg vandens. Kiek megadžaulių (MJ) energijos sukaupta? (g ≈ 10 m/s²)",num:5,tol:0.05,unit:"MJ",why:"Eₚ = m·g·h = 5000 · 10 · 100 = 5 000 000 J = 5 MJ."},
+{k:"num",q:"Į 100 m aukštį pakelta 5000 kg vandens. Kiek megadžaulių (MJ) energijos sukaupta? (g = 10 m/s²; 1 MJ = 1 000 000 J)",num:5,tol:0.05,unit:"MJ",why:"Eₚ = m·g·h = 5000 · 10 · 100 = 5 000 000 J = 5 MJ."},
 {k:"fill",q:"Kruonio HAE elektros perteklių saugo kaip pakelto vandens ___ energiją.",opts:["potencinę","cheminę","vidinę","kinetinę"],why:"Daugiau vandens ir aukščiau – daugiau energijos: Eₚ = m·g·h."},
 {k:"vs",t:"Dvi branduolinės energijos",cols:[
  {e:"💥",h:"Dalijimasis",items:["Sunkus urano branduolys <b>skyla</b>","Dabartinės atominės elektrinės","Daug energijos, nėra CO₂","Lieka radioaktyviųjų atliekų"]},
  {e:"🌞",h:"Sintezė (termobranduolinė)",items:["Lengvi vandenilio izotopų branduoliai <b>jungiasi</b>","Kaip Saulėje – labai aukšta temperatūra","Kuro daug, nėra CO₂ ir ilgalaikių atliekų","Elektrinės dar tik kuriamos"]}]},
-{k:"bins",q:"Dalijimasis ar sintezė?",bins:["Dalijimasis","Sintezė"],items:[["Kuras – uranas",0],["Vyksta Saulėje",1],["Dabartinės atominės elektrinės",0],["Jungiasi vandenilio izotopai",1],["Ilgai radioaktyvios atliekos",0],["Technologija dar kuriama",1]],why:"Sintezė perspektyvi: kuro beveik neribotai, energijos labai daug, nėra CO₂ ir ilgalaikių atliekų."},
+{k:"bins",q:"Kuriai branduolinei reakcijai tai būdinga?",bins:["Branduolių dalijimasis","Branduolių sintezė"],items:[["Kuras – uranas",0],["Vyksta Saulėje",1],["Dabartinės atominės elektrinės",0],["Jungiasi vandenilio izotopai",1],["Ilgai radioaktyvios atliekos",0],["Technologija dar kuriama",1]],why:"Sintezė perspektyvi: kuro beveik neribotai, energijos labai daug, nėra CO₂ ir ilgalaikių atliekų."},
 {k:"flow",t:"Elektros kelias iki tavo rozetės",steps:[{e:"🏭",x:"Elektrinė pagamina elektrą"},{e:"🔼",x:"Transformatorius <b>pakelia</b> įtampą"},{e:"🗼",x:"Aukštos įtampos linijos"},{e:"🔽",x:"Transformatorius <b>sumažina</b> įtampą"},{e:"🏠",x:"Namai: šviesa, šiluma, judesys"}],x:"Aukšta įtampa – mažesni nuostoliai perduodant toli."},
-{k:"pick",q:"Kam elektros linijose reikalingi transformatoriai?",opts:["Įtampai pakelti ir sumažinti","Elektrai gaminti","Elektrai kaupti","Laidams aušinti"],why:"Toli elektra perduodama aukšta įtampa, prie namų ji sumažinama."},
-{k:"pick",q:"Kodėl valstybė negali pasikliauti vien saule ir vėju be kaupimo?",opts:["Jų gamyba nepastovi, o elektros reikia nuolat","Jos išskiria per daug CO₂","Joms per brangus kuras","Jos palieka radioaktyviųjų atliekų"],why:"Todėl perteklių reikia kaupti (HAE, baterijos) arba turėti valdomų šaltinių."},
+{k:"pick",q:"Kam elektros perdavimo tinkle reikalingi transformatoriai?",opts:["Įtampai pakelti ir sumažinti","Elektrai gaminti","Elektrai kaupti","Laidams aušinti"],why:"Toli elektra perduodama aukšta įtampa, prie namų ji sumažinama."},
+{k:"pick",q:"Kodėl valstybė negali pasikliauti vien saulės ir vėjo elektrinėmis be kaupimo?",opts:["Jų gamyba nepastovi, o elektros reikia nuolat","Jos išskiria per daug CO₂","Joms reikia brangaus kuro","Jos palieka radioaktyviųjų atliekų"],why:"Todėl perteklių reikia kaupti (HAE, baterijos) arba turėti valdomų šaltinių."},
 {k:"memo",t:"Grandinę susidėliok nuo galo",x:"Gale visada <b>elektros</b>, prieš ją – <b>mechaninė</b> (turbina). Kas suka turbiną – garai, vanduo ar vėjas? Išimtis – saulė: šviesa → elektra."},
-{k:"pick",q:"Tai kas tas Lietuvos „powerbankas“ iš vandens?",opts:["Kruonio hidroakumuliacinė elektrinė","Šiluminė elektrinė","Vėjo jėgainių parkas","Transformatorių pastotė"],why:"Įkraunama keliant vandenį aukštyn, iškraunama leidžiant žemyn per turbinas."}
+{k:"pick",q:"Kuri Lietuvos elektrinė kaupia elektros perteklių keldama vandenį į aukštutinį baseiną?",opts:["Kruonio hidroakumuliacinė elektrinė","Kauno hidroelektrinė","Elektrėnų šiluminė elektrinė","Ignalinos atominė elektrinė"],why:"Įkraunama keliant vandenį aukštyn, iškraunama leidžiant žemyn per turbinas."}
 ],
 videos:[
 {id:"YdJv9hlwjPI",t:"Lietuvos energijos gamyba - Kruonio HAE",lang:"lt",min:4,why:"kaip veikia Kruonio hidroakumuliacinė elektrinė"},
