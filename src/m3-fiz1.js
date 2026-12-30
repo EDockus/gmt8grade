@@ -1,0 +1,340 @@
+// ===== M3 · FIZIKA (1–6) =====
+MOD="M3";
+L({id:"m3fiz1", s:"fiz", code:"Fiz1", t:"Formulės. Vienetų konvertavimas", d:"2026-11-25", icon:"🧮",
+sum:[
+"<b>Fizikos formulė</b> – simboliais sutrumpintai užrašytas gamtos dėsnis. Simboliams galioja matematikos taisyklės: juos galima dauginti, dalyti, sudėti, prastinti, kelti laipsniu.",
+"<b>Dydžio išreiškimas</b>: iš v = s / t gauname s = v·t ir t = s / v. Padeda „trikampis“: viršuje s, apačioje v ir t.",
+"Užrašo ženklai: <b>indeksas</b> (v₂, V_vandens), <b>koeficientas</b> (2H₂O, 3a), <b>laipsnis</b> (m³, 10⁻²). Rodyklė virš simbolio reiškia <b>vektorių</b> – dydį su kryptimi.",
+"Vienetai: <b>sisteminiai</b> (SI: m, kg, s, K, A, mol, cd) ir <b>nesisteminiai</b> (h, min, L, ha, t). <b>Kartotiniai</b> didesni už pagrindinį (kilo-, mega-), <b>daliniai</b> mažesni (deci-, centi-, mili-, mikro-, nano-).",
+"Priešdėliai: giga 10⁹, mega 10⁶, <b>kilo 10³</b>, hekto 10², deci 10⁻¹, <b>centi 10⁻²</b>, <b>mili 10⁻³</b>, mikro 10⁻⁶, nano 10⁻⁹.",
+"<b>Konvertavimo algoritmas</b>: perrašyk skaičių → priešdėlį pakeisk dešimties laipsniu → sudaugink → užrašyk standartine išraiška. Pvz., 100 km = 100 · 10³ m = 10⁵ m.",
+"<b>Svarbu:</b> priešdėliai taip pat keliami kvadratu ir kubu! 1 km² = (10³)² m² = 10⁶ m²; 1 dm³ = 10⁻³ m³ = 1 L.",
+"<b>Standartinė skaičiaus išraiška</b>: a · 10ⁿ, kur 1 ≤ a < 10. Greitis: km/h → m/s dalijame iš 3,6. Temperatūra: T(K) = t(°C) + 273."
+],
+qa:[
+["Kas yra fizikinė formulė?","Simboliais užrašytas ryšys tarp fizikinių dydžių – sutrumpintai užrašytas gamtos dėsnis. Formulės simboliams galioja matematikos taisyklės, todėl iš formulės galima išsireikšti bet kurį dydį."],
+["Ką reiškia „išsireikšti dydį iš formulės“?","Pertvarkyti formulę taip, kad ieškomas dydis liktų vienas kairėje lygybės pusėje. Pvz., iš ρ = m / V: m = ρ·V, V = m / ρ. Iš F = m·a: m = F / a, a = F / m."],
+["Užrašyk pagrindines mechanikos formules.","Greitis v = s / t; tankis ρ = m / V; jėga F = m·a; sunkis ir svoris Fₛ = P = m·g; darbas A = F·s; galia N = A / t; jėgos momentas M = F·l; kinetinė energija Eₖ = m·v² / 2; potencinė energija Eₚ = m·g·h; trinties jėga F = μ·N; tamprumo jėga F = k·x; naudingumo koeficientas η = Aₙ / Aᵥ; stačiakampio gretasienio tūris V = a·b·c; Einšteino formulė E = m·c²."],
+["Kuo skiriasi indeksas, koeficientas ir laipsnis?","Indeksas – mažas ženklas apačioje, patikslinantis, apie ką kalbama (v₁, V_vandens, CO₂). Koeficientas – daugiklis prieš simbolį (3a, 2H₂O). Laipsnio rodiklis – mažas skaičius viršuje, rodantis kėlimą laipsniu (m², 10³)."],
+["Kas yra sisteminiai ir nesisteminiai vienetai?","Sisteminiai – SI sistemos vienetai (metras, kilogramas, sekundė, kelvinas, amperas, molis, kandela ir iš jų išvesti: niutonas, džaulis, vatas). Nesisteminiai – kiti vartojami vienetai: valanda, minutė, litras, hektaras, tona. Celsijaus laipsnis – išvestinis SI vienetas, o pagrindinis temperatūros vienetas – kelvinas."],
+["Kas yra kartotiniai ir daliniai vienetai?","Kartotiniai – dešimtis, tūkstantį ir daugiau kartų didesni už pagrindinį (kilometras, megavatas). Daliniai – mažesni už pagrindinį (decimetras, centimetras, milimetras, nanometras). Juos rodo priešdėlis."],
+["Kas yra standartinė skaičiaus išraiška?","Skaičiaus užrašas a · 10ⁿ, kur 1 ≤ a < 10, o n – sveikasis skaičius. Pvz., 100 000 m = 10⁵ m; 0,055 m = 5,5 · 10⁻² m; 115 200 s = 1,152 · 10⁵ s."],
+["Kaip paversti 100 m į kilometrus pagal algoritmą?","100 m = 100 · 10³ / 10³ m = 100 · 10⁻³ km = 0,1 km = 10⁻¹ km. Daugikliu 10³ pakeičiame priešdėlį „kilo“, o likęs 10⁻³ dauginamas iš skaičiaus."],
+["Kaip konvertuoti ploto ir tūrio vienetus?","Priešdėlis keliamas tuo pačiu laipsniu kaip ir vienetas. 3 m² = 3 · (10 dm)² = 300 dm²; 6 m³ = 6 · (10 dm)³ = 6000 dm³; 100 km² = 100 · (10³)² m² = 10⁸ m²."],
+["Kaip susiję litrai ir kubiniai metrai?","1 L = 1 dm³ = 1000 cm³ = 0,001 m³; 1 mL = 1 cm³. Todėl 100 L = 0,1 m³ = 100 dm³ = 100 000 cm³."],
+["Kaip paversti km/h į m/s ir atgal?","72 km/h = 72 · 1000 m / 3600 s = 20 m/s – dalijame iš 3,6. Atgal dauginame iš 3,6: 10 m/s = 36 km/h."],
+["Kaip konvertuoti tankio vienetus?","1 g/cm³ = 1 g/mL = 1000 kg/m³. Todėl 1500 kg/m³ = 1,5 g/cm³, o 10 g/mL = 10 000 kg/m³."],
+["Kaip konvertuoti temperatūrą?","T(K) = t(°C) + 273 (tiksliau 273,15). 0 °C = 273 K; 20 °C = 293 K; 373 K = 100 °C; 0 K = −273 °C (absoliutusis nulis)."],
+["Kaip konvertuoti ploto vienetus arus ir hektarus?","1 a = 100 m²; 1 ha = 100 a = 10 000 m². 20 ha = 2000 a = 200 000 m²."]
+],
+quiz:[
+["Iš formulės v = s / t išreikšk kelią.",["s = v·t","s = v / t","s = t / v","s = v + t"],"Abi puses padauginame iš t."],
+["Iš formulės ρ = m / V išreikšk tūrį.",["V = m / ρ","V = ρ / m","V = m·ρ","V = ρ − m"],"V = m / ρ."],
+["Iš formulės F = m·a išreikšk pagreitį.",["a = F / m","a = m / F","a = F·m","a = F − m"],"Dalijame iš m."],
+["Ką reiškia rodyklė virš fizikinio dydžio simbolio?",["Dydis yra vektorius – turi kryptį","Dydis yra labai didelis","Dydis kinta laikui bėgant","Dydis yra apytikslis"],"Pvz., greitis, jėga, pagreitis."],
+["Kuris vienetas yra pagrindinis SI vienetas?",["Kilogramas","Litras","Valanda","Kilometras"],"SI pagrindiniai: m, kg, s, K, A, mol, cd."],
+["Ką reiškia priešdėlis „kilo“?",["10³","10⁻³","10⁶","10²"],"1 km = 1000 m."],
+["Ką reiškia priešdėlis „mili“?",["10⁻³","10³","10⁻⁶","10⁻²"],"1 mm = 0,001 m."],
+["Paversk: 2 km = ? m",{num:2000,tol:0.1,unit:"m"},"2 · 10³ m."],
+["Paversk: 55 mm = ? m",{num:0.055,tol:0.0001,unit:"m"},"55 · 10⁻³ m = 5,5 · 10⁻² m."],
+["Paversk: 72 km/h = ? m/s",{num:20,tol:0.01,unit:"m/s"},"72 : 3,6 = 20 m/s."],
+["Paversk: 10 m/s = ? km/h",{num:36,tol:0.01,unit:"km/h"},"10 · 3,6 = 36 km/h."],
+["Paversk: 3 m² = ? dm²",{num:300,tol:0.1,unit:"dm²"},"1 m² = 10² dm², nes priešdėlis keliamas kvadratu."],
+["Paversk: 6 m³ = ? dm³",{num:6000,tol:0.1,unit:"dm³"},"1 m³ = 10³ dm³ = 1000 L."],
+["Paversk: 100 L = ? m³",{num:0.1,tol:0.001,unit:"m³"},"1 L = 0,001 m³."],
+["Paversk: 1500 kg/m³ = ? g/cm³",{num:1.5,tol:0.001,unit:"g/cm³"},"Dalijame iš 1000."],
+["Paversk: 20 ha = ? m²",{num:200000,tol:1,unit:"m²"},"1 ha = 10 000 m²."],
+["Paversk: 32 h = ? s",{num:115200,tol:1,unit:"s"},"32 · 3600 = 115 200 s."],
+["Paversk: 20 °C = ? K",{num:293,tol:0.2,unit:"K"},"20 + 273 = 293 K."],
+["Kuris užrašas yra standartinė skaičiaus išraiška?",["5,5 · 10⁻² m","55 · 10⁻³ m","0,55 · 10⁻¹ m","0,055 m"],"Daugiklis prieš dešimties laipsnį turi būti tarp 1 ir 10."],
+["Kiek kvadratinių metrų yra 1 km²?",["10⁶ m²","10³ m²","10⁴ m²","10⁹ m²"],"(10³)² = 10⁶."]
+],
+terms:[
+["Fizikos formulė","Simboliais užrašytas gamtos dėsnis"],
+["Dydžio išreiškimas","Formulės pertvarkymas ieškomo dydžio atžvilgiu"],
+["Sisteminis vienetas","SI sistemos vienetas"],
+["Nesisteminis vienetas","Vienetas, nepriklausantis SI, pvz., litras ar valanda"],
+["Kartotinis vienetas","Vienetas, didesnis už pagrindinį, pvz., kilometras"],
+["Dalinis vienetas","Vienetas, mažesnis už pagrindinį, pvz., milimetras"],
+["Priešdėlis","Vieneto dalis, rodanti dešimties laipsnį"],
+["Standartinė skaičiaus išraiška","Užrašas a · 10ⁿ, kai 1 ≤ a < 10"],
+["Kilo-","Priešdėlis, reiškiantis 10³"],
+["Mili-","Priešdėlis, reiškiantis 10⁻³"],
+["Nano-","Priešdėlis, reiškiantis 10⁻⁹"],
+["Vektorius","Dydis, turintis ir skaitinę vertę, ir kryptį"]
+],
+order:{title:"Priešdėliai nuo mažiausio iki didžiausio",items:["nano","mikro","mili","centi","deci","kilo","mega","giga"]}
+});
+
+L({id:"m3fiz2", s:"fiz", code:"Fiz2", t:"Uždavinio sprendimo algoritmas", d:"2026-11-25", icon:"📝",
+sum:[
+"<b>Algoritmas</b> – aiški veiksmų seka tikslui pasiekti. Uždavinys apipavidalinamas keturiais blokais: <b>Duota → Rasti → Sprendimas → Atsakymas</b>.",
+"<b>Kiekybiniai uždaviniai</b>: ieškoma skaitinės vertės, klausimas „KIEK?“. <b>Kokybiniai uždaviniai</b>: aiškinami reiškiniai, klausimai „KOKS? KAIP? KODĖL?“.",
+"<b>Duota</b>: dydžių simboliai, skaitinės vertės ir vienetai; iškart <b>paverčiama SI vienetais</b>. Trūkstami duomenys randami lentelėse. Nereikalingi duomenys nenaudojami.",
+"<b>Rasti</b>: ieškomo dydžio simbolis ir vienetas, kuriuo norime atsakymo.",
+"<b>Sprendimas</b>: 1) užrašyk formulę; 2) išsireikšk ieškomą dydį; 3) patikrink vienetus; 4) įrašyk skaičius ir apskaičiuok; 5) įvertink „sveiku protu“, ar rezultatas tikėtinas.",
+"<b>Atsakymas</b>: patogiais vienetais arba standartine skaičiaus išraiška, be daugybės nulių.",
+"Pavyzdys: turistas eina 2 km greičiu 6 km/h. t = s / v = 2000 m / 1,7 m/s ≈ 1176 s ≈ 20 min. Palmės aukštis, bananai ir temperatūra – nereikalingi duomenys."
+],
+qa:[
+["Kas yra algoritmas?","Tiksli, baigtinė veiksmų seka, kurią atlikus pasiekiamas rezultatas. Uždavinio sprendimo algoritmas padeda nieko nepraleisti ir tvarkingai užrašyti sprendimą."],
+["Kuo kiekybinis uždavinys skiriasi nuo kokybinio?","Kiekybiniame ieškoma nežinomo dydžio skaitinės vertės (klausimas „kiek?“), jis sprendžiamas formulėmis ir skaičiavimais. Kokybiniame reikia paaiškinti reiškinį ar numatyti, kaip kis dydžiai (klausimai „koks? kaip? kodėl?“); jis sprendžiamas logiškai mąstant, grafiškai arba bandymu."],
+["Kokie yra kiekybinio uždavinio sprendimo žingsniai?","1–2. Duota / Rasti: atidžiai perskaityti sąlygą, užrašyti duotų dydžių simbolius, vertes ir vienetus (SI), užrašyti, ko ieškoma. 3. Sprendimas: užrašyti formulę, išsireikšti ieškomą dydį, patikrinti vienetus, įrašyti skaičius, apskaičiuoti ir įvertinti rezultatą. 4. Atsakymas: užrašyti patogiais vienetais."],
+["Kodėl duomenis reikia paversti SI vienetais?","Formulės „veikia“ tik tada, kai visi dydžiai išreikšti suderintais vienetais. Jei kelias kilometrais, o laikas sekundėmis, rezultatas bus beprasmis. SI vienetai tarpusavyje suderinti."],
+["Kaip patikrinti vienetus?","Į išvestą formulę vietoj skaičių įrašomi tik vienetai ir suprastinama. Jei ieškai kelio, o gauni sekundes – formulė išvesta klaidingai."],
+["Ką reiškia įvertinti rezultatą „sveiku protu“?","Pagalvoti, ar atsakymas įmanomas tikrovėje: kelias į mokyklą netruks nei 1 sekundės, nei paros; žmogaus masė nebus 5 g ar 5 t. Jei rezultatas keistas – ieškok klaidos."],
+["Ką daryti su nereikalingais duomenimis?","Juos reikia atpažinti ir nenaudoti. Uždavinyje apie turistą palmės aukštis, bananų skaičius, turisto amžius ir oro temperatūra neturi įtakos ėjimo laikui – reikia tik kelio ir greičio."],
+["Sraigė šliaužia 45 m/h greičiu. Kiek ji nušliauš per 2 h?","Duota: v = 45 m/h = 0,0125 m/s; t = 2 h = 7200 s. Rasti: s. Sprendimas: s = v·t = 0,0125 · 7200 = 90 m. Ats.: 90 m."],
+["Autobusas per 4 h nuvažiavo 240 km. Koks greitis? Gepardas bėga 100 km/h – per kiek laiko nubėgs 200 km?","Autobusas: v = s / t = 240 / 4 = 60 km/h. Gepardas: t = s / v = 200 / 100 = 2 h."],
+["Kamuoliuko tankis 7800 kg/m³, tūris 0,05 m³. Kokia masė?","m = ρ·V = 7800 · 0,05 = 390 kg."],
+["150 g žaisliukas užima 300 cm³. Koks medienos tankis? Koks 48,25 g auksinės apyrankės tūris (ρ = 19,3 g/cm³)?","Mediena: ρ = m / V = 150 / 300 = 0,5 g/cm³ = 500 kg/m³. Apyrankė: V = m / ρ = 48,25 / 19,3 = 2,5 cm³."],
+["Šuniuko svoris 50 N (g ≈ 10 m/s²). Kokia jo masė? Ką rodytų svarstyklės Mėnulyje?","m = P / g = 50 / 10 = 5 kg. Masė Mėnulyje nepakinta – ji rodo medžiagos kiekį. Pakinta tik svoris (Mėnulyje g = 1,6 m/s²). Įprastos spyruoklinės svarstyklės, sugraduotos Žemei, ten rodytų maždaug 6 kartus mažiau, nors tikroji masė ta pati."],
+["50 kg žmogus Marse sveria 184,5 N. Koks laisvojo kritimo pagreitis Marse?","g = P / m = 184,5 / 50 = 3,69 m/s²."],
+["Aliuminio detalės svoris 6 N, tūris 300 cm³. Ar ji tuščiavidurė?","m = P / g = 6 / 10 = 0,6 kg = 600 g. Tankis ρ = 600 / 300 = 2 g/cm³. Aliuminio tankis 2,7 g/cm³ – didesnis, vadinasi, detalė tuščiavidurė."],
+["Autobusas per 2 h nuvažiavo 220 km, leistinas greitis 90 km/h. Ar vairuotojas viršijo greitį?","v = 220 / 2 = 110 km/h – tai daugiau nei 90 km/h, taigi greitį viršijo. Vairuotojo amžius ir maršruto numeris – nereikalingi duomenys."],
+["0,9 L pieno sveria 1 kg. Koks pieno tankis?","ρ = m / V = 1 kg / 0,0009 m³ ≈ 1111 kg/m³ (1,11 g/cm³). Tikrasis pieno tankis apie 1030 kg/m³ – sąlygos duomenys apytiksliai. Stiklinės tūris ir jaunuolio amžius nereikalingi."]
+],
+quiz:[
+["Kokia teisinga uždavinio užrašymo tvarka?",["Duota, Rasti, Sprendimas, Atsakymas","Sprendimas, Duota, Atsakymas, Rasti","Atsakymas, Duota, Rasti, Sprendimas","Rasti, Sprendimas, Duota, Atsakymas"],"Taip reikalaujama apipavidalinti."],
+["Į kokį klausimą atsako kiekybinis uždavinys?",["Kiek?","Kodėl?","Kaip?","Koks?"],"Ieškoma skaitinės vertės."],
+["Kuris uždavinys yra kokybinis?",["Kodėl ant ledo slidu?","Kiek metrų nušliauš sraigė?","Koks autobuso greitis?","Kokia kamuoliuko masė?"],"Jame reikia paaiškinti reiškinį, o ne skaičiuoti."],
+["Ką reikia padaryti prieš bet kokius skaičiavimus?",["Užrašyti formulę ir išsireikšti ieškomą dydį","Parašyti atsakymą","Suapvalinti duomenis","Nubraižyti grafiką"],"Skaičiai įrašomi tik į išvestą formulę."],
+["Kam tikrinami matavimo vienetai?",["Kad pamatytume, ar formulė išvesta teisingai","Kad atsakymas būtų ilgesnis","Kad nereikėtų skaičiuoti","Kad gautume daugiau taškų"],"Jei kelias gaunamas sekundėmis – formulėje klaida."],
+["Sraigė šliaužia 45 m/h. Kiek metrų ji nušliauš per 2 h?",{num:90,tol:0.1,unit:"m"},"s = v·t = 45 · 2 = 90 m."],
+["Autobusas per 4 h nuvažiavo 240 km. Koks jo greitis?",{num:60,tol:0.1,unit:"km/h"},"v = s / t."],
+["Gepardas bėga 100 km/h. Per kiek valandų nubėgtų 200 km?",{num:2,tol:0.01,unit:"h"},"t = s / v."],
+["Kamuoliuko tankis 7800 kg/m³, tūris 0,05 m³. Kokia masė?",{num:390,tol:0.5,unit:"kg"},"m = ρ·V = 7800 · 0,05."],
+["150 g žaisliukas užima 300 cm³. Koks tankis?",{num:0.5,tol:0.001,unit:"g/cm³"},"ρ = m / V."],
+["Auksinė apyrankė sveria 48,25 g, aukso tankis 19,3 g/cm³. Koks tūris?",{num:2.5,tol:0.01,unit:"cm³"},"V = m / ρ."],
+["Šuniuko svoris 50 N (g ≈ 10 m/s²). Kokia jo masė?",{num:5,tol:0.01,unit:"kg"},"m = P / g."],
+["50 kg žmogus Marse sveria 184,5 N. Koks g Marse?",{num:3.69,tol:0.01,unit:"m/s²"},"g = P / m."],
+["Turistas eina 2 km greičiu 6 km/h. Kiek minučių užtruks?",{num:20,tol:0.2,unit:"min"},"t = 2 / 6 h = 1/3 h = 20 min."],
+["Kuris duomuo uždavinyje apie turisto ėjimo laiką yra reikalingas?",["Atstumas iki viešbučio","Palmės aukštis","Bananų skaičius","Oro temperatūra"],"Reikia tik kelio ir greičio."],
+["Aliuminio (2,7 g/cm³) detalės tankis išėjo 2 g/cm³. Ką tai reiškia?",["Detalė tuščiavidurė","Detalė pilnavidurė","Detalė ne iš metalo","Suklysta, taip būti negali"],"Vidutinis tankis mažesnis, nes viduje yra tuštuma."],
+["Kaip pasikeičia kūno masė nugabenus jį į Mėnulį?",["Nepasikeičia","Sumažėja 6 kartus","Padidėja","Tampa lygi nuliui"],"Keičiasi tik svoris."]
+],
+terms:[
+["Algoritmas","Tiksli veiksmų seka tikslui pasiekti"],
+["Kiekybinis uždavinys","Uždavinys, kuriame ieškoma skaitinės vertės"],
+["Kokybinis uždavinys","Uždavinys, kuriame reikia paaiškinti reiškinį"],
+["Duota","Žinomų dydžių simboliai, vertės ir vienetai"],
+["Rasti","Ieškomo dydžio simbolis"],
+["Skaitinė vertė","Skaičius, rodantis dydžio didumą"],
+["Vienetų patikrinimas","Tikrinimas, ar formulė duoda teisingą vienetą"],
+["Sveikas protas","Įvertinimas, ar rezultatas tikėtinas"],
+["Nereikalingi duomenys","Sąlygos skaičiai, kurių sprendimui nereikia"],
+["Paaiškinamasis brėžinys","Piešinys, padedantis suprasti situaciją"]
+],
+order:{title:"Kiekybinio uždavinio sprendimo žingsniai",items:["Perskaityk sąlygą","Užrašyk „Duota“ ir paversk SI","Užrašyk „Rasti“","Užrašyk formulę","Išsireikšk ieškomą dydį","Patikrink vienetus","Įrašyk skaičius ir apskaičiuok","Įvertink rezultatą","Užrašyk atsakymą"]}
+});
+
+L({id:"m3fiz3", s:"fiz", code:"Fiz3", t:"Masės centras. Pusiausvyros rūšys. Jėgos momentas", d:"2026-12-02", icon:"⚖️",
+sum:[
+"<b>Masės (sunkio) centras</b> – taškas, kuriame tarsi sutelkta visa kūno masė. Kvadrato ir stačiakampio – <b>įstrižainių</b>, trikampio – <b>pusiaukraštinių</b> susikirtimo taške. Riestainio masės centras – tuščiame viduryje.",
+"<b>Pusiausvyra</b> – kūno padėtis, kai jis nejuda ir nesisuka.",
+"<b>Pastovioji</b>: išvestas iš pusiausvyros kūnas grįžta atgal (masės centras žemiau pakabinimo taško). <b>Nepastovioji</b>: kūnas tolsta nuo pradinės padėties (masės centras virš atramos taško). <b>Beskirtė</b>: kūnas lieka naujoje padėtyje (ašis eina per masės centrą).",
+"Kūnas ant atramos stovi tvirčiau, kai <b>masės centras žemai</b> ir <b>atramos plotas didelis</b>. Jis nevirsta, kol sunkio jėgos veikimo linija <b>neišeina už atramos ploto</b>.",
+"<b>Jėgos veikimo linija</b> – tiesė, einanti per jėgos vektorių. <b>Jėgos petys (l)</b> – trumpiausias (statmenas) atstumas nuo sukimosi ašies iki jėgos veikimo linijos.",
+"<b>Jėgos momentas</b>: <b>M = F·l</b>, vienetas – niutonmetras (N·m). Jis apibūdina jėgos sukamąjį poveikį.",
+"Jei jėgos veikimo linija eina per sukimosi ašį, petys lygus nuliui ir <b>M = 0</b> – jėga kūno nesuka.",
+"Durų rankena tvirtinama toliau nuo vyrių, veržliaraktis ilginamas, pedalo švaistiklis ilgas – didesnis petys leidžia tą patį momentą sukurti mažesne jėga."
+],
+qa:[
+["Kas yra masės centras ir kaip jį nustatyti?","Taškas, kuriame galima laikyti sutelktą visą kūno masę; per jį eina sunkio jėgos veikimo linija. Taisyklingų figūrų jis sutampa su geometriniu centru: kvadrato ir stačiakampio – įstrižainių, trikampio – pusiaukraštinių susikirtimo taške. Netaisyklingą plokščią figūrą reikia pakabinti už dviejų taškų ir nubrėžti svambalo linijas – jos susikerta masės centre."],
+["Ar masės centras būtinai yra medžiagoje?","Ne. Riestainio (toro), žiedo, lanko, tuščiavidurio kamuolio masės centras yra ten, kur medžiagos nėra – tuščiame viduryje."],
+["Apibūdink tris pusiausvyros rūšis.","Pastovioji – išvestas iš pusiausvyros ir paleistas kūnas grįžta į pradinę padėtį; masės centras yra žemiau pakabinimo (sukimosi) taško (pakabinta liniuotė, balansuojantis paukštis). Nepastovioji – kūnas tolsta nuo pradinės padėties ir virsta; masės centras virš atramos taško (ant smaigalio pastatytas pieštukas). Beskirtė – kūnas lieka naujoje padėtyje; sukimosi ašis eina per masės centrą arba masės centro aukštis nekinta (rutulys ant stalo, ratas ant ašies)."],
+["Kokių dviejų sąlygų reikia, kad kūnas išlaikytų pusiausvyrą ant atramos?","1) Masės centras turi būti kuo žemiau. 2) Iš masės centro nubrėžta sunkio jėgos veikimo linija turi neišeiti už atramos ploto. Kuo platesnis atramos plotas, tuo kūnas stabilesnis."],
+["Kodėl balansuojantis paukštis laikosi ant snapo galiuko?","Jo sparnų galai pasunkinti ir nuleisti žemiau snapo, todėl bendras masės centras yra žemiau atramos taško (po snapu). Tai pastovioji pusiausvyra: pakreiptas žaislas pats grįžta atgal."],
+["Kas yra jėgos veikimo linija ir jėgos petys?","Jėgos veikimo linija – tiesė, einanti per jėgos vektorių (jėgos kryptimi). Jėgos petys – statmuo, nuleistas iš sukimosi ašies į jėgos veikimo liniją, t. y. trumpiausias atstumas nuo ašies iki tos linijos."],
+["Kodėl petys yra statmuo, o ne atstumas iki jėgos veikimo taško?","Sukamąjį poveikį lemia tik ta jėgos dalis, kuri statmena linijai į ašį. Jei jėga veikia įstrižai, dalis jos tiesiog traukia ar stumia ašį ir nieko nesuka. Statmuo į veikimo liniją tai įvertina automatiškai."],
+["Kodėl momentas lygus nuliui, kai jėgos veikimo linija kerta sukimosi ašį?","Tada atstumas nuo ašies iki veikimo linijos – petys – lygus nuliui, todėl M = F · 0 = 0. Stumiant duris tiesiai į vyrius, jos nesisuka, kad ir kaip stipriai stumtum."],
+["Kodėl durų rankena tvirtinama kuo toliau nuo vyrių?","M = F·l: kuo didesnis petys l, tuo mažesnės jėgos F reikia tam pačiam momentui sukurti. Prie pat vyrių duris atidaryti labai sunku."],
+["Durų plotis 0,8 m, prie rankenos reikia 15 N. Koks momentas ir kokios jėgos reikia stumiant ties viduriu?","M = 15 · 0,8 = 12 N·m. Ties viduriu petys 0,4 m: F = 12 / 0,4 = 30 N – dvigubai daugiau."],
+["Pedalo švaistiklis 0,17 m, spaudžiama 200 N jėga. Koks momentas? Kodėl su didesne galine žvaigždute lengviau kilti į kalną?","M = 200 · 0,17 = 34 N·m. Didesnės galinės žvaigždutės spindulys (petys) didesnis, todėl ta pati grandinės jėga ratą suka didesniu momentu. Minti lengviau, bet vienu pedalų apsisukimu nuvažiuojama mažiau – laimime jėgos, pralaimime kelio."]
+],
+quiz:[
+["Kur yra vienalyčio stačiakampio masės centras?",["Įstrižainių susikirtimo taške","Viename iš kampų","Ilgosios kraštinės viduryje","Už figūros ribų"],"Tai geometrinis centras."],
+["Kur yra trikampio masės centras?",["Pusiaukraštinių susikirtimo taške","Aukščiausioje viršūnėje","Pagrindo viduryje","Pusiaukampinių ir kraštinių sankirtose"],"Pusiaukraštinė jungia viršūnę su priešingos kraštinės viduriu."],
+["Kur yra riestainio masės centras?",["Skylės viduryje, kur medžiagos nėra","Tešloje ties kraštu","Viršuje","Jo riestainis neturi"],"Masės centras nebūtinai yra medžiagoje."],
+["Kaip elgiasi kūnas, esantis pastoviojoje pusiausvyroje, kai jį pastumiame?",["Grįžta į pradinę padėtį","Nuvirsta","Lieka naujoje padėtyje","Pradeda suktis be sustojimo"],"Masės centras yra žemiau pakabinimo taško."],
+["Kokia pusiausvyra, kai rutulys guli ant lygaus stalo?",["Beskirtė","Pastovioji","Nepastovioji","Jokia"],"Pastumtas jis lieka naujoje vietoje – masės centro aukštis nekinta."],
+["Kokia pusiausvyra, kai pieštukas pastatytas ant smaigalio?",["Nepastovioji","Pastovioji","Beskirtė","Tvirtoji"],"Vos pakrypęs jis virsta."],
+["Kas padidina ant atramos stovinčio kūno stabilumą?",["Žemas masės centras ir didelis atramos plotas","Aukštas masės centras","Mažas atramos plotas","Didelis kūno aukštis"],"Todėl lenktyninės mašinos žemos ir plačios."],
+["Kada stovintis kūnas nuvirsta?",["Kai sunkio jėgos veikimo linija išeina už atramos ploto","Kai jo masė per didelė","Kai masės centras per žemai","Kai atramos plotas per didelis"],"Tada sunkio jėgos momentas ima kūną versti."],
+["Kas yra jėgos petys?",["Statmenas atstumas nuo sukimosi ašies iki jėgos veikimo linijos","Jėgos vektoriaus ilgis","Atstumas, kurį nueina kūnas","Kūno ilgis"],"Trumpiausias atstumas iki veikimo linijos."],
+["Pagal kokią formulę skaičiuojamas jėgos momentas?",["M = F·l","M = F / l","M = m·g·h","M = F·t"],"Jėga kart petys."],
+["Koks jėgos momento vienetas?",["N·m","N/m","J/s","kg·m"],"Niutonmetras."],
+["Duris 0,8 m atstumu nuo vyrių spaudžiame 15 N jėga. Koks momentas?",{num:12,tol:0.01,unit:"N·m"},"M = 15 · 0,8."],
+["Tam pačiam 12 N·m momentui sukurti stumiame 0,4 m nuo vyrių. Kokios jėgos reikia?",{num:30,tol:0.01,unit:"N"},"F = M / l = 12 / 0,4."],
+["Pedalą (švaistiklis 0,17 m) spaudžiame 200 N jėga. Koks momentas?",{num:34,tol:0.01,unit:"N·m"},"M = 200 · 0,17."],
+["Koks jėgos momentas, kai jėgos veikimo linija eina per sukimosi ašį?",["Lygus nuliui","Didžiausias","Lygus jėgai","Neigiamas"],"Petys lygus nuliui."]
+],
+terms:[
+["Masės centras","Taškas, kuriame tarsi sutelkta visa kūno masė"],
+["Pusiausvyra","Padėtis, kai kūnas nejuda ir nesisuka"],
+["Pastovioji pusiausvyra","Išvestas iš padėties kūnas grįžta atgal"],
+["Nepastovioji pusiausvyra","Išvestas iš padėties kūnas nuo jos tolsta"],
+["Beskirtė pusiausvyra","Išvestas iš padėties kūnas lieka naujoje vietoje"],
+["Atramos plotas","Plotas, kurį riboja kūno atramos taškai"],
+["Jėgos veikimo linija","Tiesė, einanti per jėgos vektorių"],
+["Jėgos petys","Statmuo nuo sukimosi ašies iki jėgos veikimo linijos"],
+["Jėgos momentas","Jėgos ir jos peties sandauga"],
+["Niutonmetras","Jėgos momento vienetas"],
+["Sukimosi ašis","Tiesė, apie kurią sukasi kūnas"],
+["Pusiaukraštinė","Atkarpa nuo trikampio viršūnės iki priešingos kraštinės vidurio"]
+]
+});
+
+L({id:"m3fiz4", s:"fiz", code:"Fiz4", t:"Jėgos momentų taisyklė ir jos taikymas", d:"2026-12-02", icon:"🏗️",
+sum:[
+"<b>Momentų taisyklė</b>: kūnas su įtvirtinta sukimosi ašimi yra pusiausviras, kai jėgų momentų, sukančių <b>prieš laikrodžio rodyklę</b>, suma lygi momentų, sukančių <b>pagal laikrodžio rodyklę</b>, sumai.",
+"Užrašas: ∑M(prieš) = ∑M(pagal). Dviem jėgoms: <b>F₁·l₁ = F₂·l₂</b>, arba F₁ / F₂ = l₂ / l₁ – jėgų santykis atvirkščiai proporcingas pečių santykiui.",
+"Kelioms jėgoms vienoje pusėje momentai sudedami: F₁·l₁ + F₂·l₂ = F₃·l₃ + F₄·l₄.",
+"<b>Sūpynės</b>: sunkesnis žmogus turi sėdėti arčiau atramos. 300 N · 2 m = 800 N · 0,75 m.",
+"<b>Statybinis kranas</b>: atsvaros momentas atsveria krovinio momentą. Kuo toliau nuo bokšto krovinys, tuo lengvesnis jis turi būti.",
+"<b>Karutis</b>: krovinys arti rato ašies (trumpas petys), rankenos toli (ilgas petys) – keliama kelis kartus mažesne jėga.",
+"<b>Veržliaraktis</b>: pailginus rankeną 3 kartus, tam pačiam momentui reikia 3 kartus mažesnės jėgos."
+],
+qa:[
+["Suformuluok jėgos momentų taisyklę.","Kūnas, turintis įtvirtintą sukimosi ašį, yra pusiausviras, kai jį prieš laikrodžio rodyklę sukančių jėgų momentų suma lygi pagal laikrodžio rodyklę sukančių jėgų momentų sumai: ∑M(prieš) = ∑M(pagal)."],
+["Kaip nustatoma jėgos sukamojo poveikio kryptis?","Įsivaizduok, kad veikia tik ta viena jėga, ir pažiūrėk, į kurią pusę ji pasuktų kūną apie ašį: pagal laikrodžio rodyklę ar prieš. Dažnai momentai prieš laikrodžio rodyklę laikomi teigiamais, pagal – neigiamais."],
+["Kaip užrašoma sverto pusiausvyros sąlyga dviem jėgoms?","F₁·l₁ = F₂·l₂, arba F₁ / F₂ = l₂ / l₁: kiek kartų vienas petys ilgesnis, tiek kartų jį veikianti jėga mažesnė."],
+["Kaip tėvas ir vaikas gali išlaikyti pusiausvyrą sūpynėse?","Sunkesnis tėvas turi sėsti arčiau atramos, lengvesnis vaikas – toliau, kad jų svorių momentai susilygintų. Pvz., dukra (300 N) sėdi 2 m nuo atramos: 300 · 2 = 800 · l₂, tėvas (800 N) turi sėdėti 0,75 m atstumu."],
+["Kaip statybinis kranas išlaiko pusiausvyrą keldamas krovinį?","Kitoje strėlės pusėje pritvirtinta sunki atsvara. Jos jėgos momentas (atsvaros svoris × atstumas iki bokšto) atsveria krovinio momentą. Jei krovinio momentas viršytų atsvaros momentą, kranas virstų, todėl toli nuo bokšto galima kelti tik lengvesnius krovinius."],
+["Svertas: kairėje 10 N (petys 4) ir 20 N (petys 1), dešinėje 15 N (petys 2). Kokia jėga turi veikti dešinėje ties pečiu 5?","Kairėje: 10 · 4 + 20 · 1 = 60. Dešinėje: 15 · 2 + F₄ · 5 = 60, taigi F₄ · 5 = 30, F₄ = 6 N."],
+["Krano atsvara 2000 kg kabo 10 m nuo ašies, krovinys keliamas 25 m atstumu (g ≈ 10 m/s²). Kokį didžiausią krovinį galima kelti?","Atsvaros momentas M₁ = 20 000 N · 10 m = 200 000 N·m. Krovinio svoris F₂ = 200 000 / 25 = 8000 N, masė 800 kg."],
+["Karučiu vežamas 90 kg krovinys, jo sunkio jėga veikia 0,4 m nuo rato ašies, rankenos – 1,2 m. Kokia jėga keliamos rankenos?","Fₛ = 900 N. F · 1,2 = 900 · 0,4, F = 300 N. Jėgos laimima 3 kartus."],
+["Veržlei atsukti reikia 120 N·m. Kokios jėgos reikia su 0,2 m raktu ir su 0,6 m pailgintu raktu?","F₁ = 120 / 0,2 = 600 N. F₂ = 120 / 0,6 = 200 N. Petį padidinus 3 kartus, jėga sumažėja 3 kartus."],
+["Kur dar kasdienybėje taikoma momentų taisyklė?","Svertinės svarstyklės, žirklės ir replės, butelių atidarytuvas, laužtuvas, irklai, žmogaus dilbis (dvigalvis raumuo tvirtinasi arti alkūnės, todėl turi išvystyti didelę jėgą)."]
+],
+quiz:[
+["Kada svertas yra pusiausviras?",["Kai abiejų krypčių jėgų momentų sumos lygios","Kai abi jėgos lygios","Kai abu pečiai lygūs","Kai jėgos veikia viena kryptimi"],"∑M(prieš) = ∑M(pagal)."],
+["Kaip užrašoma sverto pusiausvyros sąlyga dviem jėgoms?",["F₁·l₁ = F₂·l₂","F₁ + l₁ = F₂ + l₂","F₁ / l₁ = F₂ / l₂","F₁·F₂ = l₁·l₂"],"Momentai lygūs."],
+["Vienas sverto petys 4 kartus ilgesnis už kitą. Kaip skiriasi jėgos pusiausvyros metu?",["Ilgesnįjį petį veikianti jėga 4 kartus mažesnė","Jėgos vienodos","Ilgesnįjį petį veikianti jėga 4 kartus didesnė","Mažesnė 2 kartus"],"Jėgų santykis atvirkščias pečių santykiui."],
+["Dukra (300 N) sėdi 2 m nuo sūpynių atramos. Kokiu atstumu turi sėdėti tėvas (800 N)?",{num:0.75,tol:0.01,unit:"m"},"300 · 2 = 800 · l, l = 0,75 m."],
+["Kairėje sverto pusėje momentų suma 60 N·m, dešinėje jau veikia 30 N·m. Kokios jėgos reikia ties 5 m pečiu dešinėje?",{num:6,tol:0.01,unit:"N"},"Trūksta 30 N·m: 30 / 5 = 6 N."],
+["Krano atsvaros svoris 20 000 N, petys 10 m. Koks atsvaros momentas?",{num:200000,tol:1,unit:"N·m"},"M = 20 000 · 10."],
+["Atsvaros momentas 200 000 N·m, krovinys keliamas 25 m atstumu. Koks didžiausias krovinio svoris?",{num:8000,tol:1,unit:"N"},"F = 200 000 / 25 = 8000 N (800 kg)."],
+["Karučio krovinys sveria 900 N, jo petys 0,4 m, rankenų petys 1,2 m. Kokios jėgos reikia?",{num:300,tol:0.1,unit:"N"},"F = 900 · 0,4 / 1,2."],
+["Veržlei atsukti reikia 120 N·m, rakto ilgis 0,2 m. Kokia jėga reikia spausti?",{num:600,tol:0.1,unit:"N"},"F = 120 / 0,2."],
+["Rakto ilgį padidinome 3 kartus. Kaip pakito reikalinga jėga?",["Sumažėjo 3 kartus","Padidėjo 3 kartus","Nepakito","Sumažėjo 9 kartus"],"M = F·l: didesnis petys – mažesnė jėga."],
+["Kur sūpynėse turi sėsti sunkesnis žmogus?",["Arčiau atramos","Toliau nuo atramos","Bet kur","Ant atramos"],"Mažesnis petys kompensuoja didesnę jėgą."],
+["Kam kranui reikalinga atsvara?",["Jos momentas atsveria krovinio momentą","Kad kranas būtų aukštesnis","Kad strėlė suktųsi greičiau","Kad krovinys būtų lengvesnis"],"Kitaip kranas apvirstų."],
+["Kodėl toli nuo krano bokšto galima kelti tik lengvesnius krovinius?",["Didesnis petys duoda didesnį momentą","Ten silpnesnė gravitacija","Lynas ten trumpesnis","Ten stipresnis vėjas"],"Krovinio momentas negali viršyti atsvaros momento."],
+["Kaip sudedami momentai, kai vienoje sverto pusėje veikia kelios jėgos?",["Kiekvienos jėgos momentas apskaičiuojamas atskirai ir sudedama","Sudedamos tik jėgos","Sudedami tik pečiai","Imamas didžiausias momentas"],"F₁·l₁ + F₂·l₂."]
+],
+terms:[
+["Momentų taisyklė","Pusiausvyra, kai priešingų krypčių momentų sumos lygios"],
+["Sverto pusiausvyros sąlyga","F₁·l₁ = F₂·l₂"],
+["Momentų suma","Visų ta pačia kryptimi sukančių jėgų momentai kartu"],
+["Sukimas pagal laikrodžio rodyklę","Sukimas ta kryptimi, kuria juda laikrodžio rodyklės"],
+["Atsvara","Sunkus krovinys, atsveriantis krano keliamą krovinį"],
+["Karutis","Svertas, kurio atrama – rato ašis"],
+["Veržliaraktis","Įrankis, kuriuo ilgas petys sukuria didelį momentą"],
+["Jėgos laimėjimas","Kiek kartų veikianti jėga mažesnė už apkrovą"],
+["Atvirkštinis proporcingumas","Vienam dydžiui didėjant, kitas mažėja tiek pat kartų"]
+]
+});
+
+L({id:"m3fiz5", s:"fiz", code:"Fiz5", t:"Energijos tvermės dėsnis (uždaviniai)", d:"2026-12-09", icon:"🎢",
+sum:[
+"<b>Potencinė energija</b> Eₚ = m·g·h – priklauso nuo masės ir aukščio virš pasirinkto nulinio lygio. <b>Kinetinė energija</b> Eₖ = m·v² / 2 – nuo masės ir greičio kvadrato.",
+"<b>Energijos tvermės dėsnis</b>: uždaroje sistemoje be trinties <b>Eₚ₁ + Eₖ₁ = Eₚ₂ + Eₖ₂</b>. Energija tik virsta iš vienos rūšies į kitą.",
+"Penkių žingsnių algoritmas: <b>Duota</b> (SI vienetai) → <b>Rasti</b> → <b>Formulės</b> → <b>Sprendimas</b> → <b>Atsakymas</b>.",
+"Viršuje iš rimties: v = 0, visa energija potencinė. Apačioje: h = 0, visa energija kinetinė. Tada m·g·h = m·v² / 2, v = √(2·g·h).",
+"Metant aukštyn: Eₖ mažėja, Eₚ didėja; aukščiausiame taške v = 0 ir h = v² / (2·g).",
+"Kai yra <b>trintis</b>, dalis mechaninės energijos virsta <b>vidine</b> (šiluma): E(vid) = Eₚ₁ − Eₖ₂. Bendroji energija išlieka.",
+"Virsmai: rogutės nuo kalno – Eₚ → Eₖ; lankas – tamprioji Eₚ → strėlės Eₖ; stabdantis dviratis – Eₖ → vidinė energija (įšyla stabdžiai ir padangos)."
+],
+qa:[
+["Koks žingsnių eiliškumas taikant uždavinio sprendimo algoritmą?","Duota (išrašome dydžius ir paverčiame SI vienetais), Rasti (ieškomo dydžio simbolis), Formulės (parenkame ir išsireiškiame ieškomą dydį), Sprendimas (įrašome skaičius su vienetais ir apskaičiuojame), Atsakymas (patikriname prasmę ir užrašome)."],
+["Kada galioja pilnutinės mechaninės energijos tvermės dėsnis?","Uždaroje sistemoje, kai nėra trinties ir oro pasipriešinimo (veikia tik sunkio ir tamprumo jėgos). Tada Eₚ + Eₖ = const."],
+["Kaip kinta aukštyn mesto kūno energija kylant?","Greitis mažėja – kinetinė energija mažėja; aukštis didėja – potencinė energija didėja. Aukščiausiame taške greitis lygus nuliui: visa kinetinė energija virtusi potencine. Krintant vyksta atvirkščiai."],
+["Jei kūnas čiuožia nuo kalno ir veikia trintis, ar visa Eₚ virsta Eₖ?","Ne. Dalis potencinės energijos virsta kinetine, o kita dalis dėl trinties – vidine energija (įšyla besitrinantys paviršiai ir oras). Mechaninė energija sumažėja, bet bendroji energija išlieka."],
+["Rogutės su vaiku (40 kg) čiuožia nuo 5 m kalnelio be trinties. Kokia energija ir greitis apačioje?","Eₚ₁ = m·g·h = 40 · 10 · 5 = 2000 J. Apačioje Eₖ₂ = 2000 J. v² = 2·Eₖ / m = 4000 / 40 = 100, v = 10 m/s."],
+["0,5 kg kamuolys metamas aukštyn 10 m/s greičiu. Kokia pradinė Eₖ ir į kokį aukštį jis pakils?","Eₖ₁ = 0,5 · 10² / 2 = 25 J. Viršuje visa ji virsta potencine: m·g·h = 25, h = 25 / (0,5 · 10) = 5 m."],
+["2 kg akmuo krenta nuo 20 m skardžio. Kokia jo energija 8 m aukštyje?","Pilnutinė energija E = m·g·h = 2 · 10 · 20 = 400 J. 8 m aukštyje Eₚ = 2 · 10 · 8 = 160 J, Eₖ = 400 − 160 = 240 J."],
+["0,2 kg automobiliukas nuo 0,8 m rampos apačioje pasiekia 3 m/s. Kiek energijos virto vidine?","Eₚ₁ = 0,2 · 10 · 0,8 = 1,6 J. Eₖ₂ = 0,2 · 3² / 2 = 0,9 J. Dėl trinties vidine energija virto 1,6 − 0,9 = 0,7 J – tai 44 % pradinės energijos."],
+["Kodėl pirmasis amerikietiškųjų kalnelių kalnas visada aukščiausias?","Traukinys neturi variklio – visą energiją jis gauna užkeltas į pirmąjį kalną (Eₚ). Dėl trinties dalis energijos nuolat virsta vidine, todėl į tokį patį ar aukštesnį kalną jis nebeužkiltų."],
+["Kodėl šokinėjant ant batuto be atsispyrimo šuoliai žemėja?","Kiekvieno šuolio metu dalis mechaninės energijos dėl oro pasipriešinimo ir tinklo vidinės trinties virsta vidine energija. Mechaninės energijos lieka vis mažiau, todėl ir pasiekiamas aukštis mažėja."],
+["Kokie energijos virsmai vyksta šaunant iš lanko ir stabdant dviratį?","Lankas: įtemptos templės tamprioji potencinė energija virsta strėlės kinetine energija. Dviratis: kinetinė energija dėl trinties virsta vidine – įšyla stabdžiai ir padangos."]
+],
+quiz:[
+["Kada galioja mechaninės energijos tvermės dėsnis?",["Kai nėra trinties ir oro pasipriešinimo","Visada","Tik kai kūnas nejuda","Tik kosmose"],"Tada Eₚ + Eₖ = const."],
+["Į ką virsta mechaninė energija dėl trinties?",["Į vidinę energiją (šilumą)","Į potencinę energiją","Ji išnyksta","Į masę"],"Besitrinantys paviršiai įšyla."],
+["40 kg rogutės su vaiku stovi ant 5 m kalnelio (g ≈ 10 m/s²). Kokia potencinė energija?",{num:2000,tol:1,unit:"J"},"Eₚ = 40 · 10 · 5."],
+["Tos rogutės be trinties nučiuožia žemyn. Koks greitis apačioje?",{num:10,tol:0.05,unit:"m/s"},"v = √(2·g·h) = √100."],
+["0,5 kg kamuolys metamas aukštyn 10 m/s greičiu. Kokia pradinė kinetinė energija?",{num:25,tol:0.1,unit:"J"},"Eₖ = 0,5 · 100 / 2."],
+["Į kokį didžiausią aukštį pakils tas kamuolys (g ≈ 10 m/s²)?",{num:5,tol:0.05,unit:"m"},"h = v² / (2·g) = 100 / 20."],
+["2 kg akmuo yra 20 m aukštyje (g ≈ 10 m/s²). Kokia pilnutinė mechaninė energija?",{num:400,tol:1,unit:"J"},"E = 2 · 10 · 20."],
+["Kokia to akmens kinetinė energija, kai jis nukritęs iki 8 m aukščio?",{num:240,tol:1,unit:"J"},"Eₚ = 160 J, Eₖ = 400 − 160."],
+["Automobiliuko Eₚ viršuje 1,6 J, Eₖ apačioje 0,9 J. Kiek energijos virto vidine?",{num:0.7,tol:0.01,unit:"J"},"1,6 − 0,9 = 0,7 J."],
+["Kas vyksta su aukštyn mesto kamuolio energija kylant?",["Kinetinė mažėja, potencinė didėja","Abi didėja","Kinetinė didėja, potencinė mažėja","Abi nekinta"],"Greitis mažėja, aukštis didėja."],
+["Koks aukštyn mesto kūno greitis aukščiausiame taške?",["Lygus nuliui","Didžiausias","Lygus pradiniam","Lygus g"],"Ten visa energija potencinė."],
+["Kokia energija virsta strėlės kinetine energija šaunant iš lanko?",["Tamprioji potencinė energija","Vidinė energija","Sunkio potencinė energija","Šviesos energija"],"Įtempto lanko energija."],
+["Į ką virsta stabdančio dviračio kinetinė energija?",["Į vidinę energiją – įšyla stabdžiai","Į potencinę energiją","Į elektros energiją","Į niekur"],"Dėl trinties."],
+["Ar greitis kalno apačioje (be trinties) priklauso nuo kūno masės?",["Nepriklauso","Sunkesnis kūnas greitesnis","Lengvesnis kūnas greitesnis","Priklauso nuo spalvos"],"Iš m·g·h = m·v²/2 masė susiprastina."]
+],
+terms:[
+["Pilnutinė mechaninė energija","Kinetinės ir potencinės energijos suma"],
+["Energijos tvermės dėsnis","Energija nedingsta, tik virsta kita rūšimi"],
+["Uždara sistema","Sistema be išorinių jėgų poveikio"],
+["Energijos virsmas","Vienos rūšies energijos tapimas kita"],
+["Vidinė energija","Dalelių judėjimo ir sąveikos energija, kūno „šiluma“"],
+["Nulinis lygis","Pasirinktas aukštis, nuo kurio skaičiuojama potencinė energija"],
+["Tamprioji potencinė energija","Deformuoto kūno, pvz., įtempto lanko, energija"],
+["Energijos nuostoliai","Mechaninės energijos dalis, virtusi šiluma"],
+["Laisvojo kritimo pagreitis","g ≈ 10 m/s² uždaviniuose"]
+]
+});
+
+L({id:"m3fiz6", s:"fiz", code:"Fiz6", t:"Naudingumo koeficientas (uždaviniai)", d:"2026-12-09", icon:"📊",
+sum:[
+"<b>Naudingasis darbas</b> (Aₙ arba Eₙ) – tai, dėl ko įrenginys naudojamas. <b>Visas darbas</b> (Aᵥ arba Eᵥ) – visa sunaudota energija. Visada Aₙ < Aᵥ.",
+"<b>Naudingumo koeficientas</b>: <b>η = (Aₙ / Aᵥ) · 100 %</b>. Jis neturi vienetų arba reiškiamas procentais.",
+"Dėl trinties ir aplinkos šildymo realių įrenginių η <b>visada mažesnis už 100 %</b>.",
+"Virdulys: naudinga – vandens šildymas; nuostoliai – korpuso, garų, oro šildymas. Keltuvas: naudinga – m·g·h; nuostoliai – trintis, variklio įšilimas, lyno kėlimas. Dulkių siurblys: naudinga – oro srautas; nuostoliai – variklio įšilimas, triukšmas.",
+"Jei žinomas η: Aₙ = (η / 100 %) · Aᵥ, o Aᵥ = Aₙ / (η / 100 %).",
+"Kaip didinti η: <b>mažinti trintį</b> (tepimas, guoliai), <b>lengvinti judančias detales</b>, <b>tobulinti technologijas</b> (LED vietoj kaitrinių lempų)."
+],
+qa:[
+["Kuo skiriasi naudingasis darbas nuo viso atlikto darbo?","Naudingasis darbas – ta darbo (energijos) dalis, kuri sunaudojama tikslui pasiekti: kroviniui pakelti, vandeniui sušildyti. Visas darbas – viskas, ką atlieka variklis ar žmogus, kartu su nuostoliais trinčiai įveikti ir aplinkai šildyti."],
+["Kokia formule skaičiuojamas naudingumo koeficientas?","η = (Aₙ / Aᵥ) · 100 %, arba η = (Eₙ / Eᵥ) · 100 %. Jis reiškiamas procentais arba dalimi (0,8) ir matavimo vienetų neturi."],
+["Ar elektrinio virdulio naudingumo koeficientas gali būti 100 %?","Ne. Dalis elektros energijos neišvengiamai sušildo virdulio korpusą, aplinkos orą, išeina su garais. Vandeniui tenka tik dalis energijos, todėl η < 100 %."],
+["Kaip padidinti mechanizmų naudingumo koeficientą?","Mažinti trintį (tepti alyva, naudoti guolius, poliruoti paviršius), lengvinti judančias detales (lengvesnis keltuvo kablys, skridinys), tobulinti technologijas (LED šviestukai, elektros varikliai)."],
+["Kas yra naudinga energija ir nuostoliai virdulyje, keltuve ir dulkių siurblyje?","Virdulys: naudinga – energija vandeniui sušildyti; nuostoliai – korpuso, garų ir oro šildymas. Keltuvas: naudinga – krovinio pakėlimo darbas m·g·h; nuostoliai – trintis mechanizme, variklio įšilimas, lyno kėlimas. Dulkių siurblys: naudinga – oro srauto sukūrimas; nuostoliai – variklio įšilimas ir triukšmas."],
+["Virdulys sunaudojo 300 kJ, vandeniui perduota 240 kJ. Koks η?","η = (240 / 300) · 100 % = 80 %. Nuostoliai: 60 kJ sušildė korpusą ir orą."],
+["Keltuvas pakėlė 120 kg į 10 m aukštį, variklis atliko 15 000 J darbą. Koks η?","Aₙ = m·g·h = 120 · 10 · 10 = 12 000 J. η = (12 000 / 15 000) · 100 % = 80 %."],
+["50 kg karutis stumiamas 4 m rampa į 1 m aukštį 200 N jėga. Koks η?","Aₙ = 50 · 10 · 1 = 500 J. Aᵥ = F·l = 200 · 4 = 800 J. η = (500 / 800) · 100 % = 62,5 %. Trinties nuostoliai 300 J."],
+["Siurblio η = 80 %, variklis sunaudojo 50 kJ. Koks naudingasis darbas?","Aₙ = 0,8 · 50 kJ = 40 kJ."],
+["Kodėl LED šviestukų η daug didesnis nei kaitrinių lempų?","Kaitrinė lempa šviečia, nes įkaista siūlelis – apie 95 % elektros energijos virsta šiluma. LED šviesą skleidžia puslaidininkis, įkaisdamas daug mažiau, todėl šviesa virsta kelis kartus didesnė energijos dalis."],
+["Kodėl elektromobilio variklio η didesnis nei vidaus degimo variklio?","Vidaus degimo variklyje dauguma kuro energijos išeina kaip šiluma su išmetamosiomis dujomis ir per aušinimą – naudingai panaudojama tik apie 25–40 %. Elektros variklis elektros energiją judesiu paverčia su daug mažesniais šilumos nuostoliais – apie 90 %."]
+],
+quiz:[
+["Kaip apskaičiuojamas naudingumo koeficientas?",["η = (Aₙ / Aᵥ) · 100 %","η = (Aᵥ / Aₙ) · 100 %","η = Aₙ · Aᵥ","η = Aᵥ − Aₙ"],"Naudingasis darbas dalijamas iš viso."],
+["Kokiais vienetais reiškiamas η?",["Procentais arba be vienetų","Džauliais","Vatais","Niutonais"],"Tai dviejų vienodų dydžių santykis."],
+["Kuris teiginys teisingas realiam įrenginiui?",["Visas darbas didesnis už naudingąjį","Naudingasis darbas didesnis už visą","Jie visada lygūs","η gali būti 120 %"],"Nuostolių išvengti neįmanoma."],
+["Virdulys sunaudojo 300 kJ, vandeniui teko 240 kJ. Koks η?",{num:80,tol:0.1,unit:"%"},"240 / 300 = 0,8."],
+["Keltuvas kelia 120 kg į 10 m aukštį (g ≈ 10 m/s²). Koks naudingasis darbas?",{num:12000,tol:1,unit:"J"},"Aₙ = 120 · 10 · 10."],
+["Naudingasis darbas 12 000 J, visas 15 000 J. Koks η?",{num:80,tol:0.1,unit:"%"},"12 000 / 15 000 = 0,8."],
+["Karutis stumiamas 4 m rampa 200 N jėga. Koks visas darbas?",{num:800,tol:1,unit:"J"},"Aᵥ = F·l = 200 · 4."],
+["Naudingasis darbas 500 J, visas 800 J. Koks η?",{num:62.5,tol:0.1,unit:"%"},"500 / 800 = 0,625."],
+["Siurblio η = 80 %, sunaudota 50 kJ. Koks naudingasis darbas?",{num:40,tol:0.1,unit:"kJ"},"0,8 · 50."],
+["Kas yra naudinga energija elektriniame virdulyje?",["Energija vandeniui sušildyti","Korpuso šildymas","Garų šildymas","Oro šildymas"],"Visa kita – nuostoliai."],
+["Kas yra pagrindiniai dulkių siurblio energijos nuostoliai?",["Variklio įšilimas ir triukšmas","Oro srautas","Dulkių įsiurbimas","Šviesa"],"Naudingas tik oro srautas."],
+["Kuris būdas padidina mechanizmo η?",["Trinties mažinimas tepant","Sunkesnės detalės","Šiurkštesni paviršiai","Ilgesnis darbo laikas"],"Mažesnė trintis – mažesni nuostoliai."],
+["Kodėl LED lemputė efektyvesnė už kaitrinę?",["Mažiau energijos virsta šiluma","Ji didesnė","Ji naudoja daugiau elektros","Ji šviečia trumpiau"],"Kaitrinėje lempoje apie 95 % energijos virsta šiluma."],
+["Įrenginio η = 25 %. Kiek energijos reikia sunaudoti, kad naudingasis darbas būtų 100 J?",{num:400,tol:1,unit:"J"},"Aᵥ = Aₙ / 0,25 = 400 J."]
+],
+terms:[
+["Naudingumo koeficientas","Naudingojo ir viso darbo santykis procentais"],
+["Naudingasis darbas","Darbas, sunaudotas tikslui pasiekti"],
+["Visas darbas","Visas atliktas darbas kartu su nuostoliais"],
+["Naudinga energija","Energijos dalis, virtusi tuo, ko mums reikia"],
+["Sunaudota energija","Visa įrenginiui tiekta energija"],
+["Energijos nuostoliai","Energija, išsklaidyta kaip šiluma ar garsas"],
+["Guoliai","Detalės, slydimą pakeičiančios riedėjimu"],
+["LED šviestukas","Šviesos šaltinis su dideliu naudingumo koeficientu"],
+["Gervė","Keltuvas, vyniojantis lyną ant būgno"]
+]
+});

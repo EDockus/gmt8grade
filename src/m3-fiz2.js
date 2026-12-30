@@ -1,0 +1,123 @@
+// ===== M3 · FIZIKA (7–8) =====
+MOD="M3";
+L({id:"m3fiz7", s:"fiz", code:"Fiz7", t:"Vidinė energija, šiluma, temperatūra. Šilumos perdavimas", d:"2026-12-16", icon:"🌡️",
+sum:[
+"<b>Temperatūra</b> (t, T) – kūno įšilimo laipsnis; apibūdina <b>vidutinę</b> dalelių šiluminio judėjimo kinetinę energiją. Matuojama termometru; vienetai – kelvinas (K) ir Celsijaus laipsnis (°C).",
+"<b>Vidinė energija</b> – <b>visų</b> kūno dalelių kinetinės ir sąveikos potencinės energijos suma. Priklauso nuo temperatūros, masės ir medžiagos būsenos. Vienetas – džaulis.",
+"<b>Šiluma (šilumos kiekis Q)</b> – energija, perduodama iš šiltesnio kūno šaltesniam dėl temperatūrų skirtumo. Kūnas vidinę energiją <b>turi</b>, o šiluma tik <b>perduodama</b>.",
+"<b>Kelvino skalė</b>: T = t + 273. <b>Absoliutusis nulis</b> 0 K = −273 °C – mažiausia įmanoma temperatūra, kai dalelių energija mažiausia. Kambario 20 °C = 293 K; kūno 37 °C = 310 K; verdantis vanduo 100 °C = 373 K; skystas azotas 77 K = −196 °C.",
+"Vidinę energiją galima pakeisti dviem būdais: <b>atliekant darbą</b> (triname rankas, lankstome vielą) ir <b>šilumos perdavimu</b> (šaukštas karštoje sriuboje).",
+"<b>Šiluminis laidumas</b> – energiją perduoda besiliečiančios dalelės, medžiaga nejuda. Geriausiai laidūs metalai; oras – prastas laidininkas.",
+"<b>Konvekcija</b> – šilumą perneša pačios medžiagos srautai; vyksta tik skysčiuose ir dujose. Šiltas oras kyla, šaltas leidžiasi.",
+"<b>Šiluminis spinduliavimas</b> – energija perduodama elektromagnetinėmis bangomis; vienintelis būdas, vykstantis <b>vakuume</b> (Saulė šildo Žemę)."
+],
+qa:[
+["Iš kokių energijų susideda vidinė energija ir nuo ko ji priklauso?","Iš visų kūno dalelių šiluminio judėjimo kinetinės energijos ir jų tarpusavio sąveikos potencinės energijos. Ji priklauso nuo kūno temperatūros (dalelių greičio), masės (dalelių skaičiaus) ir agregatinės būsenos. Nuo viso kūno judėjimo ar padėties ji nepriklauso."],
+["Kuo skiriasi šiluma ir temperatūra?","Temperatūra rodo, kiek kūnas įšilęs – tai vidutinės dalelių kinetinės energijos matas (°C, K). Šiluma – energijos kiekis, perduodamas iš šiltesnio kūno šaltesniam (J). Kibiras šilto vandens gali turėti daugiau vidinės energijos nei puodelis verdančio, nors jo temperatūra žemesnė."],
+["Kas yra šiluminis judėjimas?","Netvarkingas, nenutrūkstamas medžiagos dalelių (atomų, molekulių) judėjimas. Kuo aukštesnė temperatūra, tuo dalelės juda greičiau."],
+["Kokia absoliutinio nulio fizikinė prasmė?","0 K (−273 °C) – žemiausia įmanoma temperatūra, kurioje dalelių šiluminio judėjimo energija mažiausia. Žemesnės temperatūros nebūna, todėl Kelvino skalėje nėra neigiamų verčių."],
+["Kaip perskaičiuoti temperatūrą iš Celsijaus į Kelvino skalę?","T = t + 273; atgal: t = T − 273. 20 °C = 293 K; 37 °C = 310 K; 77 K = −196 °C; 373 K = 100 °C. Temperatūrų skirtumas abiejose skalėse vienodas: 1 °C = 1 K."],
+["Kaip pasikeičia vandens molekulių judėjimas, kai vanduo sušyla nuo 20 °C iki 373 K?","373 K = 100 °C. Šylant molekulės juda vis greičiau, didėja jų vidutinė kinetinė energija ir vandens vidinė energija. Esant 100 °C vanduo verda – molekulės įveikia tarpusavio trauką ir išlekia garų pavidalu."],
+["Kokiais dviem būdais galima pakeisti vidinę energiją?","Atliekant mechaninį darbą (trinant rankas, lankstant vielą, pumpuojant padangą – darbas virsta vidine energija) ir šilumos perdavimu (šaltas šaukštas karštoje sriuboje įkaista be jokio darbo)."],
+["Kodėl metalai geri šilumos laidininkai, o oras – prastas?","Metaluose dalelės išsidėsčiusios tankiai ir yra laisvų elektronų, kurie greitai perneša energiją. Ore molekulės toli viena nuo kitos ir retai susiduria, todėl energija perduodama lėtai. Dėl to oro tarpai (pūkai, kailis, dvigubi langai) gerai sulaiko šilumą."],
+["Kodėl radiatoriai montuojami po langais, o kondicionieriai – palubėje?","Dėl konvekcijos. Radiatoriaus sušildytas oras tampa lengvesnis ir kyla aukštyn, į jo vietą leidžiasi šaltas – taip sušyla visas kambarys. Kondicionieriaus atvėsintas oras sunkesnis, jis leidžiasi žemyn ir vėsina patalpą."],
+["Kuris šilumos perdavimo būdas gali vykti vakuume?","Tik šiluminis spinduliavimas – jam nereikia medžiagos. Taip Saulės energija per kosmoso tuštumą pasiekia Žemę."],
+["Kaip termosas išlaiko gėrimą karštą arba šaltą?","Tarp dvigubų kolbos sienelių yra vakuumas – jis stabdo laidumą ir konvekciją, nes nėra dalelių. Veidrodinis (sidabruotas) sienelių paviršius atspindi šiluminius spindulius ir mažina spinduliavimo nuostolius. Sandarus kamštis neleidžia šilumai išeiti per viršų."],
+["Kodėl dykumų gyventojų drabužiai laisvi ir šviesūs, o baltojo lokio plaukai tuščiaviduriai?","Šviesūs drabužiai atspindi Saulės spindulius, o laisvi leidžia orui cirkuliuoti ir vėsinti kūną. Lokio tuščiaviduriai plaukeliai sulaiko orą – puikų šilumos izoliatorių."],
+["Kaip šiltnamio efektas susijęs su šiluminiu spinduliavimu?","Saulės spinduliai pereina atmosferą ir sušildo Žemės paviršių. Įšilęs paviršius spinduliuoja infraraudonuosius (šiluminius) spindulius, o šiltnamio dujos (CO₂, vandens garai, metanas) dalį jų sugeria ir grąžina atgal – atmosfera šyla."],
+["Kuris kūnas turi daugiau vidinės energijos: ledkalnis ar puodelis karštos arbatos?","Ledkalnis. Jo temperatūra žemesnė, bet dalelių nepalyginamai daugiau, todėl visų dalelių energijos suma didesnė."]
+],
+quiz:[
+["Ką apibūdina temperatūra?",["Vidutinę dalelių šiluminio judėjimo kinetinę energiją","Visų dalelių energijos sumą","Perduodamą energiją","Kūno masę"],"Tai įšilimo laipsnis."],
+["Kas yra vidinė energija?",["Visų kūno dalelių kinetinės ir sąveikos potencinės energijos suma","Kūno judėjimo energija","Energija, perduodama šaltesniam kūnui","Kūno potencinė energija virš žemės"],"Kūnas ją turi visada."],
+["Kas yra šiluma?",["Energija, perduodama iš šiltesnio kūno šaltesniam","Kūno įšilimo laipsnis","Dalelių skaičius kūne","Kūno tūris"],"Šiluma „perduodama“, ne „turima“."],
+["Kokia kryptimi savaime perduodama šiluma?",["Iš šiltesnio kūno šaltesniam","Iš šaltesnio šiltesniam","Iš didesnio mažesniam","Iš kieto skystam"],"Kol temperatūros susilygina."],
+["Kam lygus absoliutusis nulis Celsijaus skalėje?",{num:-273,tol:0.2,unit:"°C"},"0 K = −273 °C (tiksliau −273,15 °C)."],
+["Paversk: 20 °C = ? K",{num:293,tol:0.2,unit:"K"},"T = 20 + 273."],
+["Paversk: 37 °C = ? K",{num:310,tol:0.2,unit:"K"},"T = 37 + 273."],
+["Paversk: 77 K = ? °C",{num:-196,tol:0.2,unit:"°C"},"t = 77 − 273."],
+["Paversk: 373 K = ? °C",{num:100,tol:0.2,unit:"°C"},"Vandens virimo temperatūra."],
+["Kaip keičiama vidinė energija, kai triname rankas?",["Atliekant mechaninį darbą","Šilumos perdavimu","Spinduliavimu","Konvekcija"],"Trinties darbas virsta vidine energija."],
+["Kaip keičiama šaukšto vidinė energija karštoje sriuboje?",["Šilumos perdavimu","Atliekant darbą","Trintimi","Niekaip"],"Sriuba atiduoda šilumą šaltesniam šaukštui."],
+["Kuriose medžiagose šilumos laidumas geriausias?",["Metaluose","Ore","Vandenyje","Vakuume"],"Dėl tankiai išsidėsčiusių dalelių ir laisvų elektronų."],
+["Kur vyksta konvekcija?",["Skysčiuose ir dujose","Tik kietuosiuose kūnuose","Tik vakuume","Visur vienodai"],"Šilumą neša pačios medžiagos srautai."],
+["Kuris šilumos perdavimo būdas vyksta vakuume?",["Spinduliavimas","Laidumas","Konvekcija","Nė vienas"],"Taip Saulė šildo Žemę."],
+["Kodėl radiatoriai montuojami apačioje, po langais?",["Šiltas oras lengvesnis ir kyla aukštyn","Šiltas oras sunkesnis ir leidžiasi","Ten daugiau vietos","Kad nesimatytų"],"Kylantis šiltas oras sukuria konvekcines sroves."],
+["Kam termose reikalingas vakuumas tarp sienelių?",["Stabdyti laidumą ir konvekciją","Atspindėti spindulius","Padidinti tūrį","Sumažinti masę"],"Spindulius atspindi veidrodinis paviršius."],
+["Kas turi daugiau vidinės energijos?",["Ledkalnis","Puodelis verdančio vandens","Jie turi vienodai","Ledas vidinės energijos neturi"],"Dalelių ledkalnyje nepalyginamai daugiau."]
+],
+terms:[
+["Temperatūra","Kūno įšilimo laipsnis"],
+["Vidinė energija","Visų kūno dalelių kinetinės ir potencinės energijos suma"],
+["Šiluma","Energija, perduodama dėl temperatūrų skirtumo"],
+["Šiluminis judėjimas","Netvarkingas dalelių judėjimas"],
+["Absoliutusis nulis","Žemiausia įmanoma temperatūra, 0 K"],
+["Kelvinas","Absoliutinės temperatūros vienetas"],
+["Šiluminis laidumas","Šilumos perdavimas per besiliečiančias daleles"],
+["Konvekcija","Šilumos pernešimas skysčio ar dujų srautais"],
+["Šiluminis spinduliavimas","Šilumos perdavimas elektromagnetinėmis bangomis"],
+["Izoliatorius","Medžiaga, blogai praleidžianti šilumą"],
+["Termosas","Indas su vakuumu ir veidrodinėmis sienelėmis"],
+["Šiltnamio efektas","Atmosferos šilimas sulaikant šiluminius spindulius"]
+]
+});
+
+L({id:"m3fiz8", s:"fiz", code:"Fiz8", t:"Energijos ištekliai: atsinaujinantys ir neatsinaujinantys", d:"2026-12-16", icon:"🔋",
+sum:[
+"<b>Atsinaujinantys ištekliai</b> nuolat atsikuria: vėjas, saulės spinduliuotė, upės vanduo, geoterminė šiluma, biokuras. Jie neišsenka ir beveik neišskiria šiltnamio dujų.",
+"<b>Neatsinaujinantys ištekliai</b> – jų atsargos ribotos: akmens anglis, nafta, gamtinės dujos (<b>iškastinis kuras</b>) ir uranas (branduolinis kuras). Susidarė per milijonus metų.",
+"<b>Pirminiai šaltiniai</b> randami gamtoje. <b>Elektros energija – antrinis šaltinis</b>: gaunama elektrinėse perdirbant pirminius.",
+"Virsmai: <b>vėjo</b> – vėjo kinetinė → mechaninė (turbinos) → elektros; <b>hidro</b> – vandens potencinė → kinetinė → mechaninė → elektros; <b>šiluminė</b> – cheminė → vidinė → mechaninė → elektros; <b>saulės</b> – šviesos → tiesiogiai elektros; <b>geoterminė</b> – vidinė → mechaninė → elektros.",
+"<b>Iškastinis kuras</b>: patikimas, lengvai reguliuojamas, bet senka, teršia orą ir stiprina šiltnamio efektą. <b>Vėjas ir saulė</b>: ekologiški, neišsenkantys, nereikia kuro, bet priklauso nuo oro ir paros meto – reikia kaupimo.",
+"<b>Branduolinė energija</b> (dalijimasis): labai daug energijos, neišskiria CO₂, bet lieka radioaktyviosios atliekos. <b>Termobranduolinė sintezė</b>: vandenilio izotopai jungiasi kaip Saulėje, nėra ilgalaikių atliekų, bet technologija dar kuriama.",
+"<b>Hidroakumuliacinė elektrinė</b> (Kruonio HAE): kai elektros perteklius, siurbliai kelia vandenį į aukštutinį baseiną (Eₚ = m·g·h); kai trūksta – vanduo leidžiamas žemyn ir suka turbinas.",
+"Elektros kelias: gamyba elektrinėje → perdavimas aukštos įtampos linijomis ir transformatoriais → namuose virsta šviesa, šiluma, mechaniniu darbu."
+],
+qa:[
+["Kuo skiriasi pirminiai energijos šaltiniai nuo antrinių? Kuriai grupei priklauso elektros energija?","Pirminiai šaltiniai randami gamtoje ir naudojami tokie, kokie yra: anglis, nafta, dujos, uranas, vėjas, saulės spinduliuotė, vanduo. Antriniai gaunami perdirbant pirminius. Elektros energija – antrinis šaltinis (taip pat benzinas, karštas vanduo šildymui)."],
+["Kokių rūšių iškastinį kurą žinai ir kodėl jis neatsinaujinantis?","Akmens anglis, nafta, gamtinės dujos (dar durpės, skalūnai). Jis susidarė iš senovės augalų ir gyvūnų liekanų per milijonus metų, o sunaudojamas per kelis šimtmečius – naujas per žmogaus gyvenimą neatsiranda."],
+["Kurie ištekliai atsinaujinantys, o kurie ne?","Atsinaujinantys: vėjas, saulės spinduliuotė, upės vanduo, geoterminė šiluma, biokuras. Neatsinaujinantys: gamtinės dujos, akmens anglis, nafta, uranas."],
+["Kam reikalingos hidroakumuliacinės elektrinės?","Elektros energijai kaupti. Kai elektros pagaminama daugiau nei reikia (naktį, pučiant stipriam vėjui, šviečiant saulei), siurbliai kelia vandenį į aukštutinį baseiną. Kai elektros trūksta, vanduo leidžiamas žemyn, suka turbinas ir gamina elektrą. Lietuvoje tai Kruonio HAE."],
+["Kuo skiriasi branduolinė ir termobranduolinė energija?","Branduolinė (dalijimosi) energija gaunama skylant sunkiems urano branduoliams – taip veikia dabartinės atominės elektrinės; lieka ilgai radioaktyvios atliekos. Termobranduolinė (sintezės) energija išsiskiria jungiantis lengviems vandenilio izotopų branduoliams labai aukštoje temperatūroje, kaip Saulėje; ilgalaikių atliekų nėra, bet elektrinės dar tik kuriamos."],
+["Kokie saulės ir vėjo elektrinių privalumai ir trūkumai?","Privalumai: neišsenkantys ištekliai, nereikia pirkti kuro, gaminant elektrą neišskiriama CO₂ ir teršalų. Trūkumai: gamyba priklauso nuo oro ir paros meto (naktį saulės nėra, per štilį nėra vėjo), todėl reikia energijos kaupimo arba atsarginių šaltinių; užima daug vietos."],
+["Kaip elektros energija iš elektrinės pasiekia namus?","Elektrinėje pirminė energija paverčiama elektros energija. Transformatoriai pakelia įtampą, ir elektra aukštos įtampos linijomis perduodama dideliais atstumais. Prie miestų transformatoriai įtampą sumažina, ir skirstomaisiais tinklais ji pasiekia pastatus, kur virsta šviesa, šiluma, mechaniniu darbu."],
+["Kokia energijos virsmų grandinė šiluminėje elektrinėje?","Kuro cheminė energija → vidinė (šiluminė) energija: degant kurui vanduo virsta garais → mechaninė energija: garai suka turbiną → elektros energija: turbina suka generatorių."],
+["Kokia energijos virsmų grandinė hidroelektrinėje ir vėjo elektrinėje?","Hidroelektrinė: užtvenkto vandens potencinė energija → krintančio vandens kinetinė → turbinos mechaninė → elektros. Vėjo elektrinė: vėjo kinetinė → turbinos mechaninė → elektros."],
+["Kuo ypatinga saulės (fotovoltinė) elektrinė?","Joje šviesos energija paverčiama elektros energija tiesiogiai, be turbinos ir generatoriaus – saulės elementuose."],
+["Kodėl valstybė negali pasikliauti vien saulės ir vėjo elektrinėmis be kaupimo?","Jų gamyba nepastovi: naktį ar debesuotą dieną saulės elektrinės beveik negamina, per štilį stovi vėjo jėgainės, o elektros reikia nuolat. Todėl būtina kaupti perteklių (HAE, baterijos) arba turėti kitų, valdomų šaltinių."],
+["Kodėl termobranduolinė sintezė laikoma perspektyviu ateities šaltiniu?","Kuras – vandenilio izotopai, kurių galima gauti iš vandens, – praktiškai neišsenkantis. Išsiskiria milžiniškas energijos kiekis, nėra CO₂ ir ilgalaikių radioaktyviųjų atliekų."]
+],
+quiz:[
+["Kuris išteklius yra atsinaujinantis?",["Vėjas","Nafta","Akmens anglis","Uranas"],"Vėjas nuolat atsikuria."],
+["Kuris išteklius yra neatsinaujinantis?",["Gamtinės dujos","Biokuras","Geoterminė šiluma","Upės vanduo"],"Tai iškastinis kuras."],
+["Kuris energijos šaltinis yra antrinis?",["Elektros energija","Vėjas","Akmens anglis","Saulės spinduliuotė"],"Ji gaunama perdirbant pirminius šaltinius."],
+["Kodėl iškastinis kuras vadinamas neatsinaujinančiu?",["Jis susidarė per milijonus metų ir sudegęs neatsikuria","Jis labai brangus","Jo neįmanoma išgauti","Jis teršia orą"],"Atsargos ribotos."],
+["Kuris kuras NĖRA iškastinis?",["Biokuras","Nafta","Akmens anglis","Gamtinės dujos"],"Biokuras – iš dabar augančių augalų."],
+["Kokia virsmų grandinė vėjo elektrinėje?",["Vėjo kinetinė → mechaninė → elektros","Cheminė → vidinė → mechaninė → elektros","Šviesos → elektros","Potencinė → kinetinė → mechaninė → elektros"],"Vėjas suka turbiną."],
+["Kokia virsmų grandinė šiluminėje elektrinėje?",["Cheminė → vidinė → mechaninė → elektros","Vėjo kinetinė → mechaninė → elektros","Šviesos → elektros","Potencinė → kinetinė → elektros"],"Deginamas kuras, garai suka turbiną."],
+["Kurioje elektrinėje energija paverčiama elektra tiesiogiai, be turbinos?",["Saulės (fotovoltinėje)","Šiluminėje","Hidroelektrinėje","Geoterminėje"],"Šviesa → elektra saulės elementuose."],
+["Kokią energiją naudoja geoterminė elektrinė?",["Žemės gelmių šilumą","Vėjo energiją","Potvynių energiją","Saulės šviesą"],"Vidinė → mechaninė → elektros."],
+["Kam skirta hidroakumuliacinė elektrinė?",["Elektros energijai kaupti","Vandeniui valyti","Naftai perdirbti","Miestui šildyti"],"Perteklius saugomas kaip vandens potencinė energija."],
+["Kokiu pavidalu energija saugoma Kruonio HAE?",["Pakelto vandens potencine energija","Chemine energija baterijose","Šilumine energija","Suspausto oro energija"],"Eₚ = m·g·h."],
+["Koks didžiausias vėjo ir saulės elektrinių trūkumas?",["Gamyba priklauso nuo oro ir paros meto","Jos išskiria daug CO₂","Joms reikia brangaus kuro","Jos palieka radioaktyvių atliekų"],"Todėl reikia kaupimo."],
+["Koks iškastinio kuro privalumas?",["Patikimas ir lengvai reguliuojamas pagal poreikį","Neišsenkantis","Neteršia oro","Nemokamas"],"Bet jis senka ir teršia."],
+["Koks branduolinės (dalijimosi) energetikos trūkumas?",["Radioaktyviosios atliekos","Dideli CO₂ kiekiai","Priklausomybė nuo vėjo","Maža galia"],"Privalumas – labai daug energijos be CO₂."],
+["Kas vyksta termobranduolinės sintezės metu?",["Lengvi branduoliai jungiasi į sunkesnį","Sunkus branduolys skyla","Dega vandenilis","Garuoja vanduo"],"Taip gaminasi energija Saulėje."],
+["Kam elektros perdavimo linijose reikalingi transformatoriai?",["Įtampai pakelti ir sumažinti","Elektrai gaminti","Elektrai kaupti","Laidams aušinti"],"Aukšta įtampa mažina nuostolius perduodant."]
+],
+terms:[
+["Atsinaujinantys ištekliai","Ištekliai, kurie gamtoje nuolat atsikuria"],
+["Neatsinaujinantys ištekliai","Ištekliai, kurių atsargos ribotos"],
+["Iškastinis kuras","Anglis, nafta ir gamtinės dujos"],
+["Pirminis energijos šaltinis","Šaltinis, randamas gamtoje"],
+["Antrinis energijos šaltinis","Šaltinis, gaunamas perdirbant pirminius"],
+["Hidroakumuliacinė elektrinė","Elektrinė, kaupianti energiją pakeltame vandenyje"],
+["Geoterminė energija","Žemės gelmių šiluma"],
+["Termobranduolinė sintezė","Lengvų branduolių jungimasis aukštoje temperatūroje"],
+["Fotovoltinė elektrinė","Elektrinė, šviesą tiesiogiai verčianti elektra"],
+["Biokuras","Kuras iš augalinės ar gyvūninės kilmės medžiagų"],
+["Turbina","Ratas su mentėmis, kurį suka garai, vanduo ar vėjas"],
+["Transformatorius","Įrenginys įtampai keisti"]
+],
+order:{title:"Energijos virsmai šiluminėje elektrinėje",items:["Kuro cheminė energija","Garų vidinė energija","Turbinos mechaninė energija","Elektros energija"]}
+});
