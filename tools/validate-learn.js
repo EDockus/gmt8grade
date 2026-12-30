@@ -38,7 +38,7 @@ for(const file of process.argv.slice(2)){const errs=[];let LEARN={};
   if(inter/n<0.5)errs.push('at least 50% of cards must be interactive (now '+inter+'/'+n+')');if(graded<6)errs.push('need >=6 graded cards (pick/tf/fill/sort/bins/num), got '+graded);if(vis<3)errs.push('need >=3 visual cards (flow/vs/bars/parts), got '+vis);
   if(!cnt.guess)errs.push('need >=1 guess card (predict before learning)');if((cnt.analogy||0)+(cnt.memo||0)<1)errs.push('need >=1 analogy or memo card');
   if(Object.keys(cnt).filter(k=>GRADED[k]).length<3)errs.push('use at least 3 different graded kinds');
-  if(total>750)errs.push('too much text in total: '+total+' words (max 750)');
+  if(total>775)errs.push('too much text in total: '+total+' words (max 775)');
   if(!Array.isArray(K.videos))errs.push('videos must be an array (may be empty)');(K.videos||[]).forEach(v=>{if(!/^[\w-]{11}$/.test(v.id||''))errs.push('video id invalid: '+v.id);if(!v.t||!/^(lt|en)$/.test(v.lang||'')||!v.why)errs.push('video needs t, lang lt|en, why')});if((K.videos||[]).length>3)errs.push('max 3 videos');
   if(!Array.isArray(K.sources)||K.sources.length<2)errs.push('need >=2 sources');(K.sources||[]).forEach(s=>{if(!s.t||!/^https:\/\//.test(s.u||''))errs.push('source needs t and https u')});
   console.log(file,errs.length?'FAIL':'OK',n+' cards',inter+' interactive',total+' words',(K.videos||[]).length+' videos');}

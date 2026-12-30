@@ -15,7 +15,7 @@ cards:[
  {e:"⏱️",h:"Priklausomas",x:"Ką <b>matuoju</b>: per kiek minučių telefonas įsikrauna."},
  {e:"🔒",h:"Kontroliuojami",x:"Ką <b>laikau vienodą</b>: kroviklį, laidą, pradinį baterijos procentą."}]},
 {k:"memo",t:"Kaip nesupainioti",x:"<b>Nepriklausomas</b> – nuo bandymo nepriklauso, jį renkuosi aš (keičiu). <b>Priklausomas</b> – priklauso nuo to, ką pakeičiau (matuoju)."},
-{k:"bins",q:"Tiriame, ar karštame vandenyje cukrus tirpsta greičiau",bins:["Keičiu","Matuoju","Laikau vienodą"],items:[["Vandens temperatūra",0],["Tirpimo laikas",1],["Cukraus kiekis",2],["Vandens kiekis",2],["Maišymas",2],["Indas",2]]},
+{k:"bins",q:"Ar karštame vandenyje cukrus tirpsta greičiau? Ką darai su šiuo dydžiu?",bins:["Keičiu pats","Matuoju rezultatą","Laikau vienodą"],items:[["Vandens temperatūra",0],["Tirpimo laikas",1],["Cukraus kiekis",2],["Vandens kiekis",2],["Maišymas",2],["Indas",2]],why:"Keiti tik temperatūrą, matuoji tirpimo laiką, visa kita – vienoda."},
 {k:"idea",e:"🎯",t:"Keisk tik vieną dalyką",x:"Jei kartu pakeisi ir režimą, ir kroviklį – nežinosi, kuris iš jų padėjo. Vienas pokytis – aiški priežastis."},
 {k:"vs",t:"Kontrolinis bandymas – atskaitos taškas",cols:[{e:"🧪",h:"Bandomasis",items:["Augalas su trąšomis","Ta pati šviesa, vanduo"]},{e:"🪴",h:"Kontrolinis",items:["Augalas be trąšų","Visa kita taip pat","Rodo, kas vyktų savaime"]}]},
 {k:"fill",q:"Be kontrolinio bandymo nežinome, ar pokytis nebūtų įvykęs ir ___.",opts:["savaime","greičiau","tiksliau"],why:"Gal augalas būtų paaugęs ir be trąšų? Tik palyginęs su kontroliniu matai tiriamo poveikio įtaką."},
